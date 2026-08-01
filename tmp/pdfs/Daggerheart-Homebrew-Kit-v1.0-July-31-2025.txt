@@ -1,0 +1,2355 @@
+SOURCE: Daggerheart-Homebrew-Kit-v1.0-July-31-2025.pdf
+PAGES: 26
+
+
+===== PAGE 1 =====
+Homebrew Kit
+© /two.tnum/zero.tnum/two.tnum/five.tnum Critical Role LLC/period.tab All rights reserved/period.tab For more information/comma.tab please visit www/period.tabdarringtonpress/period.tabcom/license/period.tab
+Writing by: Dani Gage/comma.tab Rowan Hall/comma.tab Spenser Starke/comma.tab and Mike Underwood
+Editing by: Amber Litke and Sadie Lowry | Layout: Matt Paquette & Co/period.tab
+Version /one.tnum/period.tab/zero.tnum
+DAGGERHEART
+
+===== PAGE 2 =====
+INTRODUCTION
+Welcome to the DAGGERHEART Homebrew Kit!  This packet contains everything you need to 
+start making your own content for Daggerheart/comma.tab whether for your own campaign at home or to 
+sell online for others to use in their games/period.tab If you haven’t already/comma.tab we recommend downloading 
+the Daggerheart System Reference Document available at 
+www/period.tabdaggerheart/period.tabcom/srd/period.tab The SRD 
+contains all the content you are free to use under the Darrington Press Community Gaming 
+License in your creations/period.tab 
+CONTENTS
+This kit is broken up into the following sections:
+DESIGN PRINCIPLES  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . /three.tnum
+KEY TERMS  .............................................................................. /four.tnum
+ANCESTRIES  ............................................................................. /five.tnum
+COMMUNITIES ........................................................................... /seven.tnum
+DOMAINS ................................................................................ /seven.tnum
+CLASSES ................................................................................ /one.tnum/one.tnum
+SUBCLASSES ............................................................................ /one.tnum/three.tnum
+ADVERSARIES ........................................................................... /one.tnum/five.tnum
+ENVIRONMENTS  ........................................................................ /one.tnum/eight.tnum
+EQUIPMENT & LOOT ..................................................................... /two.tnum/zero.tnum
+CAMPAIGN FRAMES  ..................................................................... /two.tnum/three.tnum
+These sections contain information about the design choices we made for each aspect of the game/comma.tab as well as guidance for how 
+we recommend you apply those choices to your own creations to best ﬁt within the ecosystem of oﬃcial and other homebrew 
+Daggerheart material/period.tab Remember that all the advice given in this packet is for you to use or disregard as you see ﬁt—some of our 
+favorite parts of Daggerheart break the guidelines we’ve set up here/period.tab Use what works for you and leave behind what doesn’t/period.tab
+
+===== PAGE 3 =====
+DESIGN PRINCIPLES 
+• Balance narrative focus and dynamic combat  
+• Streamline/comma.tab then streamline again 
+• Make the game tactile  
+• Limit the cognitive load 
+• Embrace collaboration  
+• Design for ﬂexibility 
+• Think asymmetrically 
+BALANCE NARRATIVE FOCUS 
+AND DYNAMIC COMBAT 
+Daggerheart combines the storytelling and collaboration 
+of narrative games with dynamic combat to enable action/hyphen.tab
+focused storytelling/period.tab This creates a game with moderate 
+crunch that’s complex enough to allow varied designs and 
+strategic play/period.tab 
+STREAMLINE, THEN  
+STREAMLINE AGAIN  
+By limiting the space for mechanics (such as the character 
+limit on cards and characters sheets/comma.tab and limiting weapons 
+to only one feature)/comma.tab the design emphasizes streamlined 
+language and rulings over rules/period.tab If a rule doesn’t ﬁt in the 
+space allotted/comma.tab it’s probably not right for Daggerheart/period.tab
+MAKE THE GAME TACTILE 
+We designed Daggerheart to enrich in/hyphen.tabperson games with 
+a captivating table presence—the feeling and look of the 
+game as it’s played/period.tab With tokens/comma.tab dice/comma.tab cards/comma.tab and conscious 
+design for character sheets and reference materials (like the 
+sidecar)/comma.tab Daggerheart creates a distinct/comma.tab tactile experience 
+that minimizes mental overhead/period.tab  
+When designing new material for Daggerheart/comma.tab consider 
+tangibility and table presence/period.tab Will your subclass feature 
+use tokens that a player can pick up and spend to physically 
+punctuate the moment they use a powerful ability? Is 
+everything the players and GM need to keep track of located 
+on cards or sheets available at the table?  
+LIMIT THE COGNITIVE LOAD 
+Daggerheart’s design is mindful of the number of additional 
+mechanics and modiﬁers the player has to keep in mind at 
+any given time/period.tab For example/comma.tab it minimizes the number of 
+modiﬁers and conditions/comma.tab uses tokens and dice and other 
+materials to make tracking parts of play easier/comma.tab and places 
+essential information on cards or character sheets in easily 
+accessible places/period.tab Similarly/comma.tab classes shouldn’t include too 
+many stacking mechanics that make them overly complicated 
+to play/period.tab A player shouldn’t need to refer to a book to use their 
+character’s features/period.tab 
+Likewise/comma.tab both adversaries and environments should be 
+written with intent to minimize the GM’s cognitive load so 
+they can comfortably manage an environment and several 
+diﬀerent adversaries in one scene/period.tab All the material needed to 
+run an adversary or environment should be included in the 
+given stat block/period.tab
+EMBRACE COLLABORATION 
+Each participant in a Daggerheart game shares some level 
+of narrative authority and takes turns adding to the story/period.tab 
+The GM isn’t the sole arbiter of what happens/comma.tab as players are 
+invited and encouraged to add to the world and narrate the 
+results of some actions/period.tab  
+Make design choices that create opportunities for players 
+to add to the ﬁction while also giving the GM tools to act as 
+an interpreter for the group’s shared vision/period.tab The mechanics 
+you create should allow the GM to uphold the integrity of 
+the ﬁction/comma.tab yet leave room for everyone to make unique 
+decisions at the table/period.tab For example/comma.tab you might design a spell 
+or ability that encourages the player to describe the form the 
+eﬀect takes/period.tab While creating an adversary/comma.tab you might design a 
+creature who manifests a character’s nightmare/comma.tab then prompt 
+the GM to ask the player what that nightmare looks and feels 
+like/period.tab Your session zero questions and map/hyphen.tabbuilding sections in 
+a campaign frame/comma.tab meanwhile/comma.tab give players the opportunity 
+to add their perspective to the setting while also establishing 
+details about their character/period.tab  
+DESIGN FOR FLEXIBILITY  
+Many elements of Daggerheart are built using archetypal 
+design—for example/comma.tab there are myriad ways to create a 
+warrior/comma.tab and the player gets to ﬁll in all the details/period.tab When 
+a player chooses hand runes as their character’s weapon/comma.tab 
+they’ll ﬁnd that hand runes aren’t fully described in the core 
+rulebook/period.tab In fact/comma.tab none of the weapons have an extensive 
+description/period.tab The player gets to decide what hand runes are/comma.tab 
+what they look like/comma.tab and where they come from/period.tab Because there 
+isn’t one canon setting for Daggerheart/comma.tab much of its design is 
+intentionally ﬂexible/comma.tab ready for reﬂavoring and modifying to 
+meet the needs and preferences of every table/period.tab  
+If you’re creating Daggerheart material without a setting in 
+mind/comma.tab we recommend this approach to your design: give the 
+rough shape of the ﬁction created by a feature/comma.tab but leave room 
+for players to make it their own/period.tab 
+If you’re building Daggerheart material for a speciﬁc setting/comma.tab 
+you may want to deﬁne more of the design/comma.tab whether you’re 
+taking the ﬂexible mechanics from the core game and 
+adapting it to your worldbuilding or creating new features and 
+systems that convey what’s special about your setting/period.tab
+THINK ASYMMETRICALL Y 
+Daggerheart is explicitly an asymmetrical game/comma.tab and that 
+shows up in many ways/comma.tab especially in the diﬀerence between 
+how player character features and features used by the GM 
+(for adversaries and environments) are designed/period.tab 
+
+===== PAGE 4 =====
+Player characters’ oﬀensive features are written presuming 
+that their targets will be adversaries/period.tab Likewise/comma.tab the oﬀensive 
+features of adversaries and environments are written 
+assuming that their targets will be player characters/period.tab There 
+may be some exceptions/comma.tab but since Daggerheart isn’t intended 
+to have substantial or extended PC vs/period.tab PC conﬂict/comma.tab the game 
+is instead designed to support conﬂict between the PCs and 
+the ﬁction (adversaries/comma.tab environments/comma.tab and challenges)/comma.tab rather 
+than sacriﬁce the asymmetry for universality in feature design/period.tab 
+In practice/comma.tab this means you should design oﬀensive PC 
+features to target adversary mechanics/comma.tab not other PCs/period.tab These 
+features shouldn’t mention a target’s Armor Slots/comma.tab because 
+adversaries don’t have Armor Slots—which also means PC 
+features don’t deal direct damage/comma.tab since direct damage relates 
+to Armor Slots/period.tab Instead/comma.tab they might target an adversary’s 
+Diﬃculty or damage thresholds/period.tab Since adversaries don’t earn 
+Hope/comma.tab PC features can’t force them to lose it—but they can 
+force the GM to lose Fear/period.tab PCs have six traits/comma.tab but adversaries 
+don’t have any/comma.tab so a PC’s oﬀensive features call for reaction 
+rolls without a trait/period.tab PC features shouldn’t force a target to 
+put a domain card in their vault/comma.tab because adversaries don’t 
+have domain cards/period.tab Instead/comma.tab they might apply a condition to 
+the adversary that keeps them from acting on a GM turn or 
+imposes disadvantage on a roll/period.tab  
+Likewise/comma.tab build the oﬀensive features of adversaries and 
+environments to target PCs and their mechanics/comma.tab not those 
+of other adversaries/period.tab Their features can involve design such 
+as forcing PCs to lose Hope/comma.tab mark Armor Slots/comma.tab and place a 
+domain card in their vault/period.tab But they shouldn’t force a PC to 
+spend a Fear/comma.tab because PCs don’t have Fear/period.tab Their features 
+should call for reaction rolls with speciﬁc traits/comma.tab such as 
+Strength or Finesse/period.tab In turn/comma.tab they shouldn’t aﬀect a player’s 
+Diﬃculty or their standard attack/comma.tab because both of those 
+terms are only used for an adversary/period.tab 
+KEY TERMS 
+When designing for Daggerheart/comma.tab you’ll want to ensure you’re 
+using the correct terms for the mechanics so there’s no 
+confusion about what you mean/period.tab Homebrewers coming from 
+other systems might mix up key terms from those games 
+with how Daggerheart uses them/period.tab Below are some terms that 
+commonly overlap with other games to watch out for during 
+your homebrewing/period.tab
+Diﬃculty: In other games/comma.tab this term is often known as 
+Diﬃculty Class or shortened to DC/period.tab In Daggerheart/comma.tab it’s just 
+known as Diﬃculty/period.tab 
+Target: This term is used to refer to anything that a feature’s 
+eﬀect is targeting/period.tab In practice/comma.tab it allows the player to choose 
+who (a creature) or what (an object) is aﬀected by a feature/period.tab 
+In contrast/comma.tab using the word “creature” means the feature 
+can only aﬀect a living being/comma.tab regardless of whether it’s an 
+adversary or an ally/period.tab When in doubt/comma.tab use “target” instead 
+of “creature” to give players more control over what their 
+features can aﬀect/period.tab  
+Evasion: Evasion represents how hard it is for the GM to hit a 
+PC/comma.tab and is often mistaken for Armor Class or AC/period.tab Daggerheart 
+separates how hard a PC is to hit and their armor’s ability to 
+negate damage into two separate mechanics/period.tab  
+Proﬁciency: Proﬁciency determines how many damage dice 
+a player rolls on a successful weapon attack/period.tab Unlike popular 
+d/two.tnum/zero.tnum fantasy systems you may be familiar with/comma.tab players don’t 
+typically add their character’s proﬁciency to action or reaction 
+rolls/period.tab Proﬁciency can also be used in a feature to scale its 
+eﬀects; a character’s Proﬁciency is a number between /one.tnum 
+and /six.tnum/comma.tab so you can design elements of a feature (such as the 
+number of rollable dice) that increase as a character levels up/period.tab 
+Spotlight: Daggerheart uses the spotlight to codify the focus 
+of the action during play/period.tab Typically/comma.tab the players and GM pass 
+the spotlight back and forth as the characters interact with the 
+world and the GM shows them how the world responds/period.tab It’s 
+particularly important to pay attention to the spotlight during 
+dangerous scenes/comma.tab because it often denotes who’s getting 
+to act most often/period.tab The GM can also shift the spotlight to an 
+adversary by spending Fear/comma.tab which often manifests as “who 
+gets to make an attack” during these tense scenes/period.tab When 
+building homebrew/comma.tab consider how your unique mechanics 
+might aﬀect the spotlight/period.tab 
+Actions: In Daggerheart/comma.tab an action refers to the moment when 
+a player character takes the spotlight to do something that 
+requires an action roll/period.tab Unless a character is using a feature 
+that calls for an action roll/comma.tab they typically have to roll only 
+when the GM calls for it/period.tab
+Open Beta Note: In the open beta/comma.tab the game had an action 
+tracker/comma.tab and many features (such as from classes/comma.tab subclasses/comma.tab 
+and domains) used the language “as an action” to indicate 
+that the player should add a token to the action tracker when 
+they used that feature/period.tab When the game moved away from 
+using the action tracker/comma.tab the language around the action 
+economy also changed/comma.tab because the ﬂow of play became 
+less regimented in the ﬁnal release of the game/period.tab If you were 
+homebrewing during the open beta/comma.tab this element may take 
+some adjustment/period.tab Note that many of the features that said 
+“as an action” during the open beta versions now require an 
+action roll/period.tab When in doubt/comma.tab you can look at how the features 
+are worded in the SRD/period.tab
+Reactions: Reactions are one example of Daggerheart’s 
+asymmetrical design between players and the GM/period.tab 
+Adversaries and environments have reaction features/comma.tab each of 
+which has a listed trigger so the GM knows when they can be 
+used/period.tab These reactions can be used even when the GM doesn’t 
+have the spotlight/period.tab  
+Player characters don’t have features that are explicitly 
+reactions/comma.tab but some features have a trigger that determines 
+when they can be used/comma.tab even if that PC doesn’t have the 
+spotlight/period.tab Typically/comma.tab players can’t use features while the GM 
+has the spotlight unless a feature has a trigger that occurs 
+during the GM’s turn/period.tab 
+
+===== PAGE 5 =====
+Reaction Rolls: Reaction rolls refer to a type of roll sometimes 
+known in other systems as a “saving throw/period.tab” GMs typically 
+call for these rolls to determine how well a target reacts to an 
+eﬀect/comma.tab but unlike other dice rolls in this system/comma.tab reaction rolls 
+don’t generate Hope and Fear/period.tab When homebrewing mechanics 
+that include reaction rolls/comma.tab keep these important points in 
+mind:
+• If you’re creating a PC feature that causes a target to make 
+a reaction roll/comma.tab we typically recommend requiring the PC 
+to also make an action roll of some kind in the feature/period.tab By 
+making an action roll/comma.tab the player has the potential to roll 
+Fear/comma.tab providing an opportunity for the spotlight to move 
+back to the GM/period.tab  
+• Adversary reaction rolls are not made with a particular 
+trait (since adversaries don’t have traits like PCs do)/comma.tab and 
+they’re typically written as “Reaction Roll (X)/comma.tab” with X as 
+the Diﬃculty/period.tab You can also use phrases like “a reaction roll 
+with a Diﬃculty equal to…” if you want that value to scale 
+or have an element of randomness/comma.tab such as a Diﬃculty 
+equal to the result of a player character’s Spellcast Roll/period.tab  
+• If you’re building an adversary feature that requires a 
+reaction roll/comma.tab you’ll want to reference the trait it calls for 
+along with its Diﬃculty/comma.tab like “Agility Reaction Roll (/one.tnum/five.tnum)/period.tab” 
+You can also provide options when writing a reaction roll/comma.tab 
+such as “an Agility or Instinct Reaction Roll (/one.tnum/two.tnum)”—this lets 
+the player decide which trait they’ll use for the roll/period.tab 
+• Adversary features can approach reaction rolls in two 
+ways/period.tab If the adversary doesn’t make an attack roll but the 
+feature calls for a reaction roll (such as the Head Vampire’s 
+“Look into My Eyes” feature)/comma.tab a player character who 
+succeeds on that roll won’t take any damage or suﬀer an 
+eﬀect/period.tab But if the feature does include an attack roll/comma.tab and 
+if that successful attack roll forces the target to make a 
+reaction roll (such as the Minor Fire Elemental’s “Scorched 
+Earth” feature)/comma.tab the feature usually includes some damage 
+or eﬀect if the PC succeeds—just less than what they’d 
+suﬀer on a failure/period.tab 
+Move: As a game term/comma.tab “move” is used most frequently with 
+regards to what a PC or GM is doing in the scene/period.tab GM moves 
+are the actions and reactions the GM makes to introduce new 
+challenges/comma.tab act on behalf of those challenges/comma.tab and respond to 
+player actions in order to accurately depict the world and keep 
+the story moving/period.tab A GM move is a unit of action/comma.tab generated by 
+a player action or by the GM spending Fear (see the “Making 
+Moves” section on page /one.tnum/four.tnum/nine.tnum of the core rulebook)/period.tab A move 
+might also be used to refer to a player taking some kind of 
+action to forward the narrative—“What kind of move do you 
+want to make here?” We use the term “move” to describe 
+what PCs do because it doesn’t imply they’ll necessarily have 
+to make an action roll to accomplish it/period.tab 
+GM Turn: A GM can spend Fear to make additional moves 
+after a GM move prompted by a failed roll/comma.tab a roll with Fear/comma.tab 
+or another source/period.tab When a GM takes those additional moves 
+without the spotlight returning to the players/comma.tab all the moves 
+together are referred to as one “GM turn/period.tab” Grouping these 
+moves together creates limitations and timing for certain 
+moves and eﬀects/comma.tab and it helps guide the GM in not making 
+repeated moves with the same adversary/comma.tab since adversaries 
+can typically only take the spotlight once per GM turn (though 
+some adversaries have special features/comma.tab such as “Relentless/comma.tab” 
+that allow them to take the spotlight multiple times during a 
+GM turn)/period.tab 
+ANCESTRIES
+Creating a custom ancestry in Daggerheart usually starts 
+with deﬁning the spectrum of physical characteristics this 
+ancestry will possess/period.tab For example/comma.tab we wanted to narrow the 
+ribbets’ appearances to a range of anthropomorphic frogs and 
+toads/comma.tab while a drakona’s appearance varies widely/comma.tab providing 
+examples that are very humanoid/comma.tab almost entirely draconic/comma.tab 
+and everything in between/period.tab
+NAME
+In Daggerheart/comma.tab we try to give ancestries names that allude 
+to what they are/comma.tab rather than inventing a fantasy name out of 
+whole cloth/period.tab We’ve found this makes it easier for players to 
+intuit what an ancestry is by their name and remember the 
+ancestries’ names/period.tab 
+You might use a familiar sound (such as ribbet or clank)/comma.tab a 
+play on a common or historical word that evokes that ancestry 
+(such as galapa and infernis)/comma.tab or a variation on the name of the 
+animal or object the ancestry is inspired by (such as katari or 
+drakona)/period.tab
+ART
+For oﬃcial Daggerheart ancestries/comma.tab we create an iconic piece 
+of art that represents the most common appearance we want 
+associated with that ancestry/comma.tab even if an ancestry has a wide 
+variety of options beyond that/period.tab The katari hero piece could’ve 
+been a full/hyphen.tabon anthropomorphic lion/comma.tab but we went more 
+humanoid with feline features because we wanted to highlight 
+the space between human and cat a character could occupy 
+instead of one end of the spectrum/period.tab Think about how you want 
+people to typically envision the ancestry/comma.tab then make your hero 
+piece follow those guidelines/period.tab When all else fails/comma.tab make the 
+choice that excites you!
+ANCESTRY FEATURES
+Each ancestry is mechanically made up of two distinct 
+features/comma.tab which we’ll call the “T op Feature” and the “Bottom 
+Feature/period.tab” When creating these features/comma.tab think about the two 
+most distinctive aspects you want your ancestry to embody—
+these aspects should be the basis of your design/period.tab For example/comma.tab 
+it was important to us that ribbets were distinctly amphibious 
+and had long tongues to grab things and ﬁght with/period.tab We wanted 
+katari/comma.tab on the other hand/comma.tab to have catlike reﬂexes and claws 
+
+===== PAGE 6 =====
+they could use in battle/period.tab Distill the important parts of that 
+ancestry down to two core ideas/period.tab 
+Ancestry features should all be physical and/or biological in 
+nature/period.tab Ancestries purposefully don’t prescribe culture/period.tab You 
+might decide that all elves in your campaign setting choose 
+a destiny for themselves at their coming of age and declare 
+it to their gods/comma.tab who in turn make their magic particularly 
+strong when the elf uses it in an attempt to fulﬁll their 
+destiny/period.tab Though this is a cool cultural detail/comma.tab it wouldn’t ﬁt 
+the guidelines for a Daggerheart ancestry feature because it’s 
+cultural/comma.tab not biological/period.tab Those cultural details can instead be 
+expressed as a community feature/period.tab 
+Additionally/comma.tab consider limiting how often you design trait/hyphen.tab
+based ancestry features/period.tab There are a handful included in 
+the ancestries provided in the core rulebook/comma.tab but they’re 
+purposefully few and far between to avoid ancestries having a 
+“best class” to pair them with/period.tab  
+If a player creates a character with a mixed ancestry/comma.tab 
+they combine one T op Feature with one Bottom Feature/comma.tab 
+so it’s also important to consider which of your ancestry 
+features is on top and which one is on bottom to avoid 
+creating combinations that are far more powerful than other 
+ancestries/period.tab Additionally/comma.tab a thoughtful approach to ancestry 
+feature design will help set up players to purposefully create 
+interesting synergies for mixed ancestries/period.tab 
+The T op Feature is usually used for the following types of 
+mechanics: 
+• Bonuses to experience (such as clank’s “Purposeful 
+Design”) 
+• Features related to special movement or navigating 
+diﬀerent terrain (such as faun’s “Caprine Leap/comma.tab” ribbet’s 
+“Amphibious/comma.tab” and simiah’s “Natural Climber”) 
+• Bonuses on reaction rolls (such as elf’s “Quick Reactions”) 
+• Manipulating rolls or roll results (such as faerie’s 
+“Luckbender/comma.tab” infernis’ “Fearless/comma.tab” and katari’s “Feline 
+Instincts”) 
+• Communication or connection to others (such as fungril’s 
+“Fungril Network”) 
+• Additional HP or Stress slots (such as giant’s “Endurance” 
+and human’s “High Stamina”) 
+• Gaining Hope (such as halﬂing’s “Luckbringer”) 
+• Damage mitigation and healing (such as drakona’s 
+“Scales/comma.tab” dwarf’s “Thick Skin/comma.tab” galapa’s “Shell/comma.tab” and orc’s 
+“Sturdy”) 
+You can think of the T op Feature generally as “what the 
+ancestry is/period.tab” The ancestry is purposefully designed (clank)/comma.tab 
+amphibious (ribbit)/comma.tab dextrous (faun and simiah)/comma.tab lucky or 
+highly instinctual (halﬁng/comma.tab faerie/comma.tab infernis/comma.tab katari)/comma.tab enduring 
+or hardy (giant/comma.tab human/comma.tab drakona/comma.tab dwarf/comma.tab galapa/comma.tab orc)/period.tab This 
+feature establishes a characteristic about the ancestry that’s 
+fundamental to their biology and that separates them from 
+other ancestries/period.tab 
+The Bottom Feature is usually used for the following types of 
+mechanics: 
+• Downtime move beneﬁts (such as clank’s “Eﬃcient” and 
+elf’s “Celestial Trance”) 
+• Innate attack capabilities (such as drakona’s “Elemental 
+Breath/comma.tab” katari’s “Retracting Claws/comma.tab” and giant’s “Reach”) 
+• Specialty defenses (such as dwarf’s “Increased Fortitude” 
+and galapa’s “Retract”) 
+• Evasion manipulation (such as simiah’s “Nimble” and 
+goblin’s “Danger Sense”) 
+• Flight (such as faerie’s “Wings”) 
+• Stress management (such as ﬁrbolg’s “Unshakable”) 
+• Information gathering (such as fungril’s “Death 
+Connection”) 
+• Re/hyphen.tabrolls (such as halﬂing’s “Internal Compass” and 
+human’s “Adaptability”) 
+• Social bonuses (such as infernis’ “Dread Visage”) 
+You can think of the Bottom Feature generally as “what the 
+ancestry does/period.tab” The ancestry wields a unique attack (drakona/comma.tab 
+katari/comma.tab giant)/comma.tab evades danger better (simiah/comma.tab goblin/comma.tab galapa)/comma.tab 
+ﬂies (faerie)/comma.tab navigates social situations in a unique way 
+(fungril/comma.tab infernis)/comma.tab manages stress better (ﬁrbolg)/comma.tab recovers 
+better than others (clank/comma.tab elf)/comma.tab or adapts to problems quickly 
+(halﬂing/comma.tab human)/period.tab This feature typically conveys something the 
+ancestry can do diﬀerently than other ancestries/period.tab 
+There are obvious exceptions to these guidelines/period.tab For 
+example/comma.tab the elf’s “Quick Reactions” is more like a Bottom 
+Feature/comma.tab while the dwarf’s “Increased Fortitude” is more like 
+a T op Feature/period.tab There are features that grant rerolls in both a 
+T op and Bottom Feature options/period.tab We break these rules when 
+a mixed ancestry combination would be too powerful/comma.tab or when 
+an ancestry has two features that could both ﬁt one category/period.tab 
+What’s most important is to be conscious of the potential 
+combinations between the options you’re creating and existing 
+options/period.tab 
+You should also try to avoid duplicating existing features 
+across the feature slots/period.tab There may be times when directly 
+duplicating a feature makes sense (like if you create 
+another amphibious ancestry and want to use the ribbet’s 
+“Amphibious” feature)/period.tab In those situations/comma.tab if the other feature 
+you have in mind would also generally be a T op Feature move/comma.tab 
+you may want to adjust one of the features to fall more in line 
+with the Bottom Feature options/period.tab
+There are additional exceptions to these guidelines/comma.tab even in 
+the core Daggerheart ancestries/comma.tab but breaking from these 
+guidelines should be done purposefully and to avoid problems 
+with other ancestries/period.tab T o be certain your new ancestry 
+won’t upset the balance of the game/comma.tab consider how your 
+new ancestry’s T op Feature would combine with existing 
+Bottom Feature options/comma.tab then how your Bottom Feature 
+would combine with other T op Feature options/comma.tab and make 
+adjustments as necessary/period.tab 
+
+===== PAGE 7 =====
+COMMUNITIES 
+Creating a custom community in Daggerheart typically begins 
+with identifying a place/comma.tab ideal/comma.tab or circumstance that could 
+strongly impact a community’s culture/period.tab Communities can (and 
+almost certainly do) overlap one another/comma.tab so the goal is not 
+to create something so broad that it covers all aspects of a 
+society/comma.tab but rather to be speciﬁc enough to highlight a part of 
+society that resonates most with a character/period.tab In fact/comma.tab there are 
+often many smaller communities within a physical location/period.tab 
+For example/comma.tab a loreborne community might thrive within the 
+college of magic in a much larger city/comma.tab even though the wider 
+city doesn’t align with that community’s values/period.tab 
+You might make a community based around a particular 
+kind of location/comma.tab such as ridgeborne (from the mountains) or 
+wildborne (from the forest)/period.tab You could also make a community 
+based around an ideal or circumstance the character was 
+fundamentally impacted by/comma.tab such as highborne (raised in 
+wealth) or orderborne (raised with strict tenants)/period.tab 
+You can homebrew communities by creating custom cards 
+for communities speciﬁc to your setting/period.tab These custom 
+communities might supplement the ones provided in the 
+core rulebook/comma.tab or instead replace them with communities 
+that better represent the unique locations/comma.tab cultures/comma.tab and 
+lifestyles in your setting/period.tab Either way/comma.tab they’ll likely bear the 
+name of a speciﬁc place or collective within your lore/period.tab For 
+more inspiration on how you can use a diﬀerent selection 
+of ancestries or communities in your setting/comma.tab refer to the 
+“Campaign Frames” section later in this kit/period.tab 
+NAME
+In Daggerheart/comma.tab we try to give communities evocative 
+names rather than literal ones/period.tab For example/comma.tab instead of 
+“mountainborne/comma.tab” we named the community “ridgeborne/comma.tab” 
+and instead of “forestborne/comma.tab” we used “wildborne/period.tab” Find a 
+name that evokes the feeling of what shapes the community/period.tab 
+Since community and ancestry are referred to together as a 
+character’s heritage/comma.tab it’s important to consider how the names 
+you give communities will sound and look together with 
+existing ancestries and any new ancestries you’re creating/period.tab 
+ART 
+Community art typically features landscapes that show how 
+the community in that area lives/period.tab Ideally/comma.tab the people in the 
+landscape are doing an activity that represents the community 
+in an interesting way/period.tab
+FEATURE 
+A community feature is typically more passive than a class 
+feature or domain card/comma.tab yet still directly impacts the way a 
+player character interacts with the world/period.tab These features 
+emerge from cultural practices and/or collective knowledge/comma.tab 
+representing skills and aﬃnities rather than biological 
+characteristics or magical powers/period.tab The most common kind of 
+community feature grants a PC advantage on certain actions 
+or in speciﬁc situations (such as loreborne’s bonus to research 
+or wildborne’s bonus to stealth)/period.tab Other features might 
+establish a particular way you interact with the world (such 
+as seaborne or wanderborne)/period.tab When creating a community 
+feature/comma.tab consider the most recognizable way a person from 
+that community might engage with other people or their 
+environment/comma.tab then create a mechanic that encourages them to 
+show that oﬀ/period.tab 
+Another way to inspire a ﬁtting community feature is to use 
+the following sentence as a framework: “I’m <community>/comma.tab so 
+of course I know how to <feature>/period.tab”
+Ex: “I’m ridgeborne/comma.tab of course I know how to navigate 
+harsh environments/period.tab”
+DOMAINS 
+Creating a new domain is one of the most ambitious tasks 
+for a designer homebrewing content for Daggerheart/period.tab Each 
+domain in the core book has twenty/hyphen.tabone distinct cards/comma.tab and 
+domains have a huge impact on the classes they comprise 
+(always in concert with another domain)/period.tab 
+Domains represent a player character’s mastery of a skill—
+weapon mastery/comma.tab magic/comma.tab charisma/comma.tab the natural world/comma.tab creation/comma.tab 
+protection/comma.tab secrecy/comma.tab and more/period.tab New domains should carry that 
+same thematic weight/period.tab Additionally/comma.tab you’ll want to consider 
+how new domains will combine with existing domains/period.tab 
+DOMAIN-BUILDING GUIDANCE 
+The following sections provide general advice as well as 
+speciﬁc tips to keep in mind while creating your own domains/period.tab
+BASICS 
+These points break down the structure of the domain cards/period.tab 
+Number and Levels of Cards: Each domain in the core rulebook 
+has three cards at level /one.tnum and two cards at each level from /two.tnum to 
+/one.tnum/zero.tnum/comma.tab for a total of twenty/hyphen.tabone cards per domain/period.tab 
+Layout: Each domain card includes its level/comma.tab a symbol 
+indicating its domain/comma.tab its name/comma.tab its type/comma.tab its recall cost/comma.tab and its 
+feature/period.tab 
+
+===== PAGE 8 =====
+Types: In the core rulebook/comma.tab there are three types of domain 
+cards: abilities/comma.tab spells/comma.tab and grimoires/period.tab
+DESIGN 
+These points give guidance to consider while you’re designing 
+features/period.tab
+Thematic Throughlines: Each domain has several thematic 
+threads that run through the domain’s features/comma.tab with low/hyphen.tab
+level cards establishing the thread and higher/hyphen.tablevel cards 
+building on that thread/period.tab When combined/comma.tab those threads cover 
+the thematic territory of what the domain writ large should 
+involve/period.tab 
+Combat Focus: Since combat is a major element of 
+Daggerheart/comma.tab most domain cards have an application during 
+a battle or action scene/comma.tab though diﬀerent domains may lean 
+more or less into features with combat applications (Blade and 
+Valor are more combat/hyphen.tabfocused/comma.tab Grace and Sage are less)/period.tab 
+Roleplay Focus: Most of the game’s more explicitly roleplay/hyphen.tab
+oriented features appear in domain cards/period.tab Examples include 
+Arcana’s “Rune Ward/comma.tab” Blade’s “A Soldier’s Bond/comma.tab” and 
+Splendor’s “Reassurance/period.tab” Most of these features ask the 
+player to perform some interpersonal interaction and/or to 
+do worldbuilding in the moment/comma.tab creating a mechanical eﬀect 
+that corresponds to the ﬁction created by the player using the 
+feature/period.tab 
+Class/hyphen.tabNeutral: Domain cards should not rely on or refer to 
+any class features/comma.tab since domains appear in multiple classes 
+and some classes with that domain may not have that class 
+feature/period.tab 
+Shared Features: Similar features can appear in diﬀerent 
+domains/comma.tab but they can appear at diﬀerent levels with diﬀerent 
+names/period.tab 
+Action Rolls: Many domain cards call for an action roll/period.tab For 
+a spell or grimoire/comma.tab that can be a Spellcast Roll/period.tab Though less 
+common/comma.tab these action rolls can call for traits that aren’t 
+typically associated with that domain or/comma.tab for spellcasters/comma.tab 
+that aren’t associated with a Spellcast trait/period.tab (For example/comma.tab 
+Valor’s “Bold Presence” uses Presence and Bone’s “Strategic 
+Approach” uses Knowledge/period.tab) 
+Scaling: Features often scale upward as a character levels 
+up/comma.tab and there are a few system mechanics you can use to 
+scale features depending on how large you want the range 
+to be/period.tab When you need a small scale (such as for a more 
+powerful feature)/comma.tab you can use the character’s tier (/one.tnum–/four.tnum)/period.tab If 
+you want more of a /one.tnum/hyphen.tab/six.tnum range/comma.tab you can use a trait or the PC’s 
+Proﬁciency/period.tab When you need a /one.tnum–/one.tnum/zero.tnum range/comma.tab a character’s level 
+works nicely/period.tab This design principle shows up often in domain 
+cards/comma.tab since they’re where PCs get most of their mechanics/comma.tab 
+but it also applies to anywhere else a PC gains mechanics 
+from (such as classes/comma.tab subclasses/comma.tab and items)/period.tab 
+Grimoire Cards: Cards with the grimoire type—which list two 
+or three spells instead of one—are rare/period.tab In the core rulebook/comma.tab 
+only the Codex domain has grimoires/period.tab If you want to add 
+grimoire cards to your domain/comma.tab consider how the grimoire 
+type aﬀects the balance of the card as a whole/period.tab For example/comma.tab 
+if you create a strong combat spell as one of the features/comma.tab you 
+might put two useful but more moderate utility spells as the 
+others to balance it out/period.tab If you include a really powerful utility 
+spell as one of the features/comma.tab consider a less/hyphen.tabpowerful defensive 
+or oﬀensive feature as another/period.tab Ultimately/comma.tab you’re looking to 
+avoid piling on so many good spells in one grimoire card that 
+taking any other card would be a detriment/period.tab 
+CATCH-ALL TIPS 
+These points oﬀer some ﬁnal tips to consider while creating 
+domain cards/period.tab 
+Synergy with Other Domains: Each domain is only half of 
+the whole set of options available to the classes that include 
+it/period.tab Domain cards should synergize internally/comma.tab but it’s also 
+important to consider how that domain’s cards could combine 
+with other domains/period.tab No one domain should be so strong that 
+characters would be incentivized to take cards exclusively 
+from that domain/period.tab Each class should provide a variety 
+of mechanically eﬀective builds created by the diﬀerent 
+combinations of classes/comma.tab subclasses/comma.tab and domain cards from 
+both of the class’s domains/period.tab 
+Spellcasting Domains: If a domain has spells or grimoires/comma.tab the 
+classes that use that domain should have subclasses with a 
+Spellcast trait/period.tab 
+Loadout Bonuses: Each domain in the core rulebook has a 
+level /seven.tnum card that grants bonuses if four or more of the cards 
+in that character’s loadout are from that card’s domain/period.tab All 
+cards of this type are named “X/hyphen.tabT ouched” with X being the 
+name of the card’s domain (such as “Arcana/hyphen.tabT ouched” or 
+“Codex/hyphen.tabT ouched”)/period.tab Those bonuses magnify the character’s 
+capabilities in a way that lines up with the domain’s themes 
+and mechanics/period.tab 
+MORE ON ROLEPLA Y-SPECIFIC 
+FEATURES
+Roleplay/hyphen.tabspeciﬁc features typically focus the spotlight on a 
+character or interpersonal beat/comma.tab adding emotional weight 
+to the moment/period.tab Intertwining mechanics and roleplay 
+underscores both halves—it sells the importance of the 
+mechanical eﬀect by requiring that the character creates a 
+moment in the story to beneﬁt from it/comma.tab and that beneﬁt in turn 
+aﬃrms the emotional moment/comma.tab rewarding the character for 
+the interpersonal beat they created/period.tab 
+When players use these features/comma.tab they can slow down the 
+narrative’s momentum to explore a more zoomed/hyphen.tabin moment/period.tab 
+Because of this/comma.tab it’s important to consider how often a 
+character will use a roleplay/hyphen.tabfocused feature when designing 
+it/period.tab If they can use the feature too frequently/comma.tab the story’s pace 
+not only slows down too often/comma.tab but the roleplay moments also 
+lose their emotional weight/period.tab T o keep these features special/comma.tab 
+many of them limit their usage (such as to once per session or 
+once per rest) or have a higher cost/period.tab These restrictions help 
+ensure that when play does slow down to focus on a scene/comma.tab 
+the roleplay features land with the importance they deserve/period.tab
+MORE ON DOMAIN THREADS 
+Domains have thematic threads that run through the features/comma.tab 
+providing cohesion and allowing for synergies and combos 
+within the domain/period.tab For example/comma.tab Bone is the domain of tactics 
+
+===== PAGE 9 =====
+and the body/period.tab Those two words give us our threads: mastery 
+of tactics and mastery of the body/period.tab We can trace these threads 
+throughout the set of domain cards/comma.tab from low to high levels: 
+MASTERY OF THE BODY 
+For the mastery of the body/comma.tab the Bone domain focuses on 
+enhancing a character’s physical prowess and endurance/comma.tab 
+with each level bringing more powerful boons/period.tab Some of the 
+early abilities/comma.tab such as “Untouchable” and “Ferocity/comma.tab” lead into 
+later features/comma.tab such as “Swift Step”—the character ﬁrst gains 
+a bonus to Evasion and/or increases their Evasion after an 
+attack/comma.tab then later gains a new bonus when they evade attacks/period.tab 
+Their high Evasion also helps them persist through and take 
+advantage of “On the Brink/period.tab” 
+Untouchable (Level /one.tnum): The character’s Evasion increases/comma.tab 
+representing high reﬂexes and ﬂuency in motion/period.tab 
+Deft Maneuvers (Level /one.tnum): The character can move more in 
+dangerous situations without a roll/period.tab 
+Ferocity (Level /two.tnum): The character can boost their own Evasion 
+after a successful attack/period.tab 
+Brace (Level /three.tnum): The character can position themself to better 
+weather a blow/period.tab 
+Boost (Level /four.tnum): The character can make an extraordinary leap 
+into an attack/period.tab 
+Signature Move (Level /five.tnum): The character perfects a particular 
+combat technique/period.tab 
+Recovery (Level /six.tnum): The character knows how to maximize 
+their ability to rest and prepare for what’s ahead/period.tab 
+Bone/hyphen.tabTouched (Level /seven.tnum): This card enhances elements of 
+both threads—the character’s Agility score/comma.tab which represents 
+mastery of the body/comma.tab and their ability to read the battleﬁeld 
+and avoid attacks/period.tab 
+Cruel Precision (Level /seven.tnum): The character can apply their 
+physical prowess more fully to enhance damage/period.tab 
+On the Brink (Level /nine.tnum): The character can conserve their 
+stamina when their injuries are mounting/period.tab 
+Swift Step (Level /one.tnum/zero.tnum): The character can move adeptly and 
+becomes invigorated when they evade attacks/period.tab
+MASTERY OF TACTICS 
+For the mastery of tactics/comma.tab the Bone domain focuses on 
+giving a character the tools to create combat advantages for 
+themself and their allies/period.tab “Strategic Approach” and “Know Thy 
+Enemy” provide toolsets that give the character more options 
+in combat and more knowledge/comma.tab so when they start using their 
+big hits like “Breaking Blow/comma.tab” “Deathrun/comma.tab” and “Splintering 
+Strike” (the latter of which lets them divide damage as they 
+see ﬁt)/comma.tab they know how to divvy out their damage and combat 
+beneﬁts to be the most eﬀective on the ﬁeld/period.tab 
+You’ll also note that “Rapid Riposte” allows a character to 
+counterattack an enemy when that enemy fails to hit them 
+while within Melee range/period.tab This means that “Rapid Riposte” 
+directly beneﬁts from “Untouchable” and “Ferocity” from the 
+previous list/comma.tab which increase the character’s Evasion/period.tab You can 
+see how the two focuses weave together/comma.tab building on lower/hyphen.tab
+level cards to provide a variety of beneﬁts at higher levels/period.tab
+I See It Coming (Level /one.tnum): The character’s situational 
+awareness prepares them for ranged attacks/period.tab 
+Strategic Approach (Level /two.tnum): The character can apply their 
+knowledge for advantages in combat/period.tab 
+Tactician (Level /three.tnum): The character’s battleﬁeld awareness lets 
+them assist allies more eﬀectively and work in concert with 
+them for incredible feats/period.tab 
+Redirect (Level /four.tnum): The character’s tactical acumen allows 
+them to maneuver an attacker into striking another nearby 
+target/period.tab 
+Know Thy Enemy (Level /five.tnum): The character can read their 
+opponents and learn about their capabilities and condition/period.tab 
+Rapid Riposte (Level /six.tnum): The character defends themself so 
+well they open up an opportunity to counterattack/period.tab 
+Bone/hyphen.tabTouched (Level /seven.tnum): This card enhances elements of 
+both threads—the character’s Agility score/comma.tab which represents 
+mastery of the body/comma.tab and their ability to read the battleﬁeld 
+and avoid attacks/period.tab 
+Breaking Blow (Level /eight.tnum): The character knows exactly where 
+to hit a target to make them susceptible to follow/hyphen.tabup attacks/period.tab 
+Wrangle (Level /eight.tnum): The character can force enemies into 
+speciﬁc positions/period.tab 
+Splintering Strike (Level /nine.tnum): The character can redistribute 
+damage amongst the adversaries they hit as they choose/period.tab  
+Deathrun (Level /one.tnum/zero.tnum): The character picks a vector of attack to 
+maximize their impact on the battleﬁeld/period.tab
+LIMITATIONS FOR DOMAIN 
+CARDS
+The following list describes the diﬀerent limitations we put 
+on domain cards to balance their power relative to the level 
+they’re acquired and what their features do/period.tab 
+Resource Costs: The most common limitation for domain 
+cards are resource costs/period.tab Many domain features require 
+marking Stress or spending Hope/period.tab Some related to damage 
+involve marking Armor Slots/period.tab The resource they use most 
+often depends on what makes sense for the feature/comma.tab but might 
+also be related to the domain’s theme as a whole/period.tab  
+Action Rolls and Reaction Rolls: You can also limit a feature 
+by requiring a successful action roll (a Spellcast Roll or a trait 
+roll) for the eﬀect to occur/period.tab Other features grant the target a 
+reaction roll for a chance to avoid the eﬀect/period.tab 
+Usage Limits: Some powerful domain cards have a usage 
+limit—they can be used once per rest/comma.tab once per long rest/comma.tab or 
+once per session/period.tab Other domain features require the player 
+to place the domain card in their vault—usually temporarily/period.tab 
+Sometimes/comma.tab for the most powerful eﬀects/comma.tab a domain card will 
+be placed into the vault permanently/comma.tab indicating it can only be 
+used once in the entire campaign by that character/period.tab 
+Tokens: The last common limitation for domain cards is the 
+use of tokens/period.tab The feature tells the player to add tokens to 
+
+===== PAGE 10 =====
+the card (usually equal to a speciﬁc trait/comma.tab their tier/comma.tab a roll/comma.tab or 
+something similar)/comma.tab and these tokens limit the number of 
+times the feature is used or applied/period.tab Some cards let the player 
+choose when to spend the tokens/comma.tab while others say to remove 
+tokens under certain circumstances/period.tab When all the tokens 
+have been cleared/comma.tab the eﬀect of the card ends or is no longer 
+available until tokens can be added to the card again/period.tab T o avoid 
+too much bookkeeping/comma.tab we recommend only using tokens for 
+one card per domain/period.tab 
+Level /one.tnum/zero.tnum Domain Cards: The top of Daggerheart’s power curve 
+occupies the realm of legendary heroes without reaching the 
+power of gods and demigods/period.tab The level /one.tnum/zero.tnum “Resurrection” 
+spell can bring one person back from the grave one time/comma.tab but 
+can’t undo a plague and resurrect an entire village/period.tab The level 
+/one.tnum/zero.tnum “Deathrun” ability allows a character to carve a swathe 
+through a battleﬁeld/comma.tab but not to dispatch an entire army in one 
+roll/period.tab
+SETTING RECALL COSTS
+Every domain card has a Recall Cost that must be paid to 
+bring the card out of the player’s vault (unless it’s swapped 
+during downtime)/period.tab That Recall Cost/comma.tab which requires the 
+character to mark an equivalent number of Stress/comma.tab is the price 
+for versatility/period.tab A player choosing their loadout should be a 
+strategic choice/comma.tab but the Recall Cost allows for some ﬂexibility/period.tab 
+The following list has tips and guidelines for setting a domain 
+card’s Recall Cost/period.tab
+Basic Costs: Most cards have a Recall Cost between /zero.tnum and /two.tnum/comma.tab 
+but some domain cards in the core rulebook have a cost of /three.tnum 
+or /four.tnum instead/period.tab Cards intended to be easily usable have a cost 
+of /zero.tnum/period.tab More speciﬁc or powerful cards have a cost of /two.tnum/comma.tab making 
+them more taxing to pull from the vault/period.tab A cost of /three.tnum or higher is 
+saved for the most powerful/comma.tab higher/hyphen.tablevel cards in the domain/comma.tab 
+depending on their use and the domain’s design intent/period.tab 
+Grimoires: Grimoires tend to have a Recall Cost of /two.tnum/comma.tab 
+sometimes higher/comma.tab due to the number of options they provide/period.tab 
+Character Vault Tax: If a domain feature calls for the card to 
+be placed in the player’s vault/comma.tab that card should probably have 
+a higher Recall Cost/comma.tab as a low Recall Cost would reduce the 
+penalty of having to place the card in the vault/period.tab
+WRITING DOMAIN FEATURES
+In Daggerheart/comma.tab you may have come across a feature and 
+wondered why it was phrased a certain way/period.tab Daggerheart 
+is written in a conversational tone with the intention to 
+communicate its rulings clearly/comma.tab concisely/comma.tab and intuitively/period.tab 
+Ancestry/comma.tab community/comma.tab subclass/comma.tab and domain features 
+should ﬁt on a card/comma.tab so if a mechanic is too wordy/comma.tab consider 
+simplifying it/period.tab If you’re ever confused about a feature/comma.tab 
+try checking its grammar—the order of phrases and the 
+words chosen to convey rules may point you to a clearer 
+interpretation/period.tab If the meaning is still ambiguous/comma.tab remember 
+that Daggerheart prioritizes rulings over rules (see page 
+/seven.tnum of the core rulebook) and that speciﬁcity overrides 
+generalizations/period.tab 
+When writing domain features/comma.tab you can follow a basic formula: 
+trigger/comma.tab cost/comma.tab and eﬀect/period.tab If you want to be even more speciﬁc/comma.tab 
+most features follow this order: trigger/comma.tab roll/comma.tab cost/comma.tab range/comma.tab 
+eﬀect/comma.tab and ending condition/period.tab The frequency with which a 
+character can use an ability typically occurs at the beginning/comma.tab 
+the end/comma.tab or after the cost/roll/period.tab A feature’s ﬂavor text can 
+appear anywhere within its description/period.tab 
+Using the color coded key/comma.tab let’s take a look at how a feature is 
+written/period.tab Remember/comma.tab the feature’s eﬀects and the frequency 
+with which a character can use the feature show up in 
+diﬀerent places/period.tab
+Trigger 
+Roll 
+Cost 
+Range 
+Ending Condition 
+Eﬀect 
+Frequency
+Book of Vagras (Level 2 Codex Grimoire) -  
+Arcane Door 
+When you have no adversaries with Melee range      /comma.tab make 
+a Spellcast Roll (/one.tnum/three.tnum)      /period.tab On a success/comma.tab spend a Hope       to 
+create a portal from where you are to a point within Far range 
+you can see      /period.tab It closes once a creature has passed through 
+it      /period.tab
+This domain feature is pretty easy to follow/period.tab You can see the 
+circumstance that triggers the use of the ability/comma.tab the type of 
+roll that must be made/comma.tab the cost paid on success/comma.tab how far the 
+eﬀects extend to/comma.tab and what condition ends the eﬀect/period.tab
+Oftentimes/comma.tab this formulaic structure will change to provide 
+clarity to a feature/period.tab Let’s look at examples from two domain 
+cards and compare them to one another/period.tab 
+Reaper’s Strike (Level 9 Blade Ability) 
+Once per long rest      /comma.tab spend a Hope       to make an attack 
+roll      /period.tab The GM tells you which targets within range       it 
+would succeed against/period.tab Choose one of these targets and force 
+them to mark /five.tnum Hit Points/period.tab
+“Reaper’s Strike” immediately says the character can only use 
+the ability once per long rest because of how powerful it is/period.tab 
+The player spends a Hope/comma.tab then makes an attack roll to ﬁnd 
+out which adversaries their character could potentially hit/period.tab 
+They then choose one of those adversaries and force them to 
+mark /five.tnum Hit Points/period.tab As a level /nine.tnum warrior or guardian/comma.tab they’ll have 
+fairly high attack rolls/comma.tab so they’re likely to hit/comma.tab but they only get 
+to try once per long rest/period.tab They risk missing their attack and 
+wasting both the Hope and the use of the ability because the 
+potential to deal /five.tnum Hit Points of damage is huge/period.tab It’s a risk/comma.tab but 
+they hit hard when they succeed/comma.tab so we place the frequency at 
+the start of the feature to limit its potential power/period.tab
+Splintering Strike (Level 9 Bone Ability) 
+Spend a Hope       and make an attack against all adversaries       
+within your weapon’s range      /period.tab Once per long rest/comma.tab on a 
+success against any targets      /comma.tab add up the damage dealt/comma.tab 
+then redistribute that damage however you wish between the 
+targets you succeeded against/period.tab When you deal damage to a 
+
+
+===== PAGE 11 =====
+target/comma.tab roll an additional damage die and add its result to the 
+damage you deal to that target/period.tab
+The structure of “Splintering Strike” is diﬀerent—players 
+can spend a Hope ﬁrst to make an attempt to hit/period.tab Once they 
+succeed/comma.tab then their character is exhausted from using the 
+feature until they’ve had a long rest/period.tab There isn’t as much risk 
+to using this ability because they can make repeated failed 
+attempts/period.tab If the feature listed its use limit before telling 
+the player to spend a Hope to use the ability/comma.tab it would read 
+“Once per long rest/comma.tab spend a Hope to make an attack against 
+all adversaries/period.tab” But it isn’t fun to spend a resource to fail 
+on an ability you can only use once per long rest/comma.tab and since 
+this ability isn’t as strong as “Reaper’s Strike/comma.tab” we place the 
+limitation on the ability after succeeding/period.tab 
+As you can see/comma.tab where we place these limits is purposeful 
+and aﬀects how the abilities and spells play out/period.tab Consider 
+how your sentence structure and grammar implies or directs 
+readers to interpret the rules/period.tab
+CLASSES
+Creating your own class in Daggerheart starts with identifying 
+two domains that don’t already have an associated class and 
+considering how those two specialties might manifest when 
+combined/period.tab For example/comma.tab the ranger is a cross of the Sage and 
+Bone domains/period.tab Sage has abilities and spells that interact with 
+the natural world/comma.tab whereas Bone is about movement/comma.tab evasion/comma.tab 
+and physicality/period.tab Combined/comma.tab they make a character who’s quick 
+on their feet and harnesses the power of nature/comma.tab which ﬁts 
+very well into the archetype of a ranger! 
+If you instead start with a narrative or mechanical concept for 
+a class/comma.tab it’s of particular importance to be discerning about the 
+domains you use/period.tab If you ﬁnd that the available domains don’t 
+capture your class concept well/comma.tab you may instead create a new 
+domain (or two!) to power that class (for more information 
+about building a custom domain/comma.tab see the previous “Domain” 
+section)/period.tab Since most domains have spells (in the core 
+rulebook/comma.tab only Bone/comma.tab Blade/comma.tab and Valor don’t)/comma.tab most classes will 
+be capable of spellcasting/comma.tab so keep that in mind when ﬂeshing 
+out your concept/period.tab
+Each class is made out of the intersection of two domains/comma.tab but 
+keep in mind that each domain appears in multiple classes—
+class features shouldn’t be designed to be necessary to use 
+domain features/period.tab When designing classes/comma.tab focus on creating 
+synergies with various combinations of domain cards available 
+to that class/comma.tab allowing for multiple creative playstyles/period.tab
+CREATING A CLASS
+After deciding on the concept and domains for the class/comma.tab you’ll 
+need to determine a few important elements: starting Evasion/comma.tab 
+starting HP/comma.tab a Hope Feature/comma.tab and at least one Class Feature/period.tab
+STARTING EVASION 
+A class’s starting Evasion reﬂects how well this class avoids 
+getting hit by attacks/period.tab When setting a class’s Evasion/comma.tab adjust 
+its starting Hit Points accordingly; generally/comma.tab low starting Hit 
+Points means higher starting Evasion/comma.tab and vice versa/period.tab This 
+helps balance out the characters to keep them from being too 
+powerful at level /one.tnum/period.tab Characters with high Evasion are good at 
+dodging blows/comma.tab but when they do get hit/comma.tab it hurts more/period.tab  
+In the core rulebook/comma.tab starting Evasion scores range from /nine.tnum to 
+/one.tnum/two.tnum/period.tab Guardian and seraph both have a low Evasion score of /nine.tnum—
+these tanky classes are more focused on absorbing damage 
+than avoiding it/period.tab Ranger and rogue showcase the high end with 
+Evasion scores of /one.tnum/two.tnum/comma.tab representing that they’re more adept at 
+entirely avoiding attacks/period.tab 
+STARTING HP 
+A class’s starting HP reﬂects their endurance when they get 
+hit/period.tab It’s most important to balance starting Hit Points with 
+starting Evasion/comma.tab so making these two choices in tandem is 
+crucial/period.tab 
+In the core rulebook/comma.tab starting Hit Points range from /five.tnum to /seven.tnum/period.tab 
+Most classes have a starting HP of /six.tnum/period.tab Core classes with the 
+Codex domain have lower HP (bard and wizard both have /five.tnum)/comma.tab 
+which compensates for the fact that the Codex domain is the 
+only domain in the core rulebook that has grimoires/comma.tab allowing 
+a character to gain multiple spells from one domain card/period.tab 
+On the other end/comma.tab core classes with the Valor domain have 
+higher starting HP (guardian and seraph both have /seven.tnum)/period.tab Valor is 
+the domain of protection/comma.tab and characters who have access to 
+this domain are expected to absorb and endure hits meant for 
+others/period.tab 
+If you’re planning to give a class much higher or lower starting 
+HP/comma.tab keep in mind what can happen at the extremes: starting 
+with /three.tnum or fewer HP means a level /one.tnum character could mark all 
+of their HP from a single blow and be forced to make a death 
+move (since attacks can cause a character to mark up to /three.tnum 
+HP at once)/period.tab Similarly/comma.tab starting HP at /one.tnum/zero.tnum or above requires a 
+minimum of four attacks to force a level /one.tnum character to make a 
+death move/period.tab And since the giant ancestry grants an additional 
+HP at level /one.tnum/comma.tab even starting with HP of /nine.tnum can also lead to that 
+eventuality/period.tab We’ve found that /five.tnum to /seven.tnum is the sweet spot—it 
+gives characters enough to work with while leaving an opening 
+for danger and thrill/period.tab
+BALANCING EVASION  
+AND HIT POINTS 
+Most classes in the core rulebook have a combined Evasion 
+and HP of around /one.tnum/six.tnum/comma.tab so you can use that number as a rough 
+target when setting starting Evasion and HP for your own 
+classes/period.tab 
+There may be reasons to aim higher or lower than a total of 
+/one.tnum/six.tnum/comma.tab however/period.tab A lower total can be a way of balancing other 
+elements of the class that are particularly strong/period.tab Conversely/comma.tab 
+other classes may need a higher total to pay the resource 
+
+===== PAGE 12 =====
+costs of their abilities and features/period.tab Balancing Evasion and Hit 
+Points around a class’s unique features helps players feel like 
+their characters can equally shine in their own ways/period.tab
+HOPE FEATURE 
+Each class has a Hope Feature that does something powerful 
+and thematically important to that class/period.tab In the core rulebook/comma.tab 
+each class spends /three.tnum Hope to use this feature/comma.tab but that isn’t 
+a hard and fast rule/period.tab However/comma.tab keep in mind that the more 
+scars a character has/comma.tab the less Hope they have available/period.tab If a 
+character has four or more scars/comma.tab this can cut oﬀ access to 
+a Hope Feature—so an even higher Hope cost will be even 
+more severely impacted by scars! 
+Additionally/comma.tab keep in mind when crafting Hope Features that 
+the player is spending their character’s Hope—try to make 
+the feature thematically align with that concept where you 
+can/period.tab These features are meant to represent extraordinary 
+eﬀort/comma.tab when the character is digging deep to push themselves 
+beyond their normal capabilities/period.tab This contrasts with the 
+other class features/comma.tab which represent each class's primary 
+capabilities/period.tab 
+From a mechanical perspective/comma.tab Hope Features are a good 
+outlet for a character who’s holding /five.tnum or /six.tnum Hope/comma.tab providing a 
+way to spend a signiﬁcant number of Hope so they don’t miss 
+the opportunity to earn more during subsequent rolls/period.tab 
+Some Hope Features give scene/hyphen.tablong buﬀs to the character/comma.tab 
+such as the warrior’s “No Mercy/comma.tab” while others provide one/hyphen.tab
+time beneﬁts/comma.tab such as the guardian’s “Frontline T ank/period.tab” Most 
+Hope Features can be used multiple times in a scene/comma.tab though 
+the high cost makes it rare to gain enough Hope to use them 
+more than once/period.tab But rare is not impossible—and in a long/comma.tab 
+climactic scene/comma.tab there might be enough rolls with Hope for 
+a character to activate this powerful ability multiple times/comma.tab 
+so keep that possibility in mind when creating new Hope 
+Features/period.tab
+RULE OF SIX AND TWELVE 
+Many elements in the game work in sets of six/period.tab Characters 
+start with /six.tnum Hope slots/comma.tab /six.tnum Stress slots/comma.tab and most classes have 
+/six.tnum starting HP/period.tab The maximum value a trait’s modiﬁer will reach 
+is usually /six.tnum/comma.tab and the highest a character’s Proﬁciency typically 
+reaches is also /six.tnum/period.tab The GM can hold a maximum of /one.tnum/two.tnum Fear/comma.tab 
+and /one.tnum/two.tnum is also the maximum number of Armor Slots/period.tab This 
+structure helps create parallels and equivalencies across these 
+mechanics/comma.tab where trading one resource for another (such as 
+spending a Hope to clear a Stress) doesn’t break the game’s 
+metacurrency economy/period.tab In general/comma.tab we recommend either 
+using existing elements in your mechanics or keeping to the 
+same six/hyphen.tabbased structure/period.tab
+CLASS FEATURE 
+Class Features are the “big idea” that deﬁnes that class and 
+its place in the narrative/period.tab Since they lack the high Hope cost of 
+the Hope Features/comma.tab they’re intended to be used consistently/period.tab 
+For example/comma.tab a druid’s Class Features are “Beastform” and 
+“Wildtouch/comma.tab” while their Hope Feature is “Evolution/period.tab” Druids 
+have a powerful connection to nature (“Wildtouch”) and can 
+transform into animals (“Beastform”)/comma.tab and they can use these 
+abilities frequently/period.tab Then/comma.tab when the situation calls for them 
+to step up to the challenge/comma.tab they can enhance the normal 
+capabilities of the animal (“Evolution”)/period.tab 
+Meanwhile/comma.tab a seraph’s Class Feature is “Prayer Dice” and 
+their Hope Feature is “Life Support/period.tab” Seraphs can adjust the 
+outcome of an event to assist an ally or blunt attacks using the 
+power of their god (“Prayer Dice”)/comma.tab and when stronger support 
+is needed/comma.tab they can spend more Hope to heal their allies 
+through will and faith (“Life Support”)/period.tab 
+Some Class Features do have costs/comma.tab such as the ranger’s 
+“Focus” or the druid’s “Beastform/comma.tab” but those costs generally 
+don’t exceed /one.tnum Hope or Stress because they’re meant to be 
+used frequently/period.tab 
+Class Features are also one of the only places in the game 
+where you have space to write directly on features (such as 
+the wizard’s “Strange Patterns” feature/comma.tab where the player can 
+choose and write down what number they want to use for 
+the feature’s eﬀect)/period.tab Consider how you could make space for 
+players to add details to their Class Feature/comma.tab where applicable/period.tab  
+Daggerheart also avoids requiring players to take certain 
+domain cards in order for their Class Feature to function—in 
+other words/comma.tab if the Class and Subclass structure represents 
+a skill tree/comma.tab the domain cards provide expansion horizontally 
+from the Class Feature/comma.tab not vertically/period.tab 
+The Class Feature is far and away the most important part of 
+deﬁning the class mechanically/comma.tab and it often requires the most 
+playtesting to ensure it doesn’t step on the toes of domain 
+cards/period.tab Spend the time and playtest to make sure you get it 
+right! 
+INVENTORY 
+When crafting the inventory options for a class/comma.tab focus on 
+providing a choice between two objects that inform the kind of 
+character the player is leaning toward/period.tab Because they provide 
+no mechanical beneﬁt/comma.tab these items should support or augment 
+the player’s decisions about their character’s backstory and 
+inspire them to think more deeply about why their character 
+would be carrying that object/period.tab 
+For example/comma.tab you could interpret the warrior’s choice between 
+a sharpening stone and a portrait of a lover as a question 
+about their character’s inner motivation—are they ﬁghting 
+for themselves or for somebody else? When deciding upon 
+these items/comma.tab try to make them narratively interesting and 
+distinct while still being ﬂexible enough to interpret in several 
+diﬀerent ways/period.tab Well/hyphen.tabchosen class items allow players to give 
+other players and the GM a peek behind the curtain at the 
+character’s core personality/period.tab
+LOOK 
+For a character’s look/comma.tab you only need to modify the clothes 
+and the personality (though you can make other changes as 
+you see ﬁt)/period.tab When making the list of clothing/comma.tab think about the 
+traditional ways that class might be represented in dress/comma.tab but 
+also try to include a few non/hyphen.tabstandard options! Sometimes an 
+unexpected path will lead the player to make an interesting 
+choice about their character they wouldn’t have otherwise 
+considered/period.tab 
+
+===== PAGE 13 =====
+PERSONALITY 
+The personality is a similar approach—oftentimes there are 
+classic ways you’d expect a class to act/comma.tab but some unexpected 
+variation can provide a fun twist on the trope/period.tab Personalities 
+should come in the form of a noun/comma.tab not an adjective—this 
+allows for some deeper/comma.tab more layered interpretations from 
+the player/period.tab For example/comma.tab having the personality of a lawyer 
+is probably very diﬀerent than having the personality of an 
+elephant/period.tab But how exactly that diﬀers is up to the way the 
+player views a lawyer or an elephant/period.tab The important thing 
+is not creating a strictly deﬁned personality handed to the 
+player to inhabit/comma.tab but rather giving them a jumping/hyphen.taboﬀ point/comma.tab 
+informed by their own life experience/comma.tab that they can use to 
+breathe life into the character/period.tab
+BACKGROUND QUESTIONS 
+Background questions are built by identifying three important 
+areas of a character’s life that might have inﬂuenced their 
+journey to becoming their chosen class/period.tab T aken together/comma.tab the 
+answers to these questions should give some sense of the 
+character’s goals or the initial trajectory of their character 
+arc/period.tab Background questions are also a big area where the 
+player gets to contribute to the game’s worldbuilding/period.tab Most 
+importantly/comma.tab the player’s answers should provide the GM with 
+narrative fodder they can use when building out the bones of 
+the coming story/period.tab When crafting these questions/comma.tab think about 
+what information you might ﬁnd useful as a GM/period.tab Consider 
+how you might hook someone who plays this class into a 
+campaign’s story (such as a bad guy from their backstory 
+that you can highlight/comma.tab an NPC they care about/comma.tab or an item of 
+power they’re searching for) and focus on prompts that point 
+you to those answers/period.tab
+CONNECTION QUESTIONS 
+Connection questions are all about the ways characters of this 
+class might interface with the other characters at the table/period.tab 
+When creating connection questions/comma.tab try to hone in on what 
+dynamics make your new class interesting and how those can 
+be represented through a character’s relationships/period.tab Consider 
+the spectrum of what a connection can be when tackling these 
+questions—we generally try to give them one that is positive/comma.tab 
+one that is somewhat contentious/comma.tab and one that is particularly 
+ﬂavorful for the class/comma.tab usually neutral or positive/period.tab
+SUBCLASSES
+Building a subclass is about crafting the more speciﬁc ways a 
+class might be played and creating mechanics that reinforce 
+that playstyle/period.tab For example/comma.tab in the subclasses for the rogue 
+in the core rulebook/comma.tab the Nightwalker is built for people who 
+want to jump in and out of shadows and stay hidden/comma.tab one very 
+common trope of the rogue/period.tab On the other hand/comma.tab the Syndicate 
+is built for players who want to have a contact everywhere and 
+play a more suave or socially inclined rogue/period.tab  
+Because the Syndicate’s mechanical eﬀect is much more 
+roleplay/hyphen.tabfocused/comma.tab some battle/hyphen.tabinclined players may not give it 
+a second glance/period.tab In contrast/comma.tab those who are focused on their 
+character’s connections and contributing collaboratively to the 
+narrative might ﬁnd themselves drawn to the Syndicate/period.tab The 
+point of creating subclasses is to provide a variety of options 
+for diﬀerent players to choose from/period.tab 
+If your class includes a domain that requires spellcasting/comma.tab be 
+sure to include a Spellcast trait/period.tab Most subclasses within a 
+class share the same Spellcast trait/comma.tab but you can diverge from 
+the standard if it suits the class/period.tab
+SUBCLASS NAME 
+If other subclasses for a class already have a name/comma.tab such 
+as the wizard’s School of Knowledge and School of War/comma.tab 
+the name of your new subclass should follow the same 
+convention/period.tab If you’re creating the ﬁrst subclass for a new class/comma.tab 
+consider what naming convention sounds best when said 
+with the class’s name/period.tab Single/hyphen.tabword adjectives and nouns are 
+the most common/comma.tab such as Wayﬁnder ranger or Nightwalker 
+rogue/comma.tab but we also use evocative phrases that describe the 
+class or its playstyle/comma.tab such as Warden of the Elements druid or 
+Call of the Slayer warrior/period.tab
+ART 
+Every subclass includes a piece of art that captures its 
+general aesthetic/period.tab These pieces typically focus on a character/comma.tab 
+showcasing them in a cinematic moment that communicates a 
+key feature or theme related to the subclass/period.tab If you’re creating 
+a subclass for an existing class/comma.tab look at the art for its other 
+subclasses to ensure your new art won’t be too similar in 
+framing/comma.tab action/comma.tab or ancestry/period.tab The three subclass cards will all 
+use the same art/period.tab
+SUBCLASS CARDS 
+Once you have a name and visual style for your subclass/comma.tab you’ll 
+build out its three subclass cards: foundation/comma.tab specialization/comma.tab 
+and mastery/period.tab If you’re unsure of how to apply the design 
+advice below for these three cards/comma.tab don’t worry! The upcoming 
+“Subclass Design Example” section provides examples with 
+further explanations/period.tab 
+For the foundation/comma.tab determine the deﬁning characteristic of 
+the subclass you would like to highlight at character creation/comma.tab 
+then build one or two mechanics that capture that concept/period.tab 
+If the subclass has a Spellcast trait/comma.tab it should be listed on this 
+card/period.tab  
+For the specialization/comma.tab consider how you can build on the 
+narrative or mechanical concept the foundation introduced/period.tab 
+This might improve an aspect of that mechanic/comma.tab add an 
+additional mechanic that synergizes with the foundation/comma.tab or 
+create an entirely new mechanic that reinforces the story the 
+subclass is telling/period.tab 
+For the mastery/comma.tab you’ll build a capstone eﬀect that carries the 
+subclass through the ﬁnal three levels of the campaign/period.tab The 
+
+===== PAGE 14 =====
+same advice from building a specialization applies here/comma.tab but 
+remember that the game’s complexity ramps up in its ﬁnal 
+levels/period.tab You might be tempted to make the mastery feature(s) 
+the most complex/comma.tab and while you certainly can/comma.tab consider how 
+a simpler eﬀect might go just as far toward achieving the 
+subclass’s fantasy/period.tab
+The following list contains important things to keep in mind 
+when crafting subclass mechanics: 
+Balance Subclass Cards: Look at other subclass cards/comma.tab 
+especially those in the class you’re working in/comma.tab and consider 
+why a player would choose one over the other/period.tab For example/comma.tab if 
+one option is clearly more mechanically weak without having 
+some other appeal or cost/comma.tab you’ll want to change the concept 
+or mechanic to bring it in line with the game’s balance/period.tab 
+Simplify Wording: You only have the space available on the 
+card/comma.tab so keep your mechanics streamlined and focused/period.tab If it 
+doesn’t ﬁt on the card/comma.tab it’s too long to be a subclass mechanic/period.tab 
+Avoid Game/hyphen.tabBreaking Combinations: Make sure your 
+mechanics don’t intersect with another card or feature in an 
+unexpected way/period.tab Synergy between features is great when it’s 
+intended/comma.tab but can be distracting or even game/hyphen.tabbreaking when 
+unintended/period.tab The best way to ensure there aren’t any problems 
+with your mechanics is to playtest the class/comma.tab even if that 
+means building many characters and playing each through 
+playtest sessions on your own/period.tab
+FEATURE NAMES 
+Every feature on a subclass card needs a name/period.tab These names 
+don’t have a set format/comma.tab but they tend to err on the side of 
+brevity/period.tab It’s usually best to use a single word or short phrase 
+that provides quick context for what that feature does/period.tab This 
+especially helps players who are scrambling to ﬁnd a feature 
+they know they have in a stressful moment at the table/period.tab 
+SUBCLASS DESIGN EXAMPLE 
+The following section reprints the Nightwalker rogue from the 
+core rulebook/comma.tab but we have added annotations to explain our 
+design choices for this subclass/period.tab
+NIGHTWALKER ROGUE 
+SPELLCAST TRAIT 
+Finesse 
+Finesse is the trait for stealth and precision/comma.tab a great ﬁt for rogues 
+in general and especially for a subclass focused on stealth and 
+shadows/period.tab
+FOUNDATION FEATURE 
+Shadow Stepper: You can move from shadow to shadow/period.tab 
+When you move into an area of darkness or a shadow cast 
+by another creature or object/comma.tab you can mark a Stress to 
+disappear from where you are and reappear inside another 
+shadow within Far range/period.tab When you reappear/comma.tab you are 
+Cloaked/period.tab 
+“Shadow Stepper” gives the Nightwalker a special form of 
+movement—they can disappear into and travel through 
+shadows/period.tab In synergy with their core features/comma.tab “Shadow 
+Stepper” makes the rogue reappear Cloaked/comma.tab which then 
+means they’re set up to maintain their stealth or execute a 
+deadly “Sneak Attack/period.tab” This special movement form creates 
+a distinct way for the Nightwalker to interact with the world 
+and express their skills as a rogue/period.tab
+SPECIALIZATION FEATURES 
+Dark Cloud: Make a Spellcast Roll (/one.tnum/five.tnum)/period.tab On a success/comma.tab 
+create a temporary dark cloud that covers any area within 
+Close range/period.tab Anyone in this cloud can’t see outside of it/comma.tab 
+and anyone outside of it can’t see in/period.tab You’re considered 
+Cloaked from any adversary for whom the cloud blocks line 
+of sight/period.tab
+Adrenaline: When you’re Vulnerable/comma.tab add your level to your 
+damage rolls/period.tab
+“Dark Cloud” builds on “Shadow Stepper” by giving the 
+Nightwalker the ability to create a cloud of darkness/comma.tab which 
+they can then move through/period.tab This adds ﬂexibility and utility 
+to the special movement granted by “Shadow Stepper/comma.tab” 
+while also allowing the Nightwalker to provide visual cover 
+in two ways (from inside out and outside in)/period.tab “Dark Cloud” 
+requiring a Spellcast Roll means that creating the cloud 
+presents some risk and may have unforeseen consequences 
+(since “Dark Cloud” can generate Fear for the GM/comma.tab while 
+“Shadow Stepper/comma.tab” which only requires marking a Stress/comma.tab 
+can’t generate Fear)/period.tab 
+Meanwhile/comma.tab “Adrenaline” allows the Nightwalker to feel 
+conﬁdent putting themself in danger by incentivizing them 
+to get into situations where they are Vulnerable/comma.tab which now 
+gives them a damage bonus/period.tab
+MASTERY FEATURES 
+Fleeting Shadow: Gain a permanent +/one.tnum bonus to your 
+Evasion/period.tab You can use your “Shadow Stepper” feature to 
+move within Very Far range/period.tab 
+Vanishing Act: Mark a Stress to become Cloaked at any 
+time/period.tab When Cloaked from this feature/comma.tab you automatically 
+clear the Restrained condition if you have it/period.tab You remain 
+Cloaked in this way until you roll with Fear or until your next 
+rest/period.tab
+“Fleeting Shadow” and “Vanishing Act” both build on the 
+“Shadow Stepper” foundation feature/period.tab “Fleeting Shadow” 
+gives it a better range/comma.tab and “Vanishing Act” empowers it by 
+having it also clear Restrained and extending the duration of 
+Cloaked to last until a roll with Fear or a rest/period.tab  
+“Fleeting Shadow” also gives a bonus to Evasion to make it 
+even harder to hit the rogue when they’re teleporting into 
+danger and becoming Vulnerable to deal even more damage/period.tab
+
+===== PAGE 15 =====
+ADVERSARIES 
+The core rulebook already contains some guidance for building your own adversaries (see the “Improvising Adversaries” section 
+on page /two.tnum/zero.tnum/eight.tnum and the explanations of adversary types on pages /one.tnum/nine.tnum/eight.tnum–/two.tnum/zero.tnum/seven.tnum)/comma.tab but in this section/comma.tab we will go into a bit more depth/period.tab  
+For benchmark statistics to consider when creating new adversaries/comma.tab a great reference is the Improvised Statistics by Tier table 
+on page /two.tnum/zero.tnum/eight.tnum of the core rulebook/comma.tab which has been reprinted below for convenience/period.tab 
+Improvised Statistics by Tier
+Adversary Statistic Tier 1 Tier 2 Tier 3 Tier 4
+Attack Modiﬁer +/one.tnum +/two.tnum +/three.tnum +/four.tnum
+Damage Dice /one.tnumd/six.tnum+/two.tnum to /one.tnumd/one.tnum/two.tnum+/four.tnum /two.tnumd/six.tnum+/three.tnum to /two.tnumd/one.tnum/two.tnum+/four.tnum /three.tnumd/eight.tnum+/three.tnum to /three.tnumd/one.tnum/two.tnum+/five.tnum /four.tnumd/eight.tnum+/one.tnum/zero.tnum to /four.tnumd/one.tnum/two.tnum+/one.tnum/five.tnum
+Diﬃculty /one.tnum/one.tnum /one.tnum/four.tnum /one.tnum/seven.tnum /two.tnum/zero.tnum
+Damage Thresholds Major /seven.tnum/Severe /one.tnum/two.tnum Major /one.tnum/zero.tnum/Severe /two.tnum/zero.tnum Major /two.tnum/zero.tnum/Severe /three.tnum/two.tnum Major /two.tnum/five.tnum/Severe /four.tnum/five.tnum
+HIT POINTS
+Choosing or adjusting the number of Hit Points an adversary has is about deciding how long you want them around in a ﬁght/period.tab 
+Use the guidelines below for assigning Hit Points/period.tab
+Hit Points Guidelines
+/one.tnum These adversaries will be defeated in a single successful hit/comma.tab regardless of damage dealt/period.tab They do not 
+require any damage thresholds/period.tab Use this when the adversary is meant to be cannon fodder/comma.tab like a Minion/period.tab
+/two.tnum These adversaries can be defeated in one hit and will deﬁnitely go down in two/period.tab They only require a Major 
+threshold/period.tab Use this when the adversary should be stronger than a Minion/comma.tab but still be fairly quick to defeat/period.tab
+/three.tnum These adversaries could be defeated in one big hit/period.tab Use this when the adversary is meant to take a few hits 
+(or one instance of Severe damage) before it is gone/period.tab
+/four.tnum/hyphen.tab/six.tnumThese adversaries are the safest bet in a ﬁght if you want them to last for a few hits but not take forever to 
+defeat/period.tab If you’re in doubt about how many Hit Points to give a Standard adversary/comma.tab this is a good range/period.tab
+/seven.tnum/hyphen.tab/nine.tnum
+These adversaries are tougher than usual/comma.tab so they will typically take longer to defeat/period.tab Use this when you 
+want a stronger or scarier adversary that will likely be around for the whole ﬁght/period.tab Be cautious of how many 
+adversaries you use with this many Hit Points/comma.tab as it can cause the battle to drag on/period.tab
+/one.tnum/zero.tnum+
+These adversaries are the most diﬃcult to defeat/comma.tab and implementing them will usually make the battle 
+last signiﬁcantly longer/period.tab You should typically only use one of these adversaries per ﬁght/comma.tab often with smaller 
+lackeys that have fewer Hit Points/period.tab
+Keep in mind that the combination of both an adversary’s Hit 
+Points and Diﬃculty will be the biggest determining factors 
+for how long a battle lasts/period.tab If you want the ﬁght to be fast and 
+brutal/comma.tab raise the adversary’s attack bonus and damage/comma.tab but 
+lower their Hit Points and/or Diﬃculty/period.tab Then/comma.tab spend Fear to 
+utilize their attacks before they’re gone/period.tab On the other hand/comma.tab if 
+you are building a prolonged boss battle at the end of an arc 
+that could take half the session or more/comma.tab consider bumping up 
+the adversary’s Hit Points to keep them in the battle longer/period.tab 
+Alternatively/comma.tab you might utilize a Phase Change feature to 
+continue the ﬁght after they’ve marked all their Hit Points/period.tab For 
+more on Phase Changes/comma.tab see page /one.tnum/eight.tnum/zero.tnum in the core rulebook/period.tab
+If you’re building adversaries for a larger or smaller party 
+(either more than /five.tnum or fewer than /three.tnum players)/comma.tab also consider 
+adjusting the number of Hit Points by /one.tnum or /two.tnum compared to 
+what you’d typically use/period.tab The Battle Point system in the core 
+book usually keeps ﬁghts fairly balanced/comma.tab but sometimes 
+adversaries can become far too easy (or an absolute slog) 
+with an irregular number of players/period.tab When in doubt/comma.tab consider 
+what will make the ﬁght fun and allow everyone in the party to 
+make a few attacks while not allowing the battle to drag on for 
+too long/period.tab You can always adjust on the ﬂy by spending Fear as 
+needed/period.tab
+
+===== PAGE 16 =====
+ATTACK MODIFIERS
+When creating or scaling adversaries/comma.tab you can set their attack 
+modiﬁer to the default for the adversary’s tier/comma.tab then adjust 
+up or down depending on how often you want them to hit/period.tab 
+You can increase or decrease an adversary’s attack modiﬁer 
+by up to /four.tnum points when you want the foe to be more or less 
+likely to land a blow/period.tab You might balance an adversary with 
+an especially powerful attack by giving them a lower attack 
+modiﬁer (especially if they’re a Bruiser) or give an adversary 
+who doesn’t do as much damage a higher attack modiﬁer so 
+that they can wear the PCs down a bit at a time/period.tab 
+Bruisers/comma.tab Minions/comma.tab and Social adversaries tend to have lower 
+attack modiﬁers/period.tab Ranged adversaries have higher attack 
+modiﬁers/comma.tab while Solos and Leaders tend to have the highest/period.tab
+ADVERSARY DAMAGE  
+As a general rule/comma.tab adversary damage pools should have 
+a number of dice equal to the adversary’s tier/period.tab When 
+determining their damage die/comma.tab consider the following advice: 
+• Bruisers and Solos tend to have the highest damage/comma.tab often 
+using d/one.tnum/zero.tnums or d/one.tnum/two.tnums/period.tab 
+• Hordes start with a higher damage pool (d/eight.tnums or d/one.tnum/zero.tnums)/period.tab 
+When they’ve marked half their HP/comma.tab their damage pool is 
+roughly reduced to half (per their “Horde” feature)/comma.tab usually 
+to d/four.tnums and d/six.tnums/period.tab 
+• Leaders usually have higher damage pools (d/one.tnum/zero.tnums) if they’re 
+meant to be powerful threats individually in addition to 
+their command capabilities/period.tab If their danger is more in their 
+ability to direct other adversaries/comma.tab their damage may be 
+lower (d/eight.tnums)/period.tab 
+• Minions deal ﬂat damage instead of a rolled dice pool/period.tab 
+• Ranged adversaries often have slightly higher damage 
+(d/eight.tnums or d/one.tnum/zero.tnums)/period.tab 
+• Social and Supports often have the lowest damage/comma.tab often 
+using d/four.tnums and d/six.tnums/period.tab 
+• Skulks and Standards often use d/six.tnums or d/eight.tnums/period.tab
+DAMAGE BONUSES  
+Many adversaries’ damage pools have ﬂat bonuses in 
+addition to dice/period.tab These bonuses are there to push an 
+adversary’s damage more consistently into a certain band of 
+results—usually the PCs’ average damage thresholds in the 
+corresponding tier/period.tab If you want an adversary to consistently do 
+higher damage/comma.tab you can give them a larger ﬂat damage bonus/comma.tab 
+then use smaller damage dice to keep the average result 
+within the bounds for the tier/period.tab
+SCALING ADVERSARIES 
+You’re preparing an encounter for your level /one.tnum group but want 
+to use the assassin adversaries/period.tab You could just tweak the Tier 
+/one.tnum bandits/comma.tab but decide instead to scale down the assassins/period.tab You 
+start with the Assassin Poisoner/comma.tab as you plan to use a poisoner 
+and some minions for this ﬁrst encounter/period.tab
+The ﬁrst step in adjusting the Assassin Poisoner down to Tier 
+/one.tnum is reducing the Diﬃculty from /one.tnum/four.tnum to /one.tnum/two.tnum so level /one.tnum characters 
+can frequently succeed against them/period.tab Then drop the attack 
+modiﬁer by /one.tnum/comma.tab since Tier /one.tnum characters will have lower Evasion 
+scores/period.tab 
+Next/comma.tab lower their damage from /two.tnumd/eight.tnum+/one.tnum to /one.tnumd/eight.tnum—they’ll still 
+be capable of frequently dealing Major damage to a level /one.tnum 
+character/period.tab 
+Then take their damage thresholds from Major /eight.tnum / Severe /one.tnum/six.tnum 
+to Major /five.tnum / Severe /one.tnum/zero.tnum/period.tab The Assassin Poisoner isn’t meant to 
+be tough/comma.tab so you can leave the HP and Stress as is/period.tab It’ll still 
+take a strong blow from a level /one.tnum character to deal Severe 
+damage/period.tab  
+Finally/comma.tab you decide to remove the “Grindletooth Poison” 
+feature entirely for this Tier /one.tnum version to make the adversary 
+slightly less deadly/period.tab You can leave “Fumigation” as is/comma.tab since it 
+doesn’t deal damage or have a reaction roll with a Diﬃculty/period.tab 
+The Tier /one.tnum version of the Assassin Poisoner now looks like this:
+ASSASSIN POISONER
+Tier  Skulk
+A cunning scoundrel skilled in both poisons and ambushing/period.tab
+Motives & Tactics: Anticipate/comma.tab get paid/comma.tab kill/comma.tab taint food and water
+Diﬃ   culty: /one.tnum/four.tnum | Thresholds: /eight.tnum//one.tnum/six.tnum | HP: /four.tnum | Stress: /four.tnum
+ATK: +/three.tnum | Poisoned Throwing Dagger: Close | /two.tnumd/eight.tnum+/one.tnum phy
+Experience: Intrusion +/two.tnum
+FEATURES
+Grindletooth Venom /hyphen.tab Passive: T argets who mark HP from the 
+Assassin’s attacks are Vulnerable until they clear a HP/period.tab
+Out of Nowhere /hyphen.tab Passive: The Assassin has advantage on attacks 
+if they are Hidden/period.tab
+Fumigation /hyphen.tab Action: Drop a smoke bomb that ﬁ  lls the air within 
+Close range with smoke/comma.tab Dizzying all targets in this area/period.tab Dizzied 
+targets have disadvantage on their next action roll/comma.tab then clear the 
+condition/period.tab
+        
+ASSASSIN POISONER
+Tier  Skulk
+A cunning scoundrel skilled in both poisons and ambushing/period.tab
+Motives & Tactics: Anticipate/comma.tab get paid/comma.tab kill/comma.tab taint food and water
+Diﬃ   culty: /one.tnum/two.tnum | Thresholds: /five.tnum//one.tnum/zero.tnum | HP: /four.tnum | Stress: /four.tnum
+ATK: +/two.tnum | Poisoned Throwing Dagger: Close | /one.tnumd/eight.tnum phy
+Experience: Intrusion +/two.tnum
+FEATURES
+Out of Nowhere /hyphen.tab Passive: The Assassin has advantage on attacks 
+if they are Hidden/period.tab
+Fumigation /hyphen.tab Action: Drop a smoke bomb that ﬁ  lls the air within 
+Close range with smoke/comma.tab Dizzying all targets in this area/period.tab Dizzied 
+targets have disadvantage on their next action roll/comma.tab then clear the 
+condition/period.tab
+        
+
+
+===== PAGE 17 =====
+If you were instead scaling the Tier /two.tnum Assassin Poisoner up 
+to Tier /three.tnum/comma.tab you could increase their Diﬃculty/comma.tab attack modiﬁer/comma.tab 
+damage/comma.tab and damage thresholds/period.tab
+If you were adapting the Assassin Poisoner to Tier /four.tnum/comma.tab consider 
+increasing their Diﬃculty/comma.tab attack modiﬁer/comma.tab damage/comma.tab damage 
+thresholds/comma.tab and HP/period.tab You can also increase the bonus of their 
+Experiences and/comma.tab if applicable/comma.tab add new ones/period.tab 
+Adding a new feature or two is a great way to scale up the 
+threat for Tier /four.tnum/comma.tab as well (such as “On the Move” below)/period.tab The 
+Assassin Poisoner doesn’t have a reaction/comma.tab so that’s a great 
+place to start when adding a feature/period.tab
+ADVERSARY FEATURES 
+There are three types of features for adversaries and 
+environments: actions/comma.tab reactions/comma.tab and passives/period.tab We 
+recommend reading the “Adversary Features” section on 
+pages /one.tnum/nine.tnum/four.tnum–/one.tnum/nine.tnum/six.tnum of the core rulebook/comma.tab then supplementing it 
+with the information presented in this section/period.tab 
+Giving adversaries a mix of feature types helps round 
+them out and oﬀers GMs a variety of tools for using those 
+adversaries during a scene/period.tab Passives set a baseline for how an 
+adversary operates/comma.tab actions let the GM spotlight adversaries 
+to act in ways that achieve their narrative goals/comma.tab and reactions 
+allow the GM to respond to the PCs without needing a GM 
+turn/period.tab 
+Adversary features are always listed in the following order: 
+passives/comma.tab actions/comma.tab then reactions/period.tab Within these categories/comma.tab 
+they are arranged in whatever order makes sense for the 
+adversary/period.tab
+HOW TO A VOID GM OVERLOAD
+The biggest danger in adversary design is adding so many 
+features that the GM playing the adversary suﬀers from 
+decision paralysis—they stress about which features to 
+use/comma.tab worry about forgetting reaction triggers/comma.tab and so on/period.tab 
+GMs typically manage several diﬀerent adversaries in a 
+single scene/comma.tab often alongside an environment/period.tab Limiting an 
+adversary’s features to only the most signiﬁcant and impactful 
+ideas protects GMs from that overload and allows them to 
+make additional narrative choices about the adversary/period.tab In 
+particular/comma.tab be aware of adding too many reactions/comma.tab as these 
+tend to be the heaviest passive cognitive load for a GM/period.tab  
+The following list has notes about adversary types and their 
+number of features:
+• Minions and Hordes tend to have the fewest features/comma.tab 
+as their role in a scene is usually smaller in scope/comma.tab even if 
+there are many of them/period.tab  
+• Leaders and Social adversaries typically have more than 
+the average number of features/comma.tab representing the greater 
+challenge they pose/period.tab Leaders’ actions will range from their 
+own individual abilities to features that boost their forces 
+or summon more troops/period.tab Social adversaries provide GMs 
+with more tools for interpersonal scenes/comma.tab as their abilities 
+don’t interact as much with Daggerheart’s combat system/period.tab 
+• Solos often have more features than other adversaries/comma.tab 
+as they tend to be the cornerstone of a scene/period.tab Solos are 
+often accompanied by a smaller range of other adversaries 
+(such as Standards or Minions) rather than being one of 
+possibly a half/hyphen.tabdozen diﬀerent individual adversaries/comma.tab so 
+it’s easier for a GM to allot more of their attention to one 
+complicated adversary/period.tab
+ASSASSIN POISONER
+Tier  Skulk
+A cunning scoundrel skilled in both poisons and ambushing/period.tab
+Motives & Tactics: Anticipate/comma.tab get paid/comma.tab kill/comma.tab taint food and water
+Diﬃ   culty: /one.tnum/six.tnum | Thresholds: /one.tnum/five.tnum//three.tnum/zero.tnum | HP: /four.tnum | Stress: /four.tnum
+ATK: +/four.tnum | Poisoned Throwing Dagger: Close | /three.tnumd/eight.tnum+/four.tnum phy
+Experience: Intrusion +/two.tnum
+FEATURES
+Grindletooth Venom /hyphen.tab Passive: T argets who mark HP from the 
+Assassin’s attacks are Vulnerable until they clear a HP/period.tab
+Out of Nowhere /hyphen.tab Passive: The Assassin has advantage on attacks 
+if they are Hidden/period.tab
+Fumigation /hyphen.tab Action: Drop a smoke bomb that ﬁ  lls the air within 
+Close range with smoke/comma.tab Dizzying all targets in this area/period.tab Dizzied 
+targets have disadvantage on their next action roll/comma.tab then clear the 
+condition/period.tab
+        
+ASSASSIN POISONER
+Tier  Skulk
+A cunning scoundrel skilled in both poisons and ambushing/period.tab
+Motives & Tactics: Anticipate/comma.tab get paid/comma.tab kill/comma.tab taint food and water
+Diﬃ   culty: /one.tnum/nine.tnum | Thresholds: /two.tnum/one.tnum//three.tnum/five.tnum | HP: /five.tnum | Stress: /four.tnum
+ATK: +/five.tnum | Poisoned Throwing Dagger: Close | /four.tnumd/eight.tnum+/eight.tnum phy
+Experience: Dirty Fighting +/three.tnum/comma.tab Intrusion +/three.tnum
+FEATURES
+Grindletooth Venom /hyphen.tab Passive: T argets who mark HP from the 
+Assassin’s attacks are Vulnerable until they clear a HP/period.tab
+Out of Nowhere /hyphen.tab Passive: The Assassin has advantage on attacks 
+if they are Hidden/period.tab
+Fumigation /hyphen.tab Action: Drop a smoke bomb that ﬁ  lls the air within 
+Close range with smoke/comma.tab Dizzying all targets in this area/period.tab Dizzied 
+targets have disadvantage on their next action roll/comma.tab then clear the 
+condition/period.tab
+One the Move /hyphen.tab Reaction: After the Assassin makes an attack/comma.tab they 
+can mark a Stress to move up to Close range even if they have 
+already moved during this GM move/period.tab
+        
+
+
+===== PAGE 18 =====
+COMMON ADVERSARY FEATURES 
+In addition to some features that are intrinsic to certain 
+adversary types (such as “Minion” and “Group Attack” for 
+Minions and “Horde” for Hordes)/comma.tab there are a few features that 
+appear multiple times across the core book’s adversaries list/period.tab 
+Below are these features/comma.tab as well as the reasoning behind their 
+frequent inclusion in stat blocks/period.tab
+Momentum /hyphen.tab Reaction: When this adversary makes a 
+successful attack against a PC/comma.tab you gain a Fear/period.tab 
+“Momentum/comma.tab” which is typically seen on Bruisers/comma.tab Leaders/comma.tab 
+and Solos/comma.tab lets these powerful adversaries create additional 
+opportunities for action/comma.tab whether the GM uses that Fear to 
+spotlight other adversaries/comma.tab spotlight the environment/comma.tab or 
+make other GM moves/period.tab A GM will tend to want to frequently 
+spotlight adversaries with “Momentum/comma.tab” as their attacks can 
+create more Fear to then take more moves/period.tab 
+Relentless (X) /hyphen.tab Passive: This adversary can be spotlighted 
+up to X times per GM turn/period.tab Spend Fear as usual to spotlight 
+them/period.tab 
+“Relentless” allows a single adversary to take the spotlight 
+several times during a GM turn/period.tab This feature is especially 
+common on Solo adversaries/comma.tab as it helps them not be 
+overwhelmed by the PCs before they’re able to use all their 
+cool actions/period.tab
+Slow /hyphen.tab Passive: When you spotlight this adversary and they 
+don’t have a token on their stat block/comma.tab they can’t act yet/period.tab 
+Place a token on their stat block and describe what they’re 
+preparing to do/period.tab When you spotlight this adversary and 
+they have a token on their stat block/comma.tab clear the token and 
+they can act/period.tab 
+“Slow” creates adversaries who are very powerful when they 
+can act/comma.tab but who take more resources to spotlight/period.tab Placing the 
+token on an adversary with “Slow” allows the GM to highlight 
+the windup or preparation for a powerful move/comma.tab telegraphing 
+what’s to come while allowing the players time to react/period.tab
+Terrifying /hyphen.tab Passive: When this adversary makes a 
+successful attack/comma.tab all PCs within Close range lose a Hope 
+and you gain a Fear/period.tab 
+“T errifying” is a more powerful version of Momentum/comma.tab 
+generating a Fear and making nearby PCs lose a Hope/period.tab 
+You shouldn’t give an adversary both “T errifying” and 
+“Momentum/comma.tab” since that would generate two Fear per 
+successful attack/period.tab “T errifying” also shows how you can take 
+an existing feature (such as “Momentum”) and make it more 
+powerful to suit your needs if it’s already close to what you 
+wanted/period.tab
+ADVERSARY FEAR FEATURES  
+In most cases/comma.tab features that cost Fear shouldn’t generate 
+Fear/comma.tab as this would create a positive feedback loop where 
+the GM uses that feature repeatedly to keep generating 
+more Fear/period.tab Additionally/comma.tab if you give “Momentum” or another 
+Fear/hyphen.tabgenerating feature to an adversary with “Relentless/comma.tab” 
+you’re setting that adversary up to be very powerful and to 
+play a big part in a scene/period.tab This makes sense for a Solo or 
+another adversary meant to be the climactic centerpiece of an 
+encounter/comma.tab but should be done deliberately and with care/period.tab 
+BALANCING ADVERSARY 
+FEATURES 
+Generally/comma.tab the more powerful an adversary feature is/comma.tab the 
+higher chance it should have a cost/comma.tab whether that be Stress 
+or Fear/period.tab Stress costs naturally limit the number of uses of a 
+feature per scene/comma.tab since most adversaries don’t have a way to 
+clear Stress and a number of PC features cause adversaries to 
+mark Stress/period.tab Fear costs are usually reserved for an adversary’s 
+most powerful features/comma.tab with only a small number costing 
+more than /one.tnum Fear to use/period.tab Fear Features should have a large 
+impact on a scene and ideally create a turning point or reversal 
+in the conﬂict between the adversary and the PCs/period.tab
+ENVIRONMENTS 
+Much like adversaries/comma.tab environments have stat blocks that 
+can provide tools for aﬀecting the PCs and the wider scene/period.tab 
+These stat blocks aren’t restricted to combat—you can use 
+environment stat blocks to enhance any scene/comma.tab from the 
+intrigue of a festive gala to the danger of crumbling ruins/period.tab  
+The structure of environments is very similar to adversaries: 
+speciﬁcally/comma.tab they have a Diﬃculty/comma.tab a tier/comma.tab and features/period.tab That’s 
+intentional/comma.tab since it makes it easier to use the two in tandem/period.tab 
+As a result/comma.tab a lot of the guidance on building and adapting 
+adversaries is also applicable for environments/period.tab As a reminder/comma.tab 
+the design for environments was made to be a structured yet 
+ﬂexible form of preparation and inspiration for GMs to use/period.tab 
+Creating environments can supplement an existing scene or 
+serve as a way to build a scene from the inside out/period.tab 
+The following sections provide guidance for the parts of 
+environment design that are distinct from adversaries/period.tab
+ENVIRONMENT TYPES 
+There are four types of environments/comma.tab each classiﬁed by the 
+role they’re designed to play in a scene: Exploration/comma.tab Social/comma.tab 
+Traversal/comma.tab or Event/period.tab 
+Exploration environments describe a place where PC 
+interactions are focused on mystery and discovery/period.tab Their 
+features represent how PCs can interact with the environment 
+and attempt to gain information/comma.tab such as investigating a scene 
+or searching a library/period.tab Reaction features might involve traps or 
+other consequences for missteps during investigation/period.tab These 
+environments may also have a feature that introduces an 
+adversary who’s either keeping the environment’s secrets or 
+wishes to claim those secrets for their own/period.tab 
+Social environments represent a place or situation that 
+highlights interpersonal challenges/period.tab Combat is possible 
+
+===== PAGE 19 =====
+in these environments/comma.tab but it’s not the most likely form of 
+conﬂict/period.tab Their features tend to focus on special rules for how 
+social rolls (most often Presence) work in the environment/comma.tab 
+the information or assistance that can be gained from 
+people here/comma.tab and the challenges presented by key ﬁgures in 
+the scene/period.tab These challenges could manifest as a bustling 
+marketplace/comma.tab a jester’s mockery in court/comma.tab or the risk of a bar 
+brawl in a local tavern—but all of them help describe what 
+the social dynamics are/comma.tab who holds power/comma.tab what the rules are/comma.tab 
+and what happens when someone breaks those rules/period.tab Social 
+environments’ reaction features often detail how PCs are 
+rebuked for missteps in their socialization/period.tab Understandably/comma.tab 
+Social adversaries are common in Social environments/comma.tab 
+though if things get out of hand/comma.tab a Social environment typically 
+has adversaries more adept at combat waiting in the wings/period.tab  
+Traversal environments focus on the physical obstacles in 
+a space and the diﬃculties of moving through them/period.tab The 
+features set the rules for traversing the environment/comma.tab speciﬁc 
+challenges and obstacles that could appear/comma.tab and ways that 
+the movement/hyphen.tabrelated challenges create opportunities for 
+other threats/period.tab Traversal environments’ reaction features often 
+outline the cost of failure or success with Fear when traveling 
+through the environment/comma.tab whether that comes in the form of 
+Stress/comma.tab damage/comma.tab or allowing an adversary to strike/period.tab 
+Event environments detail speciﬁc occurrences that 
+drastically impact the dynamic of the scene/comma.tab such as a travel 
+sequence interrupted by an Ambush or a rolling hill consumed 
+by a Pitched Battle/period.tab Event environment features detail the 
+exceptional circumstances of the situation/comma.tab the actions taken 
+by the forces involved in the event/comma.tab and the options for PCs 
+caught up in the circumstances (whether it’s to survive what’s 
+happening or to seize the opportunity for action)/period.tab Reaction 
+features often show how a PC could be pulled into the danger 
+of the event or highlight how a PC likely won’t emerge from it 
+unscathed/period.tab
+ENVIRONMENT FEATURES 
+Because environments don’t have Stress slots/comma.tab environment 
+features have either no cost (most common) or a Fear cost 
+(less common)/period.tab Fear costs are generally reserved for impactful 
+features/comma.tab since the cost limits how frequently they can be 
+used/period.tab For example/comma.tab features that introduce new adversaries 
+into the scene often cost Fear and usually shift the spotlight to 
+that adversary so they can act immediately/period.tab 
+Environment features are always listed in the following order: 
+passives/comma.tab actions/comma.tab then reactions/period.tab Within these categories/comma.tab 
+they are arranged in whatever order makes sense for the 
+environment/period.tab 
+ENVIRONMENT FEATURE 
+QUESTIONS 
+When writing the questions that accompany environment 
+features/comma.tab think about what a GM might want to ask players 
+when using the feature/comma.tab what a GM might ask themselves 
+when using the feature/comma.tab or what questions help connect this 
+feature to other events in the scene that may or may not be 
+related to the environment/period.tab
+CREATING ENVIRONMENTS 
+Let’s say you want to make a marketplace environment to 
+organize your ideas and prepare some surprises for the PCs/period.tab 
+Your party is level /one.tnum (Tier /one.tnum)/comma.tab so this environment will need to 
+be Tier /one.tnum to match/period.tab Because you don’t want the challenges 
+to be overly taxing/comma.tab you choose to set the Diﬃculty to /one.tnum/zero.tnum/comma.tab 
+one lower than the /one.tnum/one.tnum recommended in the “Adapting 
+Environments” section on page /two.tnum/four.tnum/two.tnum of the core rulebook/period.tab 
+Next/comma.tab consider the environment’s type—what role do you 
+want the environment to play in the scene? What kind of 
+scene is this going to be/comma.tab and what challenges will the stat 
+block embody through its features and potential adversaries? 
+For the marketplace/comma.tab you decide to focus on interpersonal 
+challenges with a Social type/period.tab 
+With the tier/comma.tab Diﬃculty/comma.tab and type decided/comma.tab you can then 
+pick potential adversaries/comma.tab create features/comma.tab and write the 
+environment’s description and impulses/period.tab You can do these in 
+any order/comma.tab depending on where inspiration strikes/period.tab  
+You might start with establishing the environment’s impulses/comma.tab 
+since that could help inspire feature design/period.tab A market is ﬁlled 
+with people doing business/comma.tab and the people selling in the 
+market need to draw people in and ﬁnd ways to make a proﬁt/period.tab 
+T o capture this/comma.tab you could choose “buy low and sell high” and 
+“tempt and tantalize with wares from near and far/period.tab” 
+Next/comma.tab create some features/period.tab Not only will they ﬁll out how 
+the environment mechanically interacts with the PCs and 
+vice versa/comma.tab but they’ll give us guidance when it comes time to 
+choose adversaries and add our description/period.tab For this example/comma.tab 
+let’s have one passive feature/comma.tab one reaction/comma.tab and one action/comma.tab 
+giving us the full spread of the diﬀerent feature types to use as 
+needed throughout the scene/period.tab  
+First/comma.tab a passive feature/period.tab For this/comma.tab we ask ourselves/comma.tab “What’s 
+a mechanic that would always apply and would represent 
+how things operate in this environment?” If we focus on the 
+economic/mercantile element of a market/comma.tab we could make a 
+passive that spotlights how the ﬂow of money is fundamental 
+to the operations of a marketplace/period.tab Let’s call the feature “Tip 
+the Scales” and decide that PCs can gain an advantage on 
+Presence rolls by bribing NPCs in this environment with gold/period.tab 
+T o complete the feature/comma.tab we jot down the feature prompts/comma.tab or 
+the questions to draw on during the session/period.tab It now reads: 
+Tip the Scales /hyphen.tab Passive: PCs can gain advantage on a Presence 
+Roll by oﬀering a handful of gold as part of the interaction/period.tab 
+Will any coin be accepted/comma.tab or only local currency? How overt are 
+the PCs in oﬀering this bribe?
+Next/comma.tab let’s build a reaction feature to escalate or give shape 
+to a scene/period.tab T o capture the behaviors that happen in crowded 
+markets/comma.tab you could make a reaction to separate the PCs 
+(“Crowd Closes In”)/period.tab If and when a PC momentarily splits 
+oﬀ from the group/comma.tab the ﬂow of people will cut them oﬀ more 
+thoroughly/comma.tab presenting an opportunity to spotlight that 
+character and/or put them in danger/period.tab 
+Building on the idea from “Crowd Closes In/comma.tab” you might make 
+an action to tempt a character to split away from the others 
+with something related to their background questions/period.tab You 
+don’t have to decide the speciﬁcs right now—you can just 
+
+===== PAGE 20 =====
+build a feature that’s ﬂexible and lets you ﬁll in the details 
+later/period.tab This one will be called “Unexpected Find/period.tab” 
+Now you have one of each feature type/period.tab But maybe there’s 
+room for something extra/comma.tab like an action called “Sticky 
+Fingers” that has a thief steal an item from a PC’s pack/period.tab 
+This could kick oﬀ a chase scene and separate the PCs in a 
+diﬀerent way/period.tab  
+The last two steps are to choose the potential adversaries and 
+write a description of the environment/period.tab 
+Since this is a Tier /one.tnum environment/comma.tab we should focus on Tier 
+/one.tnum adversaries/period.tab Merchants are an obvious ﬁrst choice/comma.tab and 
+we can add Bladed Guards and a Head Guard to represent 
+local enforcers/period.tab Because of the “Sticky Fingers” environment 
+feature/comma.tab let’s throw in the Masked Thief (even though they’re 
+Tier /two.tnum—we’ll lower their Diﬃculty or scale them down to a 
+Tier /one.tnum version if they come up)/period.tab
+Lastly/comma.tab we can review everything we’ve built and write some 
+descriptive text to keep on hand to narrate to the players 
+when the environment is introduced/period.tab With that/comma.tab we have a full 
+environment stat block:
+Thinking about the environment as a whole/comma.tab we can create 
+a throughline or ﬂowchart to detail how a scene in this 
+environment might progress/period.tab  
+/one.tnum/period.tab The environment is introduced and the GM narratively 
+showcases the “Tip the Scales” feature to tell the players 
+how business works in this place/period.tab 
+/two.tnum/period.tab The GM can draw a PC’s attention with “Unexpected 
+Find/comma.tab” which might lead to one of the characters leaving 
+the group/comma.tab creating a trigger for “Crowd Closes In/period.tab” 
+/three.tnum/period.tab The isolated PC is then a target for “Sticky Fingers” the 
+next time the GM gets to take the spotlight/period.tab 
+/four.tnum/period.tab Alternatively/comma.tab the GM can wait and see if any PCs purchase 
+an important item/comma.tab creating a new target for a thief if the 
+GM decides to use “Sticky Fingers/period.tab”
+BUSTLING MARKETPLACE
+Tier  Social
+The economic heart of the settlement/comma.tab with local artisans/comma.tab traveling 
+merchants/comma.tab and patrons across social classes/period.tab
+Impulses: Buy low/comma.tab and sell high/comma.tab tempt and tantalize with wares 
+from near and far
+Diﬃ   culty: /one.tnum/zero.tnum 
+Potential Adversaries: Guards (Bladed Guard/comma.tab Head Guard)/comma.tab 
+Masked Thief/comma.tab Merchant 
+FEATURES
+Tip the Scales /hyphen.tab Passive: PCs can gain advantage on a Presence 
+Roll by oﬀ  ering a handful of gold as part of the interaction/period.tab
+Will any coin be accepted/comma.tab or only local currency? How overt are the 
+PCs in oﬀ  ering this bribe?
+Unexpected Find /hyphen.tab Action: Reveal to the PCs that one of the 
+merchants has something they want or need/comma.tab such as food 
+from their home/comma.tab a rare book/comma.tab magical components/comma.tab a dubious 
+treasure map/comma.tab or a magical key/period.tab
+What cost beyond gold will the merchant ask for in exchange 
+for this rarity?
+Sticky Fingers /hyphen.tab Action: A thief tries to steal something from a PC/period.tab 
+The PC must succeed on an Instinct Roll to notice the thief or 
+lose an item of the GM’s choice as the thief escapes to a Close 
+distance/period.tab T o retrieve the stolen item/comma.tab the PCs must complete a 
+Progress Countdown (/six.tnum) to chase down the thief before the thief 
+completes a Consequence Countdown (/four.tnum) and escapes to their 
+hideout/period.tab
+What drove this person to pickpocketing? Where is the thief’s hideout 
+and how has it avoided notice?
+Crowd Closes In /hyphen.tab Reaction: When one of the PCs splits from the 
+group/comma.tab the crowds shift and cut them oﬀ   from the party/period.tab
+Where does the crowd’s movement carry them? How do they feel 
+about being alone but surrounded?
+      
+
+
+===== PAGE 21 =====
+EQUIPMENT & LOOT 
+Equipment and loot play an important role in Daggerheart/comma.tab 
+especially weapons and armor/period.tab While a character gains most 
+of their features from their class/comma.tab subclass/comma.tab and domains/comma.tab 
+items can synergize with those features while conveying how 
+characters have grown in power and reputation/period.tab 
+However/comma.tab Daggerheart isn’t designed to be driven by loot/period.tab 
+The PCs and their motivations are the heart of the game—
+items should be designed with a focus on how they illustrate/comma.tab 
+magnify/comma.tab and challenge the PCs’ motivations/period.tab
+EQUIPMENT: WEAPONS 
+The following sections go into detail on creating new weapons/period.tab
+WEAPON STATISTICS 
+The following list describes the statistics included with each 
+weapon/period.tab
+Tier: Weapons at each tier should be roughly the same 
+strength/period.tab Some magical or unique weapons can be more or 
+less powerful if the ﬁction calls for it/period.tab 
+Name: The weapon’s name can simply be what it is! Many 
+weapons in the core rulebook are named this way: mace/comma.tab 
+dualstaﬀ/comma.tab greatbow/comma.tab and more/period.tab But its name can also contain 
+an additional description that separates it from general stock 
+(such as the hallowed axe or gilded falchion)/comma.tab or it can be a 
+speciﬁc name imbued with unique characteristics and traits 
+(such as the Sword of Light & Flame or the Midas Scythe)/period.tab 
+Range: A weapon’s range is the maximum distance its damage 
+and eﬀects can reach/period.tab 
+Trait: A weapon’s trait is the trait rolled by a player when their 
+character attacks with the weapon/period.tab  
+Damage: A weapon’s damage is how deadly it is to an 
+adversary/period.tab This damage is a die value (such as d/eight.tnum or d/six.tnum)/comma.tab an 
+optional modiﬁer (such as +/three.tnum)/comma.tab and a type (either physical or 
+magic)/period.tab 
+Burden: The burden indicates whether the item takes one or 
+two hands to use/period.tab Most characters can only wield weapons 
+when their combined burden is two or fewer hands/period.tab 
+Feature: The feature is a special bonus/comma.tab penalty/comma.tab or eﬀect 
+that applies while the item is equipped/period.tab Not all weapons 
+need features/comma.tab but a feature can give a distinct ﬂavor to a 
+weapon that makes it work the way it feels like it should in the 
+narrative/period.tab For example/comma.tab a huge sword does more damage but 
+makes it harder to be agile/period.tab
+PICKING THE TRAIT 
+A weapon’s trait should usually be the most logical option a 
+character could use while wielding it/period.tab Sometimes/comma.tab we decide 
+to diverge from that for a speciﬁc reason—for example/comma.tab the 
+rapier is a Presence weapon that lets a bard attack with it 
+using their strongest trait/period.tab In the core rulebook/comma.tab we tried to 
+give most traits a physical and magic weapon in every tier/period.tab 
+However/comma.tab in general/comma.tab physical weapons primarily use Strength/comma.tab 
+Agility/comma.tab or Finesse as their traits/comma.tab while most magical weapons 
+use Instinct/comma.tab Presence/comma.tab or Knowledge/period.tab 
+PRINCIPLES OF WEAPON 
+DESIGN 
+The following principles can help guide how to approach 
+weapon design/period.tab
+Adjust Existing Weapons: One of the easiest ways to build a 
+custom weapon is to take an existing one and change the trait 
+it uses/period.tab You might build a version of a rapier that uses Finesse 
+instead of Presence/comma.tab a wand that uses Instinct instead of 
+Knowledge/comma.tab or a large/comma.tab longer/hyphen.tabranged bow that uses Agility or 
+Strength instead of Finesse/period.tab  
+Two/hyphen.tabHanded Weapons: The more damage a weapon deals for 
+its tier/comma.tab the more you should consider making it two/hyphen.tabhanded/period.tab 
+Two/hyphen.tabhanded weapons often have larger damage dice and 
+damage bonuses than one/hyphen.tabhanded weapons/period.tab For example/comma.tab 
+the broadsword deals d/eight.tnum as a one/hyphen.tabhanded weapon/comma.tab and the 
+greatsword deals d/one.tnum/zero.tnum+/three.tnum as a two/hyphen.tabhanded weapon/period.tab But the 
+broadsword’s “Reliable” feature provides a beneﬁt/comma.tab while the 
+greatsword’s “Massive” feature has a penalty as well as a 
+beneﬁt/period.tab 
+Ranged Weapons: Ranged weapons tend to have smaller 
+damage dice compared to melee weapons of the same tier/period.tab 
+This is a tradeoﬀ for their greater range and the ﬂexibility and 
+protection that oﬀers/period.tab 
+Damage Bonuses and Features: Weapons generally shouldn’t 
+have a high damage bonus for their tier and a positive feature 
+unless they’re meant to clearly outclass other weapons of their 
+tier/period.tab  
+Secondary Weapons: Secondary weapons are paired with 
+primary weapons/comma.tab so they tend to have lower damage bonuses 
+and should only have a burden of one hand/period.tab Two/hyphen.tabWeapon 
+Fighting: Two/hyphen.tabweapon ﬁghting in Daggerheart involves giving 
+a secondary weapon a trait to boost the primary attack 
+(usually “Paired”)/comma.tab rather than rolling two attacks in one turn/period.tab
+
+===== PAGE 22 =====
+DAMAGE SCALING FOR PRIMARY WEAPONS 
+You can refer to the base numbers from the following table/comma.tab and the guidance below it/comma.tab to build your homebrew weapons/period.tab
+RANGE Melee, Very Close, Close Far, Very Far 
+Burden One/hyphen.tabHanded Two/hyphen.tabHanded One/hyphen.tabHanded Two/hyphen.tabHanded
+Base Damage d/eight.tnum d/one.tnum/zero.tnum d/six.tnum d/six.tnum 
+T/one.tnum Bonus +/one.tnum +/three.tnum +/one.tnum +/three.tnum 
+T/two.tnum Bonus +/three.tnum +/six.tnum +/three.tnum +/six.tnum 
+T/three.tnum Bonus +/six.tnum +/nine.tnum +/six.tnum +/nine.tnum 
+T/four.tnum Bonus +/nine.tnum +/one.tnum/two.tnum +/nine.tnum +/one.tnum/two.tnum 
+HOW FEATURES AND RANGE 
+IMPACT DAMAGE 
+Weapon features act as a way to modify the base numbers 
+given in the chart/period.tab Features are typically either positive 
+or negative/comma.tab but some features balance themselves by 
+having both a positive and a negative eﬀect/period.tab For example/comma.tab 
+the greatsword’s feature allows it to deal more damage in 
+exchange for a penalty to Evasion/period.tab 
+Positive features are balanced by reducing the damage die 
+or damage bonus (and sometimes both)/period.tab For example/comma.tab the 
+broadsword having a +/one.tnum to attack rolls is a very positive 
+feature/comma.tab which means its damage die was dropped from d/one.tnum/zero.tnum 
+to d/eight.tnum and its damage bonus was dropped from +/one.tnum to /zero.tnum/period.tab  
+Negative features are balanced by increasing the damage die 
+or damage bonus (and sometimes both)/period.tab For example/comma.tab the 
+warhammer being so heavy it gives a penalty to your Evasion 
+means its damage die was increased from d/one.tnum/zero.tnum to d/one.tnum/two.tnum/period.tab 
+Range can also increase or decrease the damage die or 
+damage bonus/period.tab For example/comma.tab the halberd has a negative 
+feature that lowers the PC’s Finesse/comma.tab which would generally 
+mean that the weapon gets a damage bonus/period.tab But because it 
+also has Very Close range (instead of Melee)/comma.tab we left its ﬁnal 
+damage at d/one.tnum/zero.tnum+/two.tnum rather than giving it both more damage and 
+a better range/period.tab 
+Sometimes/comma.tab the damage dice and damage bonuses simply 
+vary to increase the variety of weapons within a given trait/period.tab 
+When possible/comma.tab do your best to ensure there isn’t simply a 
+“better” weapon choice within a set of options sharing a trait/comma.tab 
+range/comma.tab and burden/period.tab 
+USEFUL PRIMARY WEAPON 
+FEATURES
+This section contains a non/hyphen.tabexhaustive list of weapon features 
+that may be useful when homebrewing new primary weapons/period.tab 
+Brutal: When you roll the maximum value on a damage die/comma.tab 
+roll an additional damage die/period.tab
+Burning: When you roll a /six.tnum on a damage die/comma.tab the target must 
+mark a Stress/period.tab 
+Cumbersome: −/one.tnum to Finesse 
+Deadly: When you deal Severe damage/comma.tab the target must mark 
+an additional HP/period.tab
+Dueling: When there are no other creatures within Close range 
+of the target/comma.tab gain advantage on your attack roll against them/period.tab
+Heavy: −/one.tnum to Evasion 
+Massive: −/one.tnum to Evasion; on a successful attack/comma.tab roll an 
+additional damage die and discard the lowest result/period.tab 
+Powerful: On a successful attack/comma.tab roll an additional damage 
+die and discard the lowest result/period.tab 
+Quick: When you make an attack/comma.tab you can mark a Stress to 
+target another creature within range/period.tab 
+Reliable: +/one.tnum to attack rolls 
+Reloading: After you make an attack/comma.tab roll a d/six.tnum/period.tab On a result of /one.tnum/comma.tab 
+you must mark a Stress to reload this weapon before you can 
+ﬁre it again/period.tab 
+Scary: On a successful attack/comma.tab the target must mark a Stress/period.tab
+USEFUL SECONDARY WEAPON 
+FEATURES 
+This section contains a few secondary weapon features that 
+may be useful when homebrewing new secondary weapons 
+(especially shields and oﬀhand weapons for two/hyphen.tabweapon 
+ﬁghting)/period.tab 
+Barrier: +/two.tnum to Armor Score; −/one.tnum to Evasion 
+Paired: +/two.tnum to primary weapon damage to targets within Melee 
+range 
+Protective: +/one.tnum to Armor Score 
+When secondary weapons scale in tier/comma.tab their features scale 
+with them/period.tab The Armor Score bonus for “Protective” is equal to 
+its tier (a Tier /three.tnum weapon with “Protective” would add +/three.tnum to the 
+character’s Armor Score) and the damage bonus from “Paired” 
+adds +/one.tnum for each tier tier above /one.tnum (+/two.tnum/+/three.tnum/+/four.tnum/+/five.tnum)/period.tab
+
+===== PAGE 23 =====
+EQUIPMENT: ARMOR 
+The following sections go into detail on creating new armor/period.tab
+USEFUL ARMOR FEATURES 
+Here are a few features that may be useful when 
+homebrewing new armor/period.tab
+Flexible: +/one.tnum to Evasion 
+Heavy: −/one.tnum to Evasion 
+Very Heavy: −/two.tnum to Evasion; −/one.tnum to Agility 
+Resilient: Before you mark your last Armor Slot/comma.tab roll a d/six.tnum/period.tab On 
+a result of /six.tnum/comma.tab reduce the severity by one threshold without 
+marking an Armor Slot/period.tab 
+Fortiﬁed: When you mark an Armor Slot/comma.tab you reduce the 
+severity of an attack by two thresholds instead of one/period.tab 
+Channeling: +/one.tnum to Spellcast Rolls
+Armor with a higher number of Armor Slots and/or higher 
+damage thresholds for their tier usually have a negative 
+feature like “Heavy” or “Very Heavy/period.tab” Armor with both more 
+Armor Slots and higher damage thresholds should almost 
+never have a beneﬁcial feature to maintain the game’s balance/period.tab 
+Meanwhile/comma.tab armor with a low number of Armor Slots and low 
+damage thresholds for the tier is more likely to have a positive 
+feature like “Flexible/period.tab” 
+You can refer to the following table for average numbers to 
+use for base damage thresholds and base Armor Score for 
+your homebrew armor/period.tab
+Armor  
+Tier
+ 
+Base 
+Thresholds 
+Range
+Base Score 
+Range
+/one.tnum /five.tnum//one.tnum/one.tnum to /eight.tnum//one.tnum/seven.tnum /three.tnum to /four.tnum 
+/two.tnum /seven.tnum//one.tnum/six.tnum to /one.tnum/three.tnum//two.tnum/eight.tnum /four.tnum to /five.tnum 
+/three.tnum /nine.tnum//two.tnum/three.tnum to /one.tnum/seven.tnum//four.tnum/three.tnum /five.tnum to /six.tnum 
+/four.tnum /one.tnum/one.tnum//three.tnum/two.tnum to /one.tnum/eight.tnum//four.tnum/eight.tnum /six.tnum to /eight.tnum 
+EQUIPMENT: FEATURES
+When building your own features for a weapon or armor/comma.tab we 
+recommend selecting a feature from the equipment lists in the 
+core rulebook that achieves a similar level of power to the one 
+that you are looking to create/period.tab Then/comma.tab identify how the feature 
+you’ve selected aﬀects the equipment it’s currently used 
+for/period.tab For example/comma.tab because the rapier has the Quick feature/comma.tab 
+it only deals d/eight.tnum physical damage instead of d/eight.tnum+/one.tnum/period.tab If there 
+doesn’t seem to be anything of that power level included in the 
+rulebook/comma.tab you’ll want to be cautious and ensure it should be an 
+equipment feature/comma.tab and not a domain or subclass card/period.tab
+It can be tempting to make weapons with more than one 
+feature/comma.tab or a feature that is an entire paragraph of text/period.tab 
+Recalling Daggerheart’s design principle to “streamline/comma.tab 
+then streamline again/comma.tab” we would advise you to avoid that 
+route/comma.tab and instead consider how you can build a singular 
+feature from one or two sentences that accomplishes a 
+similar goal/period.tab If you decide to make more powerful features/comma.tab 
+ensure they come at a greater cost (such as requiring more 
+of a resource)/comma.tab have a limit to the number of uses per rest/
+session/comma.tab or are more situational in use/period.tab If you decide to make 
+more complex features/comma.tab ensure you talk with your player 
+about how it operates/comma.tab and provide them extra time to work 
+through the mechanics during play/period.tab When in doubt/comma.tab go back 
+to the Daggerheart design principles at the beginning of this 
+document and ensure your work aligns with most/comma.tab if not all/comma.tab of 
+them/period.tab 
+Lastly/comma.tab when building features/comma.tab consider the ways the 
+mechanic you’re experimenting with might manifest/period.tab For 
+example/comma.tab if an armor feature allows a PC to gain a bonus 
+to their Evasion equal to their current number of Hope/comma.tab 
+imagine how an additional +/six.tnum to Evasion (or a potential +/seven.tnum/comma.tab 
+if they’re a beastbound ranger) would aﬀect the balance 
+of the adversaries’ attack bonuses/period.tab This kind of mechanic 
+could discourage your players from spending Hope to stay as 
+evasive as they can/period.tab This may be okay if you’ve accounted for 
+it/comma.tab or it may bring the game to a screeching halt/comma.tab depending on 
+your group/period.tab Homebrew mechanics are often built with speciﬁc 
+types of players or characters in mind/comma.tab so what works well at 
+one table/comma.tab might not work at another/period.tab We recommend keeping 
+open communication about any homebrew you make/comma.tab and 
+adjusting the design between sessions as needed/period.tab
+LOOT: ITEMS & CONSUMABLES 
+There are two kinds of loot in Daggerheart—items and 
+consumables/period.tab Items are meant to be used repeatedly/comma.tab while 
+consumables are expendable/period.tab 
+Items and consumables in Daggerheart are listed in a table so 
+it’s easy to roll for random loot/period.tab If you want to maintain this 
+method/comma.tab you can create your own rollable tables or integrate 
+new loot into the existing rollable tables/period.tab 
+ITEMS 
+Items are loot that can be kept and used repeatedly/comma.tab such 
+as improved traveling gear/comma.tab unique clothing and accessories/comma.tab 
+magical tools/comma.tab and minor artifacts/period.tab Often/comma.tab these items have 
+special features or enhance armor/comma.tab weapon attacks/comma.tab or traits/period.tab
+Items like magical gems or stones might modify a character’s 
+weapons or armor respectively (see the gem items on page 
+/one.tnum/three.tnum/one.tnum and the valorstone on page /one.tnum/two.tnum/nine.tnum of the core rulebook)/period.tab 
+These items are especially useful if characters are attached to 
+speciﬁc pieces of equipment and the players would rather add 
+new bonuses to the existing item than replace it for something 
+else/comma.tab even if the new item is more mechanically powerful/period.tab
+Recipes are another important and useful item reward/comma.tab 
+as they give characters the information needed to create 
+consumables/comma.tab usually for the cost of some gold and a 
+downtime action/period.tab If you create new consumables (see the 
+upcoming “Consumables” section)/comma.tab consider also introducing 
+recipes for them to make characters more likely to use them 
+(since many players often otherwise hoard their consumables 
+for fear of not having them in a moment of need)/period.tab
+
+===== PAGE 24 =====
+CONSUMABLES 
+T o avoid hoarding/comma.tab consumables must be useful enough to 
+keep on hand but not so powerful that players hold onto them 
+“for when they really need it/period.tab” One way we made hoarding 
+more diﬃcult was to limit characters to ﬁve copies of any 
+given consumable/period.tab 
+Consumables are a great reward for smaller accomplishments/comma.tab 
+minor skirmishes/comma.tab or shorter combat scenes—whether the 
+consumables are taken from the defeated party or given 
+by grateful locals/period.tab Feel free to pepper them throughout 
+your adventure design/comma.tab but given the instinct to hoard/comma.tab we 
+recommend not building your encounters with the expectation 
+that PCs will readily use their consumables/period.tab 
+Designing Consumables 
+An easy place to start with consumable design is to take an 
+existing feature in the game and make a consumable version/period.tab 
+The consumable form of an ancestry feature that allows a 
+character to ﬂy at will might let the character ﬂy until their 
+next roll with Fear/comma.tab and a rarer version could let them ﬂy until 
+their next rest/period.tab Similarly/comma.tab you could make a less/hyphen.tabpowerful 
+version of an item that lets a character astral project to a 
+distant location every day by creating a consumable that can 
+do so only once/period.tab
+Consumables can also include special ammunition for ranged 
+weapons/comma.tab enchanted rations/comma.tab runestones that activate once 
+and then dissipate—anything you can imagine that has a 
+limited number of uses would likely make a great consumable/period.tab
+CAMPAIGN FRAMES 
+Campaign frames are a lightweight approach to campaign creation/comma.tab designed to be used collaboratively between GM and 
+players/period.tab They are not exhaustive/comma.tab but rather made to be a scaﬀolding or springboard for campaigns with speciﬁc subgenres/period.tab 
+TITLE  
+The name of the campaign frame should be short and punchy/comma.tab 
+often highlighting an interesting or unique aspect of the 
+campaign/period.tab
+CONCEPT 
+The concept is an evocative one/hyphen.tabsentence description of the 
+big idea that deﬁnes the campaign frame/comma.tab and should quickly 
+convey what the campaign frame is about/period.tab 
+COMPLEXITY RATING  
+The complexity rating gives a relative indication of how 
+many unique mechanics the campaign frame involves/comma.tab how 
+complex those mechanics are/comma.tab and how much homebrewing is 
+expected of GMs running the campaign frame/period.tab The complexity 
+scores in the core rulebook range from /one.tnum to /four.tnum/period.tab You can decide 
+on your complexity rating early in the process of creating your 
+campaign frame to help guide your design/comma.tab or you can create 
+the campaign frame as you envision it and then assess the 
+complexity at the end/period.tab 
+THE PITCH 
+The one/hyphen.tabparagraph pitch describes what’s exciting and 
+appealing about the campaign frame/period.tab This pitch should include 
+information about the tone/comma.tab setting/comma.tab and emotional promise of 
+the campaign/period.tab The GM should be able to read your paragraph 
+to the players to pitch the campaign frame to them—don’t 
+include any secrets you wouldn’t want players to know/period.tab 
+TONE & FEEL  
+These tonal descriptions outline the emotional landscape 
+of the campaign frame/period.tab Is it grim or bright? Comedic or 
+dramatic? Romantic or misanthropic? Sometimes contrasting 
+tones can be eﬀective/comma.tab but it shouldn’t be hard to understand 
+how a campaign frame’s tones ﬁt together so the GM and their 
+table can decide if a campaign frame is the right ﬁt for them/period.tab
+THEMES  
+A campaign’s major themes represent what the campaign is 
+about and what topics might show up during play/period.tab Themes 
+can be broad or more speciﬁc/comma.tab depending on the campaign’s 
+needs/period.tab You can also think about themes as prompts a 
+GM can ask to their players and the answers they might 
+uncover through play/period.tab For example/comma.tab a theme of “family vs/period.tab 
+independence” could generate a dramatic personal question 
+for the characters: “Can you be both loyal to your family and 
+true to yourself?” 
+TOUCHSTONES  
+T ouchstones are a list of your sources of inspiration when 
+creating the campaign frame/comma.tab which the GM and players can 
+refer to when pitching or playing it/period.tab T ouchstones can include 
+media such as ﬁction/comma.tab comics/comma.tab video games/comma.tab and other RPGs/period.tab 
+If some of the touchstones are lesser/hyphen.tabknown works/comma.tab it may be 
+useful to supplement them with more broadly popular media 
+to help potential players orient their expectations about what 
+kind of story the campaign frame is going for/period.tab
+OVERVIEW  
+The overview is a longer description of the campaign frame 
+(typically no longer than a page or a page and a half) that 
+covers the major elements of the campaign and what players 
+can expect from it/period.tab This should be more comprehensive than 
+the pitch paragraph/comma.tab but not exhaustive—it’s a high/hyphen.tablevel 
+description that players will read to get a bit more information 
+about the world and what the story is about/period.tab Because the 
+overview is player/hyphen.tabfacing/comma.tab it also shouldn’t include secrets that 
+you don’t want players to know/period.tab 
+
+===== PAGE 25 =====
+HERITAGE & CLASSES 
+Campaign frames have sections on communities/comma.tab ancestries/comma.tab 
+and classes/comma.tab providing information about how elements of 
+heritage or character classes might work diﬀerently in this 
+campaign frame/comma.tab or in some cases/comma.tab which options are not 
+available (and the reason why)/period.tab These sections often provide 
+additional background prompts for characters of those 
+heritages or classes to help more ﬁrmly connect them to the 
+setting/period.tab 
+PLA YER PRINCIPLES  
+Just as Daggerheart has player principles/comma.tab each campaign 
+frame has thematic guidelines for players to keep in mind 
+during the campaign/period.tab Following these principles helps players 
+stay in the ideal mindset to enjoy the campaign frame/period.tab When 
+creating these/comma.tab ensure they are evocative/comma.tab speciﬁc/comma.tab and 
+actionable by the players/period.tab 
+GM PRINCIPLES  
+Each campaign frame additionally has corresponding GM 
+principles/comma.tab which supplement the core game principles/period.tab These 
+provide support and guidance for the GM to plan and facilitate 
+a game in line with the design of the campaign frame/period.tab When 
+creating these principles/comma.tab guide the GM toward the campaign’s 
+themes and encourage the kind of moves you want them to be 
+making/period.tab
+DISTINCTIONS  
+Distinctions are what speciﬁcally set the world of the 
+campaign frame apart from other settings/period.tab They are the 
+tentpoles holding up the canvas of the campaign/comma.tab the supports 
+a GM will build their story on top of/period.tab They establish the pillars 
+of the campaign/comma.tab including core truths about the setting/comma.tab 
+major locations/comma.tab prominent groups or factions/comma.tab and narrative 
+elements that contribute to the setting’s atmosphere or 
+themes (such as culture/comma.tab important historical events/comma.tab recent 
+catastrophes/comma.tab conﬂicts/comma.tab and cosmology)/comma.tab and more/period.tab Notably/comma.tab 
+they do not include custom rules for the campaign frame—
+those come later in their own section/period.tab 
+Distinctions also mark where the GM/hyphen.tabfacing information truly 
+begins/period.tab While GMs can share some information from this 
+section with their players/comma.tab this is where you start layering in 
+the secrets they’ll use to build compelling story arcs across 
+their campaign/period.tab
+BUILDING DISTINCTIONS 
+Distinctions may be one of the ﬁrst things you develop when 
+creating the campaign frame/comma.tab since they serve as the pillars or 
+core truths of that setting/period.tab Consider the following ideas when 
+writing out your campaign frame’s distinctions: 
+How the World Works: Convey the way magic functions 
+in this setting (such as taking the form of technology in 
+Motherboard)/comma.tab a prominent threat like a disease (such as the 
+Serpent’s Sickness in The Witherwild)/comma.tab or other major setting 
+elements that will inform play (such as the Lure in Beast 
+Feast)/period.tab 
+Locations/Settlements: Detail major population centers 
+(such as the Carrowcroft Walkaway and other walking cities in 
+Motherboard or the outposts in Colossus of the Drylands) or 
+prominent locations and landmarks (such as Brilliance in Beast 
+Feast)/period.tab  
+Core Philosophies and Ideologies: Highlight any cultural/comma.tab 
+philosophical/comma.tab or ideological ideas that diﬀerentiate the 
+setting/comma.tab such as the way magic users are met with suspicion in 
+The Age of Umbra/period.tab 
+Major Figures: Establish the gods or other powerful beings 
+key to the setting (such as the gods in The Witherwild or the 
+Children of Godfell in Colossus of the Drylands)/period.tab 
+Ideally/comma.tab the distinctions provide the baseline for tables to 
+build on the provided materials with their own ideas/period.tab The 
+writeup doesn’t need to be encyclopedic/comma.tab especially if you’re 
+sticking to the capsule format of the campaign frames from 
+the core rulebook/comma.tab which are designed to be inspirational 
+and intentionally left incomplete to invite GM and player 
+contributions/period.tab
+INCITING INCIDENT  
+The inciting incident is a sample opening to a campaign using 
+the frame/period.tab It’s designed to introduce the party to the core 
+themes and some of the frame’s distinctions while illustrating 
+one possible approach for a GM to begin the campaign/period.tab  
+BUILDING AN INCITING 
+INCIDENT 
+Inciting incidents are the intersection of three elements: 
+adventure design/comma.tab character hooks/comma.tab and setting introduction/period.tab 
+They usually take the form of a situation and an objective for 
+the PCs to complete/comma.tab with an individual or faction asking the 
+PCs to intervene/period.tab 
+You could build the situation and objective ﬁrst/comma.tab then decide 
+what character hooks help motivate a variety of PCs to get 
+involved/period.tab Alternatively/comma.tab you could start with the hooks you 
+think will be most motivating for PCs in this campaign frame/comma.tab 
+then decide what situation or objective can best support or 
+create those character hooks/period.tab  
+Ideally/comma.tab an inciting incident provides a bite/hyphen.tabsize example of the 
+kinds of stories the campaign frame is set up to tell/comma.tab addresses 
+some or all of the listed themes/comma.tab incorporates some of the 
+distinctions/comma.tab and presents a chance to show oﬀ the frame’s 
+custom mechanics/period.tab 
+
+===== PAGE 26 =====
+CUSTOM MECHANICS  
+Each campaign frame includes new game mechanics and tools 
+that represent elements unique to the campaign frame that 
+enhance the experience of playing in its setting/period.tab Sometimes 
+these mechanics are born from the genre tropes the campaign 
+frame employs/comma.tab and other times they’re tools to support the 
+frame’s unique lore/period.tab 
+Your custom mechanics might aim to impact the campaign in 
+any of the following ways (or another way entirely!): 
+• They add more detail to an aspect of the world (like the 
+corruption mechanics in The Witherwild and the rules for 
+dangerous rests in The Age of Umbra)  
+• They introduce new items and adversary systems (like the 
+guns and colossi in Colossus of the Drylands) 
+• They oﬀer additional subsystems that help the GM keep 
+track of moving parts while ensuring the story moves 
+forward (like the faction projects system in Five Banners 
+Burning)/period.tab  
+This section clearly marks where you’re homebrewing 
+Daggerheart’s rules to fulﬁll your creative goals in the 
+campaign frame/period.tab Having a speciﬁc section also makes it easy 
+for potential players to ﬁnd and understand how the rules 
+change for this speciﬁc game/period.tab Keep the design principles from 
+the beginning of this homebrew kit in mind when creating 
+custom mechanics—if you ﬁnd yourself adding mechanics 
+that diverge from those principles/comma.tab consider adding new player 
+or GM principles to your campaign frame to bridge the gap 
+between your new mechanics and Daggerheart’s core design 
+approach/period.tab
+SESSION ZERO QUESTIONS  
+These are new questions speciﬁc to the campaign frame that 
+should be asked during a session zero/period.tab These questions should 
+both help situate your PCs in the setting and prompt groups 
+to articulate how they want to address or handle important 
+thematic or content elements of the campaign (such as gore/comma.tab 
+the impact of war/comma.tab or intra/hyphen.tabparty conﬂict)/period.tab
+For inspiration/comma.tab look to both the session zero questions 
+for the campaign frames in the core rulebook and also 
+the background and connection questions in each class’s 
+character guide/period.tab 
+CAMPAIGN MAP 
+Providing a map can be helpful for orienting players within 
+your campaign frame’s setting/period.tab Maps for Daggerheart 
+campaign frames are designed with some locations ﬁlled in 
+and plenty of space left for groups to make the map their own/period.tab 
+Consider adding a list of names to the map that thematically 
+ﬁt the world—GMs can prompt players to choose from these 
+names and place them on the map/comma.tab building out the setting 
+together so everyone feels ownership of the story/period.tab 
+CLOSING 
+As you make your own Daggerheart content/comma.tab we hope you take the guidance given here/comma.tab carrying with you what resonates and 
+leaving behind what doesn’t/period.tab Remember to reference the SRD for any language you might want to use and follow the rules of the 
+DPCGL when publishing anything that you make/period.tab And on behalf of the Darrington Press team/comma.tab we hope you have the best time 
+creating for Daggerheart/period.tab

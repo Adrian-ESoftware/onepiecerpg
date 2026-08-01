@@ -1,0 +1,3175 @@
+SOURCE: main.pdf
+PAGES: 103
+
+
+===== PAGE 1 =====
+SUPLEMENTO DE CAMPANHA
+DAGGERHEART HOMEBREW
+⋄
+SÉRIE ONE PIECE – REGRAS E OPÇÕES DE JOGO
+ONE PIECE DAGGERHEART
+Regras e Suplemento Homebrew
+
+===== PAGE 2 =====
+Sumário
+1 IntroduçãoeRegrasGerais 5
+1.1 EstruturadeDomíniosparaOnePiece . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+1.2 ElencodeClassesparaOnePiece . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+1.3 RevisõesdeSubclassesOﬁciais . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.4 ArmasdeOnePiece . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+1.5 SistemaUniversaldeHaki . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+1.6 ExemplosdeAkumanoMi . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+1.7 RegrasdeCasa . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+2 Ancestralidades 24
+2.1 AncestralidadesDisponíveis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+2.2 Humano . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+2.3 Homem-Peixe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+2.4 TritãoeSereia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+2.5 Mink . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+2.6 Gigante . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+2.7 Lunariano . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+2.8 Bucaneiro . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+2.9 Oni . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+2.10 Tontatta . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+2.11 Três-Olhos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+2.12 Braços-Longos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+2.13 Pernas-Longas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+2.14 Pescoço-de-Cobra . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+2.15 PovodoCéu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+2.16 Seraﬁm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+2.17 NotasdeDesigndeAncestralidade . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+3 ClassesdePersonagem 31
+Capitão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+Cozinheiro . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+Médico . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+2
+
+===== PAGE 3 =====
+Inventor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+Navegador . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+Artista . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+Acadêmico . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+Atirador . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 67
+4 DomínioseCartas 72
+4.1 DomínioCompanheirismo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 73
+4.1.1 Nível1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 73
+4.1.2 Nível2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+4.1.3 Nível3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+4.1.4 Nível4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+4.1.5 Nível5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 75
+4.1.6 Nível6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 75
+4.1.7 Nível7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 76
+4.1.8 Nível8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 76
+4.1.9 Nível9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 77
+4.1.10 Nível10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 77
+4.2 DomínioEngenhosidade . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80
+4.2.1 Nível1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80
+4.2.2 Nível2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 81
+4.2.3 Nível3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 81
+4.2.4 Nível4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 81
+4.2.5 Nível5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82
+4.2.6 Nível6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82
+4.2.7 Nível7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 83
+4.2.8 Nível8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 83
+4.2.9 Nível9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 84
+4.2.10 Nível10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 84
+4.3 DomínioViagem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 87
+4.3.1 Nível1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 87
+4.3.2 Nível2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 88
+4.3.3 Nível3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 88
+4.3.4 Nível4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 88
+4.3.5 Nível5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 89
+4.3.6 Nível6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 89
+4.3.7 Nível7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 90
+4.3.8 Nível8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 90
+4.3.9 Nível9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 91
+SUMÁRIO 3
+
+===== PAGE 4 =====
+4.3.10 Nível10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 91
+4.4 DomínioPrecisão . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94
+4.4.1 Nível1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94
+4.4.2 Nível2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94
+4.4.3 Nível3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 95
+4.4.4 Nível4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 95
+4.4.5 Nível5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 96
+4.4.6 Nível6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 96
+4.4.7 Nível7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 96
+4.4.8 Nível8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 97
+4.4.9 Nível9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 97
+4.4.10 Nível10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 98
+4 SUMÁRIO
+
+===== PAGE 5 =====
+CAPÍTULO 1
+Introdução e Regras Gerais
+Rules and Adventure Illustration
+Estrutura de Domínios para One Piece
+Framework de Domínios de One Piece
+EstedocumentodeﬁneaestruturapreliminardeDomíniosparaoprojetoDaggerheartinspiradoemOnePiece. Elepreserva
+DomíniosoﬁciaisquedãosuporteaocenárioereservanovosDomíniosparalacunasmecânicasreais. HakieAkumanoMi
+(DevilFruits)sãosistemasdepersonagemuniversaisenuncasãorepresentadosporCartasdeDomínio.
+5
+
+===== PAGE 6 =====
+Objetivos de Design
+•Equilibrarefeitosparatodoogrupoprincipalmenteparatripulaçõesdequatroaseispersonagensdejogadores.
+•PreservaracompatibilidadecomaprogressãodeCartasdeDomínioeasregrasdepreparaçãodeDaggerheart.
+•MantercadaDomínioamploosuﬁcienteparaapoiarváriasclasseseconceitosdepersonagens.
+•GarantirquecadaDomíniotenhaumaidentidademecânicaenarrativadistinta.
+•EvitarreproduzirumDomíniooﬁcialapenascomnomesoutemasdiferentes.
+•ConstruircadanovoDomíniocomoumconjuntocompletodevinteeumacartas.
+•Compararcadacartanovacontrapelomenosduascartasoﬁciaisdenível,propósitoecustosemelhantes.
+Domínios Oficiais Utilizados
+Domínio Maestria Descrição/Suporte
+Lâmina(Blade) Armasetécnicaofensivadeliberada. Dásuporteaespadachins,duelistas,es-
+pecialistasemarmasequalquercom-
+batentedeﬁnidopelamaestriadeuma
+armaescolhida.
+Falange(Bone) O corpo, movimento e instintos de
+combate.
+Dásuporteaartistasmarciais,brigões,
+acrobatas,especialistasfísicoseperso-
+nagenstreinadosalémdoslimitesco-
+muns.
+Graça(Grace) Carisma, performance, inﬂuência so-
+cialecoordenaçãoelegante.
+Dásuporteaartistas,negociadores,tra-
+paceiros,rostosdatripulaçãoelutado-
+reságeisquecontrolamacenaatravés
+daconﬁançaedoestilo.
+Meia-Noite(Midnight) Segredo, decepção, inﬁltração e ação
+oportunista.
+Dásuporteaespiões,ladrões,assassi-
+nos,sabotadoresepersonagensqueex-
+ploramaincerteza.
+Sabedoria(Sage) Natureza,criaturas,sobrevivênciaeo
+mundovivo.
+Dásuporteaespecialistasemáreassel-
+vagens,companheirosanimais,biólo-
+gosincomuns,caçadoreseexplorado-
+resdeecossistemasinsularesimpossí-
+veis. Sua magia é reformulada como
+conhecimento,treinamento,biologia
+estranhaoufenômenosnaturais.
+Valor(Valor) Proteção,coragem,resiliênciaeresis-
+tênciacontraperigosesmagadores.
+Dásuporteadefensores,guardiões,ca-
+pitãescorajosos,tripulantesleaiseper-
+sonagens que se recusam a deixar os
+outroscaírem.
+Novos Domínios
+TodososquatronovosDomíniosagoratêmrascunhosdeplaytestcompletoscomvinteeumacartas:
+6 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 7 =====
+Domínio Maestria Descrição/Suporte
+Companheirismo(Fellowship) Laços, moral, cooperação e sonhos
+compartilhados.
+Fornece suporte para todo o grupo,
+coordenaçãoecustoscompartilhados
+para tripulações unidas. Ele recom-
+pensa os jogadores por se apoiarem
+mutuamenteeagirememsincronia.
+Engenhosidade(Ingenuity) Preparação,invenção,análiseeresolu-
+çãopráticadeproblemas.
+Fornece ferramentas ﬂexíveis, solu-
+çõestemporárias,análisedefraquezas
+einteraçõesdeengenhariacomestru-
+turaseambiente. Elepermitequeum
+personagem se sinta preparado sem
+exigirqueojogadorprevejatodosos
+problemasfuturos.
+Viagem(Voyage) Exploração, navegação, movimento,
+climaeadaptação.
+Tornaomovimento,oposicionamento
+no campo de batalha e as condições
+ambientaiscentraisaojogo. Eleajuda
+o grupo a alcançar destinos impossí-
+veiseacontrolarocampodebatalha
+atravésdoclimaedoterreno.
+Precisão(Precision) Timing, mira, técnica limpa e leitura
+depontosfracos.
+Dásuporteacombatentesquedepen-
+demdecortesexatos,disparosimpos-
+síveis,preparopacienteeaçõescirúr-
+gicasemvezdeforçabrutaouvolume
+deataques.
+Domínios Não Atribuídos a Classes de One Piece
+Osdomíniosbaseadosemmagiadivina,arcanaouelementaldiretanãosãoatribuídosàsclassesprincipaisdeOnePiece,
+ajudandoafocarotomdocenárioemhabilidadesfísicas,treinamentoepoderesespecíﬁcosdeAkumanoMi:
+•Arcano(Arcana):focadoemalteraçãoderealidadeefeitiçosarcanos.
+•Códice(Codex):focadoemgrimórios,feitiçariaeconhecimentodeescritamágica.
+• Esplendor(Splendor):focadoemcuradivinapuramentemágicaeluzprotetora. Mecânicasespecíﬁcasdessesdomínios
+(comobarreirasoucura)sãoadaptadasemEngenhosidade,CompanheirismoouViagemcomexplicaçõesbaseadasem
+tecnologia,preparaçãooumoraldatripulação.
+1.1. ESTRUTURA DE DOMÍNIOS PARA ONE PIECE 7
+
+===== PAGE 8 =====
+Limites de Domínio
+Domínio PerguntaPrimária
+Lâmina Comovocêdominasuaarma?
+Falange Comovocêdominaseucorpo?
+Graça Comovocêcomandaaatençãoeinﬂuenciaaspessoas?
+Meia-Noite Comovocêexploraosegredoeaincerteza?
+Sabedoria Comovocêcompreendeetrabalhacomanaturezaviva?
+Valor Comovocêresisteaoperigoeprotegeosoutros?
+Engenhosidade Como você resolve o problema através de preparação e
+invenção?
+Companheirismo Comoatripulaçãosetornamaisforteunida?
+Viagem Comovocêsuperaecontrolaaprópriajornada?
+Precisão Comovocêatingeexatamenteopontocertonomomento
+certo?
+Emparelhamentos de Classe
+CadaumadasdozeclassesdocenáriousaumpardeDomíniosquesustentasuafantasiaprincipal. Asclassesoﬁciaismantêm
+seusparesoﬁciais;asclassesnovasmisturamDomíniosoﬁciaisecriadosconformesuafunçãonatripulação.
+Classe Domínios
+Guardião(Guardian) Lâmina&Valor(Ambosoﬁciais)
+Rastreador(Ranger) Falange&Sabedoria(Ambosoﬁciais)
+Ladino(Rogue) Graça&Meia-Noite(Ambosoﬁciais)
+Guerreiro(Warrior) Lâmina&Falange(Ambosoﬁciais)
+Inventor(Inventor) Falange&Engenhosidade
+Capitão(Captain) Companheirismo&Valor
+Navegador(Navigator) Engenhosidade&Viagem
+Médico(Doctor) Sabedoria&Companheirismo
+Artista(Performer) Graça&Companheirismo
+Cozinheiro(Cook) Falange&Precisão
+Atirador(Sharpshooter) Precisão&Viagem
+Acadêmico(Scholar) Meia-Noite&Engenhosidade
+Ordem de Desenvolvimento
+1. Companheirismo (Fellowship):Estabelece a fundação para mecânicas de tripulação e custos compartilhados.2.
+Engenhosidade (Ingenuity):Desenvolve regras para ferramentas, reparos de navios e preparação tática.3. Viagem
+(Voyage):Implementaregrasparamovimentoaprimorado,navegaçãoecontroledeclimaeterreno.4. Precisão(Precision):
+Completaalacunademira,timingmarcial,ataquescirúrgicosetécnicaslimpasparaclassesfocadasemexecuçãoexata.
+Padrão de Equilíbrio
+CadacartadedomínionovadeveseravaliadaemrelaçãoàscartasdedomíniooﬁciaisdeDaggerheartdomesmonível. O
+custodeEsperança(Hope),aexigênciadeFadiga(Stress)eoCustodeRecuperação(RecallCost)devemserproporcionais
+aosefeitos. HabilidadesdeMaestria(Níveis8a10)queafetamtodoogrupodevempossuirlimitesestritosbaseadosem
+descansosousessões.
+8 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 9 =====
+Elenco de Classes para One Piece
+EstaseçãodeﬁneoelencodeclassesparaacampanhabaseadanocenáriodeOnePiece,especiﬁcandoquaisclassesoﬁciais
+forammantidas,quaisforamrevisadasedescrevendoaestruturamecânicadasnovasclasses.
+Princípios de Design de Classe
+•Cadaclassedeverepresentarumpapelreconhecívelemumatripulaçãopirataouorganizaçãodocenário.
+•Asclassesnãodevemdependerdefeitiçosdeusolivregenéricosparasuautilidadeprincipal.
+•Amagiaéreformuladacomotecnologia,Dials,ciênciaclimática,treinamentofísicooupoderdeAkumanoMi.
+•Asclassesdevempossuirmecânicasdesuporteclarasparainteragircomogrupoecomonavio.
+•AprogressãodeveseguiropadrãodeDaggerheartdeaprimoramentoseopçõesdesubclasses.
+Classes Oficiais Mantidas
+AsseguintesclassesoﬁciaisdoDaggerheartpermanecemdisponíveisparaosjogadores,comrevisõestemáticasmínimas
+para adequá-las ao cenário: Guardião (Guardian)Domínios:Lâmina & Valor. O Guardião representa os defensores,
+guarda-costas e combatentes blindados da tripulação. Sua resiliência mecânica e capacidade de absorver dano para os
+aliadosencaixam-seperfeitamentenoestilodecombateprotetordeOnePiece. Rastreador(Ranger)Domínios:Falange&
+Sabedoria. ORastreadorrepresentabatedores,combatenteságeiseespecialistasemsobrevivênciaselvagem. Suashabilidades
+defocoemalvoserastreamentoencaixam-senotemadeexploraçãodeilhasperigosasecaçaarecompensas. Ladino(Rogue)
+Domínios:Graça & Meia-Noite. O Ladino representa espiões, ladrões, trapaceiros e inﬁltradores. Suas mecânicas de
+furtividade,ataquesfurtivosehabilidadessociaisdemanipulaçãosãoadequadasparaintrigaspolíticaseassaltoscontrao
+GovernoMundial. Guerreiro(Warrior)Domínios:Lâmina&Falange. OGuerreirorepresentacombatentesfrontaispuros,
+gladiadoreseespadachinsbrutais. Suasmanobrasdecombatefísicoeagressividademecânicasustentamotemadebatalhas
+intensasdocenário.
+Classes Oficiais Removidas do Elenco Principal
+Para manter o tom de aventura pirata com poderes de Haki e Akuma no Mi focado em esforço físico e engenhosidade
+técnica,asseguintesclassesoﬁciaisbaseadasemmagiaclássicadefantasianãofazempartedoelencodeclassesjogáveis:
+•Bardo(Bard):SubstituídopelaclasseArtista(Performer),focadaemcarismaeCompanheirismo.
+• Druida(Druid):SubstituídoportemasdeSabedoriaepoderesdetransformaçãoespecíﬁcosdeAkumanoMidotipo
+Zoan.
+•Mago(Wizard):Removidoporconﬂitotemáticocomamagiadefantasiaconvencional.
+•Seraﬁm(Seraph):Removidoporconﬂitotemáticocomamagiadivina.
+• Feiticeiro(Sorcerer):Removido. Ospoderesdeorigemmágicainatasãomelhorrepresentadosporhabilidadesde
+AkumanoMidotipoParameciaouLogia.
+1.2. ELENCO DE CLASSES PARA ONE PIECE 9
+
+===== PAGE 10 =====
+Novas Classes
+As 8 novas classes cobrem as lacunas mecânicas e papéis necessários para a vivência em One Piece: Capitão (Captain)
+Domínios:Companheirismo&Valor.Papel:Liderançatática,moraldogrupoecumprimentodoObjetivoCompartilhado
+(SharedObjective)atravésdeMomento(Momentum). Cozinheiro(Cook)Domínios:Falange&Precisão.Papel:Suporte
+ﬂexívelatravésderações,controledeFadigadatripulaçãoecombatefísicoágilbaseadoemcortesetimingexatos. Médico
+(Doctor)Domínios:Sabedoria&Companheirismo.Papel:Curadeferimentos,remoçãodecondições,biologiaestranhae
+diagnósticotático. Inventor(Inventor)Domínios:Falange&Engenhosidade.Papel:Criaçãodedispositivos,Dials,reparos
+denavios(Masterwork)earmariapersonalizada. Navegador(Navigator)Domínios:Engenhosidade&Viagem.Papel:
+Direcionamentodogrupo(DadodeRota),movimentaçãoseguranocampodebatalhaecontroledascondiçõesclimáticase
+ambientais. Artista(Performer)Domínios:Graça&Companheirismo.Papel:Controledasemoçõesdogrupo(Deﬁniro
+Clima), desvio de atenção e perturbação de oponentes. Acadêmico (Scholar)Domínios:Meia-Noite & Engenhosidade.
+Papel:Investigação, decifração de pistas (Leads), revelação de segredos e planejamento contra conspirações. Atirador
+(Sharpshooter)Domínios:Precisão&Viagem.Papel:Ataquesdeprecisãoalongadistância(Foco),controledeposições
+elevadasefogodesupressão.
+Conceitos Representados como Subclasses ou Escolhas de Personagem
+Algunsconceitospopularesnãoexigemclassesprópriasesãototalmentesuportadospelassubclasseseopçõesderegras
+universais:
+Conceito Representação
+Espadachim SubclassedeGuerreiro
+ArtistaMarcial SubclassedeGuerreirooudeLadino
+CarpinteiroNaval SubclassedoInventor(Shipwright)
+Ferreiro SubclassedoInventor(Weaponsmith)
+Músico SubclassedoArtista(Musician)
+Sniper SubclassedoAtirador(Sniper)
+Arqueólogo SubclassedoAcadêmico(Archaeologist)
+Elenco Principal Final
+O elenco principal conta com 12 classes no total (4 oﬁciais mantidas e 8 novas criadas), garantindo que todos os papéis
+clássicosdetripulaçãodeRPGestejamdevidamenterepresentadoscommecânicasdedicadas.
+Cobertura de Domínio
+Nenhumdomíniocriadodeveconcentrarquatroclassesnoelencoprincipal. CompanheirismoﬁcacomCapitão,Médicoe
+Artista;EngenhosidadeﬁcacomInventor,NavegadoreAcadêmico;ViagemﬁcacomNavegadoreAtirador;Precisãoﬁca
+comCozinheiroeAtirador. Essadistribuiçãomantémospapéisclarossemforçarcadadomínioaaparecerexatamenteo
+mesmonúmerodevezes.
+Requisitos de Equilíbrio e Playtest
+NenhumaclassedevesobressairnaeconomiadeaçõesdogrupooufornecercurairrestritaeinﬁnitadePontosdeVidaou
+deFadiga. OplaytestdevevalidarasclassesemdiferentestamanhosdegrupoegarantirqueossistemasdeHakieAkuma
+noMiinterajamsemproblemascomosrecursosprincipais.
+10 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 11 =====
+Revisões de Subclasses Oficiais
+Estaseçãorevisaereorganizaassubclassesdasquatroclassesoﬁciaismantidas,adaptando-asàausênciademagiadivinaou
+mágicainatanocenárioealinhando-ascomtemasclássicosdeOnePiece.
+Revisão do Guardião
+OGuardiãoretémsuaidentidadefísicaprotetora. Suasduassubclassesoﬁciaissãoreformuladassemelementosdemagia
+clássica: Baluarte(Bulwark)Focadoemdefesafísicapesada,escudoseresistênciaaimpactos. OBaluarteusasuaarmadurae
+barreirasfísicasparasuportarofogodecanhãoeosataquesdeinimigoscolossais. Protetor(Protector)Focadoeminterceptar
+ataqueseabsorverdanodiretamenteporseusaliados. Suashabilidadesrepresentamtreinamentoemguarda-costaselealdade
+protetoraferoz.
+Revisão do Rastreador
+ORastreadorfoca-senacaçaenaexploração. Suashabilidadesderastreamentorepresentaminstintoaguçado,sobrevivência
+e observação de pistas físicas: Apresentação do Domador de Feras O domador usa técnicas de adestramento e laços de
+empatiacomafaunaúnicadeilhasimpossíveis, semtelepatiamágicaouinvocaçõesarcanas. ApresentaçãodoCaçador
+Ocaçadorfoca-seemperseguirpresasinteligentes,caçaarecompensasecombatefocadoemalvosdeclaradosatravésda
+habilidadedeFoco.
+Revisão do Ladino
+O Ladino foca-se em inﬁltração tática e oportunismo. Suas subclasses operam com técnicas de agilidade e astúcia sem
+feitiços de ilusão: Inﬁltrador Especialista em mover-se sem ser detectado, decifrar sistemas de segurança e assassinato
+furtivo em silêncio. Sabotador Especialista em usar pequenas cargas de pólvora, armadilhas químicas e criar distrações
+barulhentasparadesorientaroponentes.
+Revisão do Guerreiro
+O Guerreiro representa a maestria do combate físico direto. Suas subclasses representam tradições de artes marciais e
+maestriacomarmas:
+Espadachim
+JoguecomoEspadachimsevocêquiserdominarumalâminaescolhida,responderaoperigocomcontra-ataquesprecisose
+liberartécnicasdecortenomeadas.
+Características de Fundamentação
+LâminaEscolhida:Apósumdescanso,escolhaumaarmacorpoacorpoequipadaparasersuaLâminaEscolhidaatéseu
+próximodescanso. Quandovocêobtiversucessoemumataquecomela,podemarcarumaFadigaparaadicionarumd8à
+rolagemdedano.
+Contra-Corte:Umavezpordescanso,quandoumataquecontravocêvindodedentrodoalcanceCorpoaCorpofalhar,
+1.3. REVISÕES DE SUBCLASSES OFICIAIS 11
+
+===== PAGE 12 =====
+façaumtestedereaçãousandooatributodasuaLâminaEscolhidacontraaDiﬁculdadedoatacante. Emcasodesucesso,
+causeodanodasuaLâminaEscolhidausandometadedasuaProﬁciência.
+Características de Especialização
+CortaroImpossível:AtaquescomsuaLâminaEscolhidacausamomaiordanopossívelaobjetoseestruturas. Umavez
+pordescanso,quandovocêobtiversucessoemumataquecomsuaLâminaEscolhidacontraumadversário,podeignorara
+resistênciaaodanodesseataque.
+FormaPerfeita:Umavezporcena,quandovocêobtiversucessocomEsperançaemumataquecomsuaLâminaEscolhida,
+podelimparumaFadigaousemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo.
+Características de Maestria
+CorteFinal:Umavezpordescansolongo,antesdefazerumataquecomsuaLâminaEscolhida,anuncieumatécnicaﬁnal
+nomeada. Emcasodesucesso,oataquecausadanoGrave,independentementedarolagemdedano.
+AprendercomCadaConfronto:Umavezporcena,quandovocêfalharemumataquecomsuaLâminaEscolhida,pode
+rolarnovamenteseuDadodeEsperança.
+Artista Marcial
+JoguecomoArtistaMarcialsevocêquiserlutarsemarmas,encadeargolpesfísicosimpossíveisetransformardisciplina
+corporalemmobilidade,defesaeimpactocontundente.
+Características de Fundamentação
+CorpocomoArma:SeusataquesdesarmadoscontamcomoumaarmaCorpoaCorpodeForçaouAgilidadequecausad8
++obônusdeumaarmacorpoacorpodeumamãodoseuPatamar. Quandoobtiversucessoemumataquedesarmado,você
+podemarcarumaFadigaparasemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo.
+PosturadeCombate:Apósumdescanso,escolhaumaposturaatéseupróximodescanso:
+•PunhodeFerro:Umavezporrodada,aocausardanocomumataquedesarmado,adicione+2aodano.
+• Passo Leve:Você tem vantagem em testes de Agilidade para saltar, correr por superfícies instáveis ou escapar de
+agarrões.
+• GuardaFechada:Umavezporcena,quandosofrerdanofísico,marqueumaFadigaparareduzirodanopeloseunível.
+Características de Especialização
+SequênciaImplacável:Umavezpordescanso, apósobtersucessoemumataquedesarmado, façaumsegundoataque
+desarmadocontraoutroadversáriodentrodoalcanceCorpoaCorpoouMuitoPróximo. Essesegundoataquecausametade
+dodano.
+TécnicaCorporal:QuandoescolhersuaPosturadeCombateapósumdescanso,escolhaduasposturasemvezdeuma.
+Vocêsópodeaplicarumaposturaporrolagemougatilho.
+Características de Maestria
+GolpequeRompeLimites:Umavezpordescansolongo,antesdefazerumataquedesarmado,anuncieumatécnicaﬁnal
+nomeada. Emcasodesucesso,oataquecausadanoGrave,independentementedarolagemdedano.
+MovimentoImpossível:Umavezporcena,quandoumataquecontravocêfalhar,vocêpodesemovercomsegurança
+para qualquer lugar dentro do alcance Próximo. Se terminar esse movimento dentro do alcance Corpo a Corpo de um
+adversário,seupróximoataquedesarmadocontraeleantesdoﬁmdarodadacausa+1d8dedano.
+12 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 13 =====
+Notas de Design
+ConclusõesdaRevisãoAreformulaçãoremoveudescriçõesqueevocavamdeuses,magiaespiritualdiretaouteletransporte
+instantâneoarcano,substituindo-asporcondicionamentofísico,reﬂexostreinadosetécnicasdecombateespecíﬁcasdo
+cenário.
+Comparações mais Próximas com o SRD
+• AsmecânicasdecombatebásicoecálculodeDefesadeArmadurapermanecemidênticasàsregrasoﬁciaisdeDaggerheart.
+•Aprogressãodesubclassesrespeitaasregrasoﬁciaisdesubstituiçãoeganhodecaracterísticasnosníveisapropriados.
+Auditoria de Equilíbrio
+Custos e Limites
+Todasasmanobrasereaçõescriadasparaasrevisõesdevemconsumirosmesmoslimitesoﬁciais(comogastosdeEsperança
+oumarcaçãodeFadiga).
+Riscos Principais
+EvitarquecaracterísticasdecombateCorpoaCorpodoGuerreirooudoGuardiãoseacumulemcombônusdeHakiou
+armaspersonalizadasdeformasquetornemaEvasãodosoponentesirrelevante.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Emgrupospadrão,oscombatentesdelinhadefrentemantêmseupapelclássicodecontençãodeameaças,enquantodão
+espaçoparaosnovospapéis(comoNavegadoreMédico)atuaremforadocombatedireto.
+Lista de Playtest
+1. TestaraclasseGuerreirocomoestilodecombatecomespadasecombatedesarmado. 2. TestaraclasseGuardiãoem
+conjuntocomashabilidadesdecuradoMédico. 3. ConﬁrmarqueoLadinomantémrelevânciaemfurtividadeesabotagem
+semdependerdemagiasdeinvisibilidade.
+1.3. REVISÕES DE SUBCLASSES OFICIAIS 13
+
+===== PAGE 14 =====
+Armas de One Piece
+Estaseçãoadicionaapenasasarmasquemudamofuncionamentobásicodeumaarmacomum. Amaioriadosequipamentos
+deOnePiecedevesertratadacomoskindearmasjáexistentesemDaggerheart.
+Regra de Skins
+Useumaskinquandoaarmamudaaaparência,culturaouestilodopersonagem,masnãomudaalcance,empunhadura,
+atributooufunçãoprincipal.
+Skin Usecomo
+Katana,sabre,cutelo,ﬂoreteounodachi Umaarmacorpoacorpoequivalente
+Soqueira,chuteirareforçadaoutonfa Umaarmacorpoacorpoleve
+Clava,remo,âncorapequenaoucanodemetal Umaarmacorpoacorpopesada
+Arco,besta,estilingue,zarabatanaoulançadordeDialsim-
+ples
+Umaarmaàdistânciaequivalente
+Explosivosnarrativos,canhõesdenavioeartilhariapesada Perigosdeambiente,veículos,adversáriosoucaracterísticas
+declasse
+ArmasdefogonãoignoramEvasão,armadura,limiaresdedanooualcanceapenasporseremarmasdefogo.
+Armas de Fogo Opcionais
+Useestasopçõesquandopistolas,riﬂesearmasparecidasprecisaremdeumaﬁchaprópria.
+Arma Tipo Alcance Atributo Dano Empunhadura Característica
+Pistola Primária Próximo Finesse d6+1M Umamão Barulhenta:
+após atacar, cri-
+aturaspróximas
+sabem de onde
+veioodisparo.
+Riﬂe Primária Distante Finesse d6+2M Duasmãos Aparatoso: você
+tem desvan-
+tagem contra
+alvosemCorpo
+aCorpo.
+Riﬂe de Preci-
+são
+Primária MuitoDistante Finesse d6+1M Duasmãos Mira Longa:
+você tem
+desvantagem
+contraalvosem
+MuitoPróximo.
+Espingarda Primária Próximo Força ou
+Finesse
+d8+1M Duasmãos Dispersão
+Curta: esta
+arma não pode
+atacar além de
+Próximo.
+Natabelaacima,1Musaobônusdearmaàdistânciadeumamão,e2Musaobônusdearmaàdistânciadeduasmãos.
+14 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 15 =====
+Bônus por Patamar
+Perﬁl Patamar1 Patamar2 Patamar3 Patamar4
+Arma à distância de
+umamão
++1 +3 +6 +9
+Arma à distância de
+duasmãos
++3 +6 +9 +12
+Limites de Mesa
+Armasdefogopessoaissãoferramentasdeestiloealcance,nãoumacategoriasuperiordedano. Parabazucas,canhões,
+granadasespeciais,Dialsrarosouarmascientíﬁcasabsurdas,usecaracterísticasdeInventor,Atirador,domínios,ambientes
+ourecompensasespecíﬁcasemvezdecriarumaarmabásicamelhorquetodasasoutras.
+Sistema Universal de Haki
+OHakiéumaforçaespiritualpresenteemtodososseresvivosnomundodeOnePiece. Nestehomebrew,elefazpartede
+umaprogressãoparalelachamadaPontosdeVontade,compartilhadacomAkumanoMi.
+Promessa de Design
+•HakieAkumanoMinãousamPontosdeNível.
+•UmpersonagemquepossuiAkumanoMinãodeveﬁcarautomaticamentemaisfortequeumpersonagemsemfruta.
+• UmpersonagempodeaprendermaisdeumtipodeHaki,masnormalmenteteráumcaminhoprincipalmaisdesenvol-
+vido.
+•OHakidoConquistadoréraroesóﬁcadisponívelnoPatamar4.
+Pontos de Vontade
+Pontos de Vontade representam treino espiritual, domínio corporal, despertar de ambição e controle sobre poderes
+extraordinários. ElessãogastosemHakiouemestágiosdeAkumanoMi.
+Useaprogressãoabaixocomoaﬁchadeavançoespecialdopersonagem. Cadaopçãomarcadacusta1PontodeVontade.
+Quandoumaopçãodisser"patamaranterior",vocêpodeescolherqualqueropçãodeumblocoanteriorparaaqualcumpra
+osrequisitos.
+2º Patamar: Níveis 2 a 4
+Nonível2,receba1PontodeVontade.Seamesapermitirpersonagenscompoderesespeciaisnoiníciodacampanha,o
+Mestretambémpodeconceder1PontodeVontadenacriaçãodepersonagem.
+Escolhaumaopçãodalistaabaixoemarque:
+1.5. SISTEMA UNIVERSAL DE HAKI 15
+
+===== PAGE 16 =====
+•DesperteHakideObservação-Fundamentação.
+•DesperteHakideArmamento-Fundamentação.
+•DesperteAkumanoMi-Fundamentação,sepossuiroucomerumafruta.
+•Guarde1PontodeVontadeparagastarapósumtreinamento,derrotamarcanteoumestreimportante.
+3º Patamar: Níveis 5 a 7
+Nonível5,receba1PontodeVontade.Escolhaumaopçãodalistaabaixo,ouqualqueropçãodopatamaranterior,e
+marque:
+•AvanceseuCaminhoPrincipalparaonívelAvançado.
+•AprendaaFundamentaçãodeumsegundocaminho:Observação,ArmamentoouAkumanoMi.
+• AvancesuaAkumanoMiparaCrescimento,seelaforseuCaminhoPrincipalouseoMestreaprovarumarcode
+treino.
+•AvanceObservaçãoouArmamentoparaAvançado,seesseHakiforseuCaminhoPrincipal.
+•Guarde1PontodeVontadeparagastarapósummarconarrativo.
+4º Patamar: Níveis 8 a 10
+Nonível8,receba1PontodeVontade.Escolhaumaopçãodalistaabaixo,ouqualqueropçãodeumpatamaranterior,e
+marque:
+•AvanceseuCaminhoPrincipalparaMaestria.
+•AvanceumcaminhosecundárioparaAvançado.
+•AlcanceoDespertardasuaAkumanoMi,seelajátiverMaestriaehouverummarconarrativoapropriado.
+•DesperteHakidoConquistador-Fundamentação,comaprovaçãodoMestreedogrupo.
+• AvanceHakidoConquistadorparaAvançadoouMaestria,sejátiveroestágioanteriorereceberoutroPontode
+Vontade.
+Marcos Narrativos de Vontade
+Alémdospontosrecebidosnosníveis2,5e8,oMestrepodeconceder1PontodeVontadeaoﬁmdeumarcoimportante,
+duranteumtimeskip,apósumaderrotamarcanteouaoconcluirtreinamentocomummestre.
+Comoreferênciasegura:
+•Campanhacontida:3PontosdeVontadeaotodo.
+•Campanhaheroica:4ou5PontosdeVontadeaotodo.
+• Campanhaépica:6PontosdeVontadeoumais,apenassetodosospersonagensreceberemoportunidadesequivalentes.
+Limite de Especialização
+Paramanterescolhasdistintas,cadapersonagemdeveescolherumCaminhoPrincipalquandogastarseusegundoPonto
+deVontade. OCaminhoPrincipalpodeserObservação,ArmamentoousuaAkumanoMi.
+•SeuCaminhoPrincipalpodealcançarMaestriaantesdosdemais.
+•CaminhossecundáriospodemalcançarFundamentaçãonormalmente.
+16 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 17 =====
+• UmcaminhosecundáriosópodealcançarMaestriaseoCaminhoPrincipaljátiverpelomenosMaestriaouseoMestre
+aprovarumarcodetreinamentoespecíﬁco.
+•OHakidoConquistadornuncapodeserescolhidocomoCaminhoPrincipalantesdoPatamar4.
+Essa regra permite personagens híbridos sem apagar identidade. Um Atirador com Observação forte ainda pode ter
+Armamentobásico. UmEspadachimcomArmamentoforteaindapodeaprenderObservaçãobásica. Umusuáriodefruta
+podeterHaki,masprecisadecidirsequerserprincipalmenteummestredafrutaouummestredeHaki.
+Regras Universais de Haki
+•AtivaroHakiexigeesforçomentalefocoespiritual.
+• Ativar qualquer habilidade ativa de Haki consome pelo menos 1 de Fadiga, 1 de Esperança ou exige um teste bem-
+sucedido.
+•OHakideArmamentopermiteatingirocorpofísicorealdeusuáriosdeAkumanoMidotipoLogia.
+•OHakidoConquistadorsópodesercompradonoPatamar4eexigeaprovaçãodoMestreedogrupo.
+Haki de Observação
+Focadoempercepçãosensorial,antecipaçãoeleituradeintenção.
+Fundamentação-SentiraPresença:VocêtemvantagememTestesdeInstintofeitosparadetectarcriaturasinvisíveis,
+ocultasoucamuﬂadas. Umavezporcena,gasteumaEsperançaparaperguntaraoMestrequantaspresençasrelevantesvocê
+sentedentrodoalcanceLongeequalpareceseramaisperigosa.
+Avançado-VeroFuturo:Umavezporcena,aoseralvodeumataqueouefeitohostil,marqueumaFadigaparaverbreves
+segundosnofuturo. VocêganhavantagemnotestedeEvasãooutestedereaçãocontraesseefeito.
+Maestria - Além do Futuro Imediato:Uma vez por sessão, descreva como visualizou o resultado de uma escolha ou
+evento próximo. O Mestre deve revelar a consequência mais provável dessa escolha se ela for realizada nos próximos
+minutos.
+Haki de Armamento
+Focadoemendurecimentofísico,golpesinfundidoseresistência.
+Fundamentação-GolpeInfundido:AofazerumataqueCorpoaCorpodesarmadooucomarmafísica,marqueuma
+FadigaparainfundiroataquecomHaki. Oataqueadiciona+2àrolagemdedano,ignoraresistênciafísicacomumeafeta
+corposdeLogianormalmente.
+Avançado-GuardaEndurecida:Aosofrerdanofísico,marqueumaFadigaparaendurecersuapele,armaouarmadura.
+RolesuaProﬁciênciaereduzaodanosofridopeloresultadorolado.
+Maestria-DestruiçãoInterna:Umavezpordescansolongo,aoobtersucessoemumataqueinfundidocomHakide
+Armamento,gaste2deEsperançaparaprojetaroHakinointeriordoalvo. Oataquecausad12dedanofísicoadicional
+usandosuaProﬁciênciaeignoraresistênciafísicacomum.
+Haki do Conquistador
+Focadoemprojetaraforçadevontadedopersonagemparaabalaroudominarosoutros. SópodesercompradonoPatamar
+4.
+Fundamentação-PresençaSoberana:Umavezporcena,façaumTestedePresençacontratodososlacaiosouNPCs
+comuns dentro do alcance Próximo. Em caso de sucesso, eles ﬁcam temporariamente Vulneráveis ou fogem da cena, à
+1.5. SISTEMA UNIVERSAL DE HAKI 17
+
+===== PAGE 18 =====
+escolhadoMestre.
+Avançado-ChoquedeVontades:Aoconfrontarumadversárioformidável,marqueumaFadigaparaimpordesvantagem
+aopróximotestedeaçãoouataquedeleantesdoﬁmdapróximarodada.
+Maestria-VontadeSuprema:Umavezpordescansolongo,façaumTestedePresençacontratodososadversáriosdentro
+doalcancePróximo. Osalvoscontraosquaisobtiversucessosofremd10dedanomentalusandosuaProﬁciênciaeﬁcam
+temporariamenteVulneráveis.
+Notas de Equilíbrio
+PontosdeVontadeexistemparaimpedirqueHakieAkumanoMidisputemdiretamentecomaprogressãobásicadeclasse.
+Eles também impedem que personagens com fruta recebam poder extra sem custo. O personagem mais forte em Haki
+costumatermenosdomíniodefruta,eopersonagemmaisforteemAkumanoMicostumatermenosHaki.
+Testeprincipalmentepersonagenscomdoiscaminhosfortes,comoObservação+Armamento,Armamento+AkumanoMi
+ouObservação+AkumanoMi. Setodosospersonagensestiveremcomprandoasmesmasopções,aumenteaimportância
+dosmarcosnarrativosedosrequisitosdetreinamento.
+Exemplos de Akuma no Mi
+Exemplos de Akuma no Mi
+Exemplos Simples de Akuma no Mi
+EstaseçãodemonstraaimplementaçãopráticadasAkumanoMinosistema,separandousonarrativolivredeefeitosde
+combate.
+BônusdaFrutaporPatamar:Patamar1+1,Patamar2+3,Patamar3+6,Patamar4+9.
+18 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 19 =====
+Progressão por Pontos de Vontade
+AkumanoMiusaamesmaeconomiaparaleladoHaki: PontosdeVontade. Comprarumafrutaouaprimorarseus
+estágiosnãocustaPontosdeNível,mascompetecomoavançodeHaki.
+EstágiodaFruta Custo Requisito
+Fundamentação 1PontodeVontade Possuiroucomerumafruta
+Crescimento 1PontodeVontade FundamentaçãodafrutaePatamar2+
+Maestria 1PontodeVontade CrescimentodafrutaePatamar3+
+Despertar 1PontodeVontade Maestriadafruta,Patamar4emarco
+narrativo
+UmpersonagemcomAkumanoMipodeaprenderHakinormalmente,masosdoissistemasdisputamosmesmosPontos
+deVontade. Issomantémusuáriosdefrutaepersonagenssemfrutadentrodamesmaescaladepoder.
+OMestrepodeusarestesrascunhosdiretamentecomofrutasdescobertasnacampanhaoucomomodelosparacriarnovas
+AkumanoMi. Osjogadoresdeterminamcomoseuspersonagensexperimentamopoderebatizamsuasprópriastécnicas.
+Modelo de Balanceamento de Akuma no Mi
+Todafrutadeveserescritacomlimitestãoimportantesquantoseupoder. Antesdepermitirumafrutaemjogo,deﬁna:
+• Verbocentral:Oqueafrutafazemumafrasecurta,comodobrar,endurecer,dispersar,atrair,cortar,transformarou
+criar.
+•Alvosválidos:Oqueelapodeafetarsemtesteemcenasseguras.
+•Alvosrestritos:Oqueexigeteste,custo,oposiçãooucaracterísticaespecíﬁca.
+•Proibições:Oqueelanuncafaz,mesmocomcriatividade.
+•Contrajogo:Oqueresisteaopoder,comoáguadomar,kairoseki,Haki,escala,distância,clima,materiaisespecíﬁcos
+ouconcentração.
+Camadas de Uso
+UsoNarrativoLivre:Funcionaquandoaaçãoépequena,seguraenãoresolveumconﬂitocentral. Nãocausadano,não
+aplicacondiçõesenãoremoveadversáriosimportantesdacena.
+TestedeAção:Usequandoaaçãoforperigosa,precisa,oposta,afetarequipamentocarregado,alterarocampodebatalha
+ousuperarumobstáculoimportante.
+Característica da Fruta:Use quando o efeito causar dano, aplicar condição, conceder resistência, mover adversários,
+afetarmúltiplosalvosouduraratéoﬁmdacena. Essesefeitosexigemlimiteporcena,descansooudescansolongo,alémde
+Esperança,Fadigaourolagemquandoapropriado.
+Limites Universais
+•Umafrutanãocausamorteinstantânea,mutilaçãoautomática,sufocamentoautomáticoouderrotasemrolagem.
+• UmafrutanãoignoraPontosdeVida,limiaresdedano,resistência,condiçõesouproteçãonarrativadeadversários
+importantes.
+• Umafrutanãoafetaórgãosinternos,menteoupartesespecíﬁcasdeumacriaturacontraavontadedela,amenosque
+umacaracterísticadigaissoexplicitamente.
+• Objetosvestidos,empunhados,carregadosouimportantesparaacenaexigemtestedeaçãoenãopodemserdestruídos
+permanentementesemconsequênciaoucaracterísticaespecíﬁca.
+• Águadomar,kairosekieHakideArmamentopodemimpedir,atravessaroulimitarefeitosdeAkumanoMiquando
+1.6. EXEMPLOS DE AKUMA NO MI 19
+
+===== PAGE 20 =====
+ﬁzersentidonaﬁcção.
+• Despertarnuncadeveserumasoluçãosemresposta. Eledevetercustoalto,limitededescansolongo,alcanceclaro,
+duraçãoclaraeumaformadoMestreencerrarouresistiraoefeito.
+Guia por Família
+Paramecia:Podeserafamíliamaisﬂexível,masprecisadealvoseescalamuitoclaros. Ousolivredevealteraracena,não
+venceracena.
+Zoan:Deve ser física e direta. Foque em formas, adaptações, ataque natural, mobilidade, resistência e sentidos. Evite
+acumularbônusdemaiscomarmaseequipamentos.
+Logia:Podeconcederdefesaecontroledeárea,masnuncainvulnerabilidadepassivapermanente. Emcombate,aintangibi-
+lidadedeveaparecercomoresistência,movimentoseguroouefeitolimitado.
+Fruta da Dobra (Fold-Fold Fruit)
+Família:Paramecia
+Poder:Dobrarseuprópriocorpo, objetossoltosesuperfíciestocadasaolongodevincosimpossíveis, comosematéria
+rígidapudessesecomportarporuminstantecomopapel,tecidooudobradiça.
+AlvosVálidos:Seuprópriocorpo,objetossoltosdentrodoalcanceCorpoaCorpo,portas,paredes,pisos,cordas,tecidos,
+velas,folhasmetálicas,tábuasesuperfíciestocadas.
+AlvosRestritos:Criaturasvoluntárias,objetoscarregados,armasempunhadas,armadurasvestidas,mecanismosimportan-
+tesepartesestruturaisdeumnavio,prédioouveículoexigemtestedeaçãoquandohouverriscoouoposição.
+Limites:Você não pode dobrar órgãos internos, dobrar apenas uma parte viva de uma criatura contra a vontade dela,
+duplicarmatéria,criarespaçoinﬁnito,destruiralgopermanentementeapenasdobrando-oouprenderumalvoimportante
+semrolagem. Quandodobraapenasumapartedeumobjetocontínuo,orestantepermanececonectadoetensionado;a
+dobrafuncionacomoumvincooudobradiçatemporária,nãocomocorte.
+Contrajogo:Kairoseki,águadomar,HakideArmamento,objetosmuitograndes,estruturasreforçadasemateriaisﬂexíveis
+demaisparamanterumvincopodemimpediroulimitaradobra.
+Apresentação Narrativa
+Vocêpodesedobraremformasestranhas,esconder-sedentrodeespaçosapertados,transformarumasuperfícietocadaem
+umaescada,dobrarumaportaparacriarpassagem,redirecionaraquedadeumobjetooucriarestruturasabsurdasdepapel,
+madeiraoumetalﬁno.
+Se a dobra for pequena, segura e não resolver um conﬂito central, ela funciona automaticamente. Role testes quando a
+dobraforperigosa,oposta,extremamenteprecisa,afetaralgocarregadoporalguémoumudaroresultadodeumacena
+importante.
+Dobrastemporáriasretornamaonormalquandovocêseafasta,perdeaconcentraçãonarrativa,acenaterminaouoMestre
+fazummovimentoapropriado. Danopermanenteexigeumarolagem,consequênciaoucaracterísticaespecíﬁca.
+Combate
+AtaqueDobrado:MuitoPróximo,Finesse,d8+BônusdaFruta(danofísico).
+Seuataquedobradorepresentagolpesvindosdeângulosimpossíveis,armasimprovisadasdobradasnoimpactoouoterreno
+sefechandoporuminstantesobreoalvo.
+Apósobtersucessoemumtestedeaçãousandoafruta,vocêpodecriarumadobramenor: moverasimesmoouumaliado
+voluntário dentro do alcance Muito Próximo, criar cobertura leve até o próximo movimento do Mestre ou impor uma
+20 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 21 =====
+complicaçãotemporáriaemumobjetocarregadopeloalvo. Essacomplicaçãonãodesarma,quebraouinutilizaoobjeto
+permanentemente.
+Características da Fruta
+Fundamentação-VincoControlado:Umavezporcena,apósobtersucessocomEsperançausandoafruta,escolhaum
+efeitoadicional: criecoberturaleve,movaumalvovoluntáriodentrodoalcanceMuitoPróximooudeixeumadversário
+afetado temporariamente Vulnerável. Este efeito não dobra o corpo de uma criatura contra a vontade dela; ele dobra o
+terreno,aroupa,oequipamentoouoespaçoaoredor.
+Crescimento - Passagem Dobrável:Uma vez por descanso, gaste uma Esperança para se mover com segurança para
+qualquerlugardentrodoalcanceLongeaodobraroterrenoentrevocêeodestino. Vocêpodelevarumaliadovoluntário
+dentrodoalcanceCorpoaCorpo. Essemovimentonãoatravessakairoseki,águadomar,barreirasseladasporHakiou
+obstáculosqueafrutanãoconsigatocarouvincar.
+Maestria-LabirintoDobrado:Umavezpordescansolongo,gaste2deEsperançaemarqueumaFadigaparadobrar
+superfícies dentro do alcance Próximo em um labirinto impossível até o ﬁm da cena ou até o Mestre gastar 2 de Medo.
+Escolhaumefeito: bloquearumapassagem,concedervantagemaosaliadospróximosemtestesdereaçãocontramovimento
+ouataquesàdistância,oudeixaradversáriosquevocêacertarcomAtaqueDobradotemporariamenteRestringidos.
+Despertar - Mundo em Dobras:Uma vez por descanso longo, gaste 3 de Esperança, marque uma Fadiga e faça um
+TestedeFinessecontratodososadversáriosdentrodoalcancePróximo. Contracadaalvocontraoqualobtiversucesso,
+dobreoambienteaoredordeleparamovê-loparaqualquerlugardentrodoalcancePróximoedeixá-lotemporariamente
+VulnerávelouRestringido. Esteefeitonãodobraórgãos,ossosoupartesinternas;eledobraocampodebatalha,roupas,
+armasesuperfíciesaoredor.
+Neko Neko no Mi, Modelo: Garra de Trovão
+Família:ZoanMítica
+Poder:Transformar-se em um felino lendário de seis patas que sente tempestades, conduz eletricidade pelo corpo e se
+movecomoumacriaturadecaçaimpossível.
+AlvosVálidos:Seuprópriocorpo,suasformastransformadas,rastrosdecheiroeestática,superfíciesqueumacriatura
+poderosapoderiaescalarouatravessar,ealvosatingidosporseusataquesnaturais.
+AlvosRestritos:Carregaraliados,atravessarterrenoinstável,usareletricidadecontraobjetosdelicadosoumoveradversá-
+riosexigetestequandohouverperigo,oposiçãoouescalarelevante.
+Limites:Vocênãocontrolaoclima,nãoinvocatempestades,nãodispararaiosalongadistânciaenãomantémprecisão
+manualnaformadecriaturacompleta. Suaeletricidadeéconduzidapelocorpoeporcontatopróximo,nãoporataques
+ilimitadosàdistância.
+Contrajogo:Águadomar,kairoseki,isolamentoelétrico,armaduraspreparadas,HakideArmamentoeambientesque
+limitemcorridaousaltoreduzemavantagemdafruta.
+Apresentação Narrativa
+Vocêpodemudarlivrementeentresuaformanatural,híbridaeformadecriaturacompleta. Vocêconseguerastrearatravés
+docheiroedaestática,agarrar-seasuperfíciesinstáveis,darsaltosenormes,carregaraliadosemcurtasdistânciasecriar
+faíscasinofensivas.
+Role testes apenas quando uma ação for perigosa, sofrer oposição, exigir precisão manual durante transformação ou
+ultrapassaroqueumacriaturafísicapoderosaconseguiriarealizar.
+Formas de Combate
+FormaNatural:Useseusataqueseequipamentosnormais.
+1.6. EXEMPLOS DE AKUMA NO MI 21
+
+===== PAGE 22 =====
+FormaHíbrida:Vocêpodeusarequipamentosearmasnormalmente.
+AtaqueGarradeTrovão:CorpoaCorpo,Força,d8+BônusdaFruta(danofísico).
+FormadeCriaturaCompleta:Vocênãopodeusararmasouferramentasmanuais,masseuataquenaturaltorna-se:
+Patamar AtaquedaFeradoTrovão
+Patamar1 CorpoaCorpo,Força,d10+3físico
+Patamar2 CorpoaCorpo,Força,d10+6físico
+Patamar3 CorpoaCorpo,Força,d10+9físico
+Patamar4 CorpoaCorpo,Força,d10+12físico
+Características da Fruta
+Fundamentação - Adaptação da Criatura:Você tem as adaptações Veloz e Perspicaz. Ganhe vantagem em Testes de
+Agilidadeapropriadosparaperseguir,escaparousaltar,ouTestesdeInstintopararastrearedetectarperigos. Useapenas
+umaadaptaçãoporrolagem.
+Umavezpordescanso,aosofrerdanoenquantoestivertransformado,marqueumaFadigaparareduziragravidadedodano
+emumlimiar. Estareduçãonãofuncionacontrakairoseki,águadomaroudanoqueanulediretamentesuatransformação.
+Crescimento-DescargaPredatória:Umavezpordescanso,apósobtersucessocontraumadversáriousandoafruta,
+marqueumaFadigaparaadicionard8aodano,deixá-loVulneráveloumovê-loparaqualquerlugardentrodoalcanceMuito
+Próximo. Descrevaseatécnicafoiimpacto,salto,agarrãooudescargaelétricadecontato.
+Maestria-TécnicadeFinalização:Umavezpordescansolongo,apósobtersucessocontraumadversáriousandoafruta,
+gaste2deEsperançaemarqueumaFadigaparaforçá-loamarcarumPontodeVidaadicional. Oalvodevetersidoatingido
+porseucorpo,garras,presasoudescargadecontato.
+Despertar-FormaÁpice:Umavezpordescansolongo,gaste2deEsperançaemarque2deFadiga. Atéoﬁmdacena,
+ganhe+1deProﬁciênciaemataquesfeitoscomafruta,+2nolimiardedanoGraveeuseambasasadaptaçõesjuntasquando
+aplicável. MarqueumaFadigaquandooefeitoterminar.
+Fruta da Cinza (Ash-Ash Fruit)
+Família:Logia
+Poder:Criar, controlar e transformar-se em cinza vulcânica quente, dispersando o próprio corpo em poeira ardente e
+moldandonuvensdensasderesíduomineral.
+AlvosVálidos:Seuprópriocorpo,cinzacriadaporvocê,cinzanatural,arpróximo,frestas,pegadas,pequenaschamas,
+superfíciescobertasdepóeáreasquepossamserobscurecidasporpartículas.
+AlvosRestritos:Sufocarumaárea,cegaradversários,protegeraliados,atravessarobstáculosperigososoumovergrandes
+massasdecinzaexigeteste,custooucaracterísticaespecíﬁca.
+Limites:Você não cria lava ﬂuida, não sufoca criaturas automaticamente, não atravessa recipientes selados, não ﬁca
+invulneráveldeformapassivaenãotransformaoutrascriaturasemcinza. Emcombate,suaformaelementalsóconcede
+resistênciaoumovimentoquandoumacaracterísticapermitir.
+Contrajogo:Água do mar, kairoseki, Haki de Armamento, chuva pesada, vento forte, ambientes submersos, vedação
+herméticaeataquesqueespalhemouprendampartículaspodemimpediroulimitaracinza.
+Apresentação Narrativa
+Vocêpodeﬂuiratravésdefrestas,criarsinaisdefumaçaecinzas,revelarpegadasinvisíveis,obscurecerumasala,amortecer
+quedas,marcarrastrosquentesoumoldarrampasebarreirastemporáriasdecinzacompactada.
+Se a ideia se adequar à cinza e não resolver um conﬂito central de forma automática, permita seu funcionamento. Role
+22 CAPÍTULO 1. INTRODUÇÃO E REGRAS GERAIS
+
+===== PAGE 23 =====
+testesquandoprecisão,perigo,oposição,alcanceouescalaforemimportantes.
+Combate
+RajadadeCinzas:Próximo,Presença,d6+BônusdaFruta(danomágico).
+Sua rajada pode representar cinza abrasiva, calor sufocante, poeira vulcânica comprimida ou uma lâmina de partículas
+incandescentes. Elanãosufoca,cegaourestringesemumacaracterísticaouconsequênciaderolagem.
+Características da Fruta
+Fundamentação-CorpoElemental:Umavezpordescanso,aosofrerdano,marqueumaFadigaparaganharresistência
+àqueledanoesemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo. Contrakairoseki,águado
+marouHakideArmamento,vocêpodeganharresistênciaseﬁzersentido,masnãopodeusaresseefeitoparaatravessaro
+ataqueouescaparautomaticamente.
+Crescimento-MantodeCinzas:Umavezpordescanso,quandovocêouumaliadodentrodoalcancePróximosofrer
+dano,marqueumaFadigaparaconcederresistênciaàqueledanocercandooalvocomcinzavulcânicadensa. Ventoforte,
+chuvapesadaouambientesubmersoimpedemesteuso.
+Maestria-TécnicaAmpliada:Umavezpordescanso,apósumatécnicadafrutaafetarumúnicoalvo,gasteumaEsperança
+paraaplicá-laaumsegundoalvoválidodentrodoalcanceMuitoPróximodoprimeiro. Estacaracterísticanãoseaplicaao
+Despertar.
+Despertar-DomínioElemental:Umavezpordescansolongo,gaste3deEsperança,marqueumaFadigaefaçaumTeste
+dePresençacontratodososadversáriosdentrodoalcancePróximo. Osalvoscontraosquaisobtiversucessosofremd10+
+BônusdaFrutadedanomágicoesãomovidosparaqualquerlugardentrodoalcanceMuitoPróximo.
+AtéoﬁmdacenaouatéqueoMestregaste2deMedo,escolhaumefeitoambiental: acinzacriaterrenoperigoso,impõe
+desvantagemaataquesàdistânciaquepassematravésdelaoupermitequealiadossereposicionemcomsegurançadentro
+doalcanceMuitoPróximoapóstestesdeaçãobem-sucedidos.
+Notas de Balanceamento das Frutas
+• AFrutadaDobraéamaisﬂexível,entãoseuslimitesdealvosãomaisrígidos. Eladobraoambienteeobjetos;adversários
+sãoafetadosporrolagensecaracterísticas,nãopormutilaçãodireta.
+• AZoanMíticaéamaiseﬁcienteemcombatefísico,masperdeferramentasmanuaisnaformacompletaeconcentra
+seusmelhoresefeitosemcontato,descansoetransformação.
+• ALogiatemdefesaeárea,massuaintangibilidadenãoépassivaemcombate. Resistência,proteçãoedomíniodeárea
+sempredependemdecaracterística,custooudescanso.
+• Todas as três frutas estão prontas para playtest, mas devem ser observadas junto com Haki de Armamento, armas
+personalizadaseefeitosdeclassequeaumentemProﬁciênciaouadicionemdano.
+Regras de Casa
+Estearquivocontémregrasdecasapersonalizadasparaacampanha.
+1.7. REGRAS DE CASA 23
+
+===== PAGE 24 =====
+CAPÍTULO 2
+Ancestralidades
+PEOPLES OF THE GRAND LINE ILLUSTRATION
+Espaço reservado para ilustração
+Ancestralidades Disponíveis
+EstasancestralidadessubstituemalistadeancestralidadesdolivrobásicodeDaggerheartparaestacampanha. Humanoe
+GigantemantêmsuascaracterísticasoﬁciaisdoSRD.UmpersonagemaindapodeterumaAncestralidadeMista,escolhendo
+acaracterísticasuperiordeumaancestralidadeeacaracterísticainferiordeoutra.
+POVO DO CÉU E PERSONAGENS ARTIFICIAIS
+Skypieanos, Shandianos e Birkanos usam a ancestralidadePovo do Céu. Seus históricos e sociedades distintos são
+representadosporcomunidades,emvezdediferençasbiológicasinventadas.
+Seraﬁnssãoumaancestralidadeopcionalrestritaesódevemserselecionadoscomoacordodogrupo.
+24
+
+===== PAGE 25 =====
+Humano
+OsHumanospossuemcorposextraordinariamentevariadosepodemseadaptaraquasequalquerilha,climaouestilode
+vida.
+CARACTERÍSTICAS ANCESTRAIS
+AltaResistência:GanheumespaçodeFadigaadicionalnacriaçãodepersonagem.
+Adaptabilidade:QuandovocêfalharemumtestequeutilizouumadesuasExperiências,vocêpodemarcarumaFadiga
+pararolarnovamente.
+Homem-Peixe
+Os Homens-Peixe combinam corpos humanoides com características de tubarões, arraias, cefalópodes, crustáceos ou
+inúmerasoutrascriaturasmarinhas.
+CARACTERÍSTICAS ANCESTRAIS
+Anfíbio:Vocêpoderespiraresemovernaturalmentedebaixod’água.
+ArmaNatural:Escolhaumaarmabiológica,comomandíbulas,garras,umrosto,tentáculosoupinçasesmagadoras. Você
+podemarcarumaFadigaparausá-lacomoumaarmadeForçaCorpoaCorpoquecausad12dedanofísicousandosua
+Proﬁciência.
+Tritão e Sereia
+Os Sereianos e Tritões possuem a parte superior do corpo humanoide e a parte inferior aquática baseada em peixes ou
+outrascriaturasmarinhas. Suasformaspodemmudarnaturalmentecomaidade.
+CARACTERÍSTICAS ANCESTRAIS
+NascidonoMar:Vocêpoderespiraresemovernaturalmentedebaixod’água. Enquantoestiversobaágua,vocêtem
+vantagememTestesdeAgilidadefeitosparanadar,perseguirouescapar.
+VozdoMar:Vocêpodesecomunicarcomanimaisaquáticos. Umavezpordescanso,vocêpodefazerumaperguntaao
+Mestresobreaságuasaoredorouavidaaquáticapróximaereceberumarespostaverdadeiraeútil.
+2.2. HUMANO 25
+
+===== PAGE 26 =====
+Mink
+OsMinkssãohumanoidesmamíferoscompelagem,garras,presas,sentidosaguçadoseumahabilidadenaturaldeproduzir
+eletricidade.
+CARACTERÍSTICAS ANCESTRAIS
+SentidosAguçados:VocêtemvantagememTestesdeInstintofeitosparalocalizar,rastrearouidentiﬁcarumacriatura
+porcheiroousom.
+Electro:QuandovocêobtiversucessoemumataquecontraumalvodentrodoalcanceCorpoaCorpo,vocêpodemarcar
+umaFadigaparacausard8dedanomágicoadicionaledeixaroalvotemporariamenteVulnerável.
+Gigante
+OsGigantessãohumanoidescolossaiscujoscorposimensosconcedemtolerânciaealcanceexcepcionais.
+CARACTERÍSTICAS ANCESTRAIS
+Vigor:GanheumespaçodePontodeVidaadicionalnacriaçãodepersonagem.
+Alcance:Tratequalquerarma,habilidade,feitiçoououtracaracterísticaquetenhaalcanceCorpoaCorpocomosetivesse
+alcanceMuitoPróximo.
+Lunariano
+OsLunarianossãohumanoidesdeasasescurascujoscorposproduzemumachamaquepodeprotegê-losdedanosterríveis.
+CARACTERÍSTICAS ANCESTRAIS
+Asas:Vocêpodevoar. Enquantoestivervoando,vocêpodemarcarumaFadigaapósumadversáriorealizarumataque
+contravocêparaganharumbônusde+2emsuaEvasãocontraaqueleataque.
+ChamanasCostas:QuandovocêsofrerdanoSevero(Severe),vocêpodemarcarumaFadigaparamarcar1Pontode
+Vidaamenos.
+26 CAPÍTULO 2. ANCESTRALIDADES
+
+===== PAGE 27 =====
+Bucaneiro
+OsBucaneirossãohumanoidesrobustosquecarregamtraçosdeancestralidadegigante,oquelhesconcedetamanho,força
+evigornotáveis.
+CARACTERÍSTICAS ANCESTRAIS
+SanguedeGigante:GanheumespaçodePontodeVidaadicionalnacriaçãodepersonagem.
+PorteRobusto:VocêtemvantagememTestesdeForçafeitosparaerguer,carregar,empurrarouquebrarobjetospesados.
+Vocêpodecarregarumacriaturavoluntáriadetamanhosemelhanteaoseuoumenorsemreduzirseudeslocamento.
+Oni
+OsOnisãopoderososhumanoideschifrudoscomcorposdensos,dentespronunciadoseumatenacidadefísicaexcepcional.
+CARACTERÍSTICAS ANCESTRAIS
+Resistente:Quandovocêtiverapenas1PontodeVidarestante,osataquescontravocêterãodesvantagem.
+Chifres:QuandovocêobtiversucessoemumataquecontraumalvodentrodoalcanceCorpoaCorpo,vocêpodegastar
+umaEsperançaparagolpearoalvocomoschifres,causandod6dedanoadicional.
+Tontatta
+OsTontattassãohumanoidesminúsculoscomcaudas,velocidadenotáveleforçafísicamuitoalémdoqueotamanhodeles
+sugere.
+CARACTERÍSTICAS ANCESTRAIS
+Minúsculo:VocêtemvantagememTestesdeAgilidadefeitosparaseesconder,mover-sepeloespaçodeumacriatura
+maiorouescaparderestriçãofísica.
+ForçaExtraordinária:QuandovocêﬁzerumTestedeForça,vocêpodegastar2Esperançaspararolarnovamenteseu
+DadodeEsperança.
+2.8. BUCANEIRO 27
+
+===== PAGE 28 =====
+Três-Olhos
+OsmembrosdaTribodosTrês-Olhospossuemumterceiroolhoqueexpandeasuaconsciênciavisualepodedespertaruma
+percepçãoincomum.
+CARACTERÍSTICAS ANCESTRAIS
+VisãoExpandida:VocêtemvantagememTestesdeInstintofeitosparanotarcriaturasocultas,objetosescondidosou
+detalhesvisuais.
+OlhoInterior:Umavezpordescanso,quandovocêfalharemumTestedeInstintoouConhecimento,vocêpodemarcar
+umaFadigapararolarnovamente.
+Braços-Longos
+OsBraços-Longospossuembraçosexcepcionalmentelongosecomarticulaçõesduplasquefornecemalcanceedestreza
+incomuns.
+CARACTERÍSTICAS ANCESTRAIS
+AlcanceEstendido:Tratequalquerarma,habilidadeououtracaracterísticaquetenhaalcanceCorpoaCorpocomose
+tivessealcanceMuitoPróximo.
+ArticulaçõesDuplas:VocêtemvantagememTestesdeFinessequedependemdemovimentosmanuaisprecisos,manipu-
+laçãodeferramentasouparaescapardeamarras.
+Pernas-Longas
+OsPernas-Longaspossuempernasextremamentelongasepoderosas,capazesdesaltostremendosechutesdevastadores.
+CARACTERÍSTICAS ANCESTRAIS
+PassadaLonga:VocêpodesaltarparaqualquerlugardentrodoalcancePróximocomoseestivesseusandodeslocamento
+normal,permitindoquevocêultrapasseobstáculos,saltesobrefendasouescalebarreirascomfacilidade.
+Chute:QuandoobtiversucessoemumataquecontraumalvodentrodoalcanceCorpoaCorpo,vocêpodemarcaruma
+Fadigaparachutarasimesmoparalongedoalvo,causando2d6dedanoadicionaleempurrandovocêouoalvoparao
+28 CAPÍTULO 2. ANCESTRALIDADES
+
+===== PAGE 29 =====
+alcanceMuitoPróximo.
+Pescoço-de-Cobra
+OsPescoços-de-Cobrapossuempescoçosalongadosealtamenteﬂexíveisqueospermitemobservaroambienteapartirde
+ângulosinesperados.
+CARACTERÍSTICAS ANCESTRAIS
+Perspectiva Flexível:Você tem vantagem em Testes de Instinto feitos para vasculhar uma área, olhar ao redor de
+obstáculosounotarperigoforadocampodevisãonormal.
+EsquivaSinuosa:Umavezpordescanso,quandoumadversárioﬁzerumataquecontravocê,vocêpodemarcaruma
+Fadigaparaforçá-loarolarnovamenteoataque.
+Povo do Céu
+OPovodoCéuincluiSkypieanos,ShandianoseBirkanos. Elessãohumanoidescomasaspequenasecorposnaturalmente
+adaptadosaaltasaltitudeseaoterrenoinstáveldasnuvens-ilhas.
+CARACTERÍSTICAS ANCESTRAIS
+ResistênciaaoArRarefeito:GanheumespaçodeFadigaadicionalnacriaçãodepersonagem.
+EquilíbrioAssistidoporAsas:VocêignoradesvantagememTestesdeAgilidadefeitosparaseequilibrarouevitarser
+derrubado. Quandocair,trateadistânciadequedacomoumafaixadealcanceamenosaocalcularodano.
+Serafim
+Os Seraﬁns são humanoides artiﬁciais projetados com durabilidade excepcional e armas integradas. Sua aparência e
+propósitooriginalnãodeterminamsuaidentidadeoulealdades.
+2.14. PESCOÇO-DE-COBRA 29
+
+===== PAGE 30 =====
+CARACTERÍSTICAS ANCESTRAIS
+DurabilidadeProjetada:GanheumbônusemseuslimiaresdedanoigualàsuaProﬁciência.
+FeixeIntegrado:SeufeixedeenergiaintegradoéumaarmadeInstintocomalcanceLongequecausad12dedanomágico
+usandosuaProﬁciência. MarqueumaFadigasemprequeﬁzerumataquecomela.
+Notas de Design de Ancestralidade
+Karatê dos Homens-Peixe, técnicas avançadas de Electro, combate em ilhas do céu, Haki, Akuma no Mi (Devil Fruits) e
+modiﬁcaçõesciborguessãosistemasaprendidos,emvezdecaracterísticasdeancestralidade.
+PRIORIDADES DE PLAYTEST
+Teste o alcance de Gigantes ou Braços-Longos com habilidades de controle Corpo a Corpo; o voo de Lunarianos em
+camposdebatalhaabertos;otamanhoMinúsculodeTontattascomEvasãoalta;eadurabilidadedeSeraﬁnscomarmadura
+pesadaeProﬁciênciaalta. SeasdefesasdeLunarianosouSeraﬁnssuperaremconsistentementepersonagensfocadosem
+armadura,limiteacaracterísticadefensivarelevanteparaumavezpordescanso.
+30 CAPÍTULO 2. ANCESTRALIDADES
+
+===== PAGE 31 =====
+CAPÍTULO 3
+Comunidades
+COMMUNITIES OF THE GRAND LINE ILLUSTRATION
+Espaço reservado para ilustração
+Comunidades de One Piece
+EstascomunidadescomplementamascomunidadesoﬁciaisdolivrobásicoparacampanhasnosmaresimpossíveisdeOne
+Piece. Elasrepresentamondeopersonagemfoicriado,quaiscostumesaprendeuequetipodemundomoldousuaformade
+agir.
+Comunidadenãoéfacçãoatual. UmpersonagemcriadoemtripulaçãopodehojeserviràMarinha;umsobreviventedereino
+oprimidopodeterviradopirata;umacobaiadelaboratóriopodeodiarciênciaousetornarInventor. Useacomunidade
+comoorigem,nãocomoprisãonarrativa.
+31
+
+===== PAGE 32 =====
+Criado em Tripulação
+Vocêcresceuabordodeumnavio,frotaerrante,bandopirata,famíliamercanteoutripulaçãosembandeira. Paravocê,
+convés,vigília,refeiçãocompartilhadaepromessafeitanomarsempretiverampesodelar.
+Traços:Leal,barulhento,supersticioso,protetor,saudoso,ousado.
+Característica de Comunidade
+RotinadeConvés:Vocêtemvantagememtestesdeaçãoparacooperarcomumatripulação,cumprirtarefasdebordo,
+reconhecerhierarquiasdenavio,negociarpassagemouacalmarconﬂitosentrecompanheirosduranteumaviagem.
+Ilhéu do Céu
+Vocêveiodeumailhaacimadasnuvens,ondealtitude,vento,Dials,nuvenssólidasehistóriassobreomarazulfaziamparte
+docotidiano. Omundoabaixopareceenorme,pesadoecheiodehorizontesnovos.
+Traços:Leve,curioso,altivo,cerimonial,distraído,inventivo.
+Característica de Comunidade
+CostumedasAlturas:Vocêtemvantagememtestesdeaçãoparaseequilibraremlocaisaltosouinstáveis,orientar-seem
+altitude,lidarcomDialscomuns,reconhecerfenômenosdenuvens-ilhasouprevermudançasbruscasdevento.
+Filho de Estaleiro
+Vocêcresceuentredocas,serrarias,soldas,cordas,velas,quilhasenomesdenavios. Aprendeuqueumaembarcaçãoémais
+doquemadeiraemetal;elacarregaosonhodequemconﬁanela.
+Traços:Prático,orgulhoso,teimoso,cuidadoso,engenhoso,direto.
+Característica de Comunidade
+CheirodeMadeiraeÓleo:Vocêtemvantagememtestesdeaçãoparaavaliar,reparar,adaptarouimprovisarcomnavios,
+veículos,ferramentas,mecanismossimpleseestruturasdeporto.
+32 CAPÍTULO 3. COMUNIDADES
+
+===== PAGE 33 =====
+Sobrevivente de Reino Oprimido
+Vocênasceuoufoicriadoemumreinoesmagadoportiranos,piratas,nobrescorruptos,ocupaçãomilitar,dívidaimpossível
+ouleiscruéis. Vocêaprendeuadistinguirautoridadelegítimademedovestidodeuniforme.
+Traços:Desconﬁado,resiliente,compassivo,feroz,silencioso,esperançoso.
+Característica de Comunidade
+OlhosdeResistência:Vocêtemvantagememtestesdeaçãoparareconhecerabusodepoder,evitarpatrulhasepostosde
+controle,encontrarrotasdefugaemcidadesvigiadasouidentiﬁcarpessoasdispostasaresistiraumaautoridadeopressora.
+Habitante das Profundezas
+Vocêcresceuemumacidadesubmarina,prisãoabissal,minasobomar,cavernainundadaoucomunidadeescondidaabaixo
+dasuperfície. Escuridão,pressão,silêncioerotasestreitasensinaramvocêasemovercomcalmaquandooutrosentramem
+pânico.
+Traços:Paciente,reservado,atento,calmo,estranho,ﬁrme.
+Característica de Comunidade
+Pressão do Abismo:Você tem vantagem em testes de ação para se orientar no escuro, atravessar espaços apertados,
+interpretarecos,reconhecerperigossubterrâneosousubmarinosemanteracalmaemambientesfechadosouisolados.
+Cobaia de Laboratório
+Você foi criado, treinado, mantido ou reconstruído em um laboratório, instalação secreta, prisão cientíﬁca ou projeto
+experimental. Essaorigemnãoconcedepoderesporsisó,masdeixoumarcas,protocolosememóriasdifíceisdeapagar.
+Traços:Cauteloso,intenso,metódico,inquieto,resistente,observador.
+Característica de Comunidade
+MemóriadeExperimento:Vocêtemvantagememtestesdeaçãoparareconhecerprocedimentoscientíﬁcos,escaparde
+contenções,identiﬁcartecnologiaexperimental,entenderprotocolosdelaboratóriooupercebersinaisdemanipulação
+3.5. SOBREVIVENTE DE REINO OPRIMIDO 33
+
+===== PAGE 34 =====
+química,biológicaoumecânica.
+Notas de Design
+Estascomunidadescobremfantasiasqueascomunidadesoﬁciaisnãorepresentamcomforçasuﬁcienteemumacampanha
+deOnePiece,comonavioenquantolar,ilhascelestes,estaleiros,reinosoprimidos,sociedadesabaixodasuperfícieeciência
+proibida.
+ElasnãoconcedempoderesdeAkumanoMi,Haki,modiﬁcaçõesciborgues,respiraçãosubaquática,vooouequipamento
+especialpermanente. Esseselementospertencemaancestralidade,classe,equipamentosousistemasuniversaisapropriados.
+Lista de Playtest
+1.Conﬁrmesecadacomunidadeapareceemcenassociais,deexploraçãoedeviagemsemsubstituirumaclasse.
+2.ObserveseFilhodeEstaleiroinvadedemaisopapeldoInventorouCarpinteiroNaval.
+3. ObserveseIlhéudoCéuinvadedemaisoPovodoCéu;acomunidadedeverepresentarculturaetreino,nãoasasou
+biologia.
+4. Observe se Cobaia de Laboratório está sendo usada como poder gratuito. Caso isso aconteça, mova o efeito para
+ancestralidade,equipamentoouAkumanoMi.
+5. Teste personagens de qualquer ancestralidade em cada comunidade para garantir que nenhuma delas dependa de
+biologiaespecíﬁca.
+34 CAPÍTULO 3. COMUNIDADES
+
+===== PAGE 35 =====
+CAPÍTULO 4
+Classes de Personagem
+CREW AND CHARACTER CLASSES ILLUSTRATION
+Espaço reservado para ilustração
+35
+
+===== PAGE 36 =====
+Capitão
+Os Capitães transformam sonhos compartilhados em ação. Alguns
+comandamtripulaçõesoufrotaspiratas,enquantooutrossãolíderes
+deesquadrão,protetores,revolucionários,chefesdeexpediçãoousim-
+plesmenteapessoaemquemosoutrosconﬁamquandotudodáerrado.
+A autoridade de um Capitão nunca é concedida apenas pela classe.
+Elesconquistamalealdadepormeiodaresponsabilidade,convicçãoe
+disposiçãodeestaraoladodaquelesquebuscamomesmosonho.
+CAPITÃO
+Espaço reservado para ilustração
+DOMÍNIOSCompanheirismo&Valor
+EVASÃO INICIAL9⋄PONTOS DE VIDA INICIAIS7
+Itens de Classe:Um símbolo de uma promessa compartilhada com sua tripulação ou um registro desgastado de um sonho
+impossível
+CARACTERÍSTICA DE ESPERANÇA DO CAPITÃO
+TodosaBordo:Gaste3deEsperançaeescolhaumnúmerodealiadosvoluntáriosdentrodoalcancePróximoatéoseu
+Patamar. CadaaliadoescolhidopodelimparumaFadigaousemovercomsegurançaparaoutropontodentrodoalcance
+Próximo.
+CARACTERÍSTICA DE CLASSE
+ObjetivoCompartilhado:Noiníciodeumacena,trabalhecomosoutrosjogadoresparadeclararumobjetivoconcreto
+queogrupopossarealizarduranteaquelacena. Oobjetivodevesermaisespecíﬁcodoquesimplesmentevencerumaluta,
+enenhumpersonageméobrigadoapersegui-lo. ComececadaObjetivoCompartilhadocom0deMomento. Quandooutro
+PJobtiversucessocomEsperançaemumtestedeaçãoqueavancediretamenteoobjetivo,ganhe1deMomento,amenos
+quealgumCapitãotenhagastoMomentonaqueleteste. Vocêpodeacumularaté6deMomento. ApósoutroPJdentro
+doalcancePróximofazerumtestedeaçãoqueavancediretamenteoobjetivo,vocêpodegastarqualquerquantidadede
+Momentoparaadicionar+1aoresultadodotesteparacadaMomentogasto. LimpetodooMomentoquandooobjetivo
+forconcluído,abandonadoouacenaterminar.
+VANGUARDA
+JoguecomoVanguardasevocêquiserliderardalinhadefrente,romperaoposiçãoeaceitarpessoalmenteosperigosque
+suatripulaçãoenfrenta.
+Características Fundamentais
+Liderar da Frente:Uma vez por cena, quando marcar um ou mais Pontos de Vida como consequência de avançar
+diretamenteseuObjetivoCompartilhado,ganhe2deMomento.
+RomperaLinhaDeles:Quandoobtiversucessoemumataquecontraumadversárioqueestejaobstruindodiretamente
+36 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 37 =====
+seuObjetivoCompartilhado,vocêpodegastar2deMomentoparaforçá-loamarcarumaFadigaeﬁcartemporariamente
+Vulnerável.
+Características de Especialização
+Fique Atrás de Mim:Quando um aliado dentro do alcance Próximo sofrer dano enquanto avança diretamente seu
+ObjetivoCompartilhado,vocêpodegastar1deMomentoemarcarumaFadigaparareduziragravidadedodanoemum
+limiar.
+PressionaraVantagem:QuandoumadversárioqueobstruiseuObjetivoCompartilhadoﬁcarVulnerável,escolhaum
+aliadodentrodoalcancePróximo. ElepodesemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo.
+Características de Maestria
+LideraraCarga:Umavezpordescansolongo,gaste6deMomentoeescolhaumnúmerodealiadosvoluntáriosdentro
+doalcancePróximoatéoseuPatamar. Cadaaliadoescolhidopodesemovercomsegurançaparaqualquerlugardentrodo
+alcancePróximoefazerumtestedeataque. Emcasodesucesso,elescausamodanodesuasarmasusandometadedesua
+Proﬁciência. EssesataquesnãopodemgerarMomento.
+Terminamos Isso Juntos:Quando você ou um aliado dentro do alcance Próximo marcar seu último Ponto de Vida
+enquantoavançadiretamenteseuObjetivoCompartilhado,vocêpodegastartodooMomentorestante,mínimode1,para
+permitirqueelelimpeumPontodeVidaemvezdisso. Vocêpodeusarestacaracterísticaumavezpordescansolongo.
+ESTRATEGISTA
+JoguecomoEstrategistasevocêquiserlersituaçõesperigosas,coordenaraliadosetransformarplanoscuidadososem
+vitóriasdecisivas.
+Características Fundamentais
+LeroCampo:QuandovocêdeclararumObjetivoCompartilhado,façaaoMestreumadasseguintesperguntas:
+•Qualéomaiorobstáculoimediatoparaesteobjetivo?
+•Qualposiçãoourotanosdariaamaiorvantagem?
+• Oqueestamosdeixandopassarquepoderiaameaçaroobjetivo? AprimeiravezqueumPJagircombasenarespostae
+obtiversucessosemquenenhumCapitãogasteMomentonarolagem,ganhe1deMomento.OrdensTáticas:Você
+podegastarMomentodasseguintesmaneirasadicionais:
+• Gaste1deMomentoapósumaliadodentrodoalcancePróximoobtersucessoemumtestedeaçãoparapermitirque
+elesemovacomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo.
+• Gaste2deMomentoantesdeumaliadodentrodoalcancePróximofazerumtestedeaçãoparaconceder-lhevantagem
+noteste.
+Características de Especialização
+PlanodeContingência:Umavezpordescanso,quandoumaliadodentrodoalcancePróximofalharemumtestedeação
+comMedoenquantoavançadiretamenteseuObjetivoCompartilhado,vocêpodegastar2deMomentoparapermitirque
+elerolenovamenteoDadodeMedo.
+ExploraraAbertura:QuandoumaliadodentrodoalcancePróximoobtiverumsucessocríticoenquantoavança
+diretamenteseuObjetivoCompartilhado,ganhe2deMomentoemvezde1.
+37
+
+===== PAGE 38 =====
+Características de Maestria
+Xeque-Mate:Umavezpordescansolongo,gaste6deMomentoeescolhaumnúmerodealiadosvoluntáriosdentrodo
+alcancePróximoatéoseuPatamar. Cadaaliadoescolhidopodesemovercomsegurançaparaqualquerlugardentrodo
+alcancePróximoetemvantagememseupróximotestedeaçãoqueavancediretamenteseuObjetivoCompartilhado. Em
+casodesucesso,elesganham1deEsperança. EssestestesnãopodemgerarMomento.
+SempreHáOutroPlano:Umavezpordescansolongo,quandoseuObjetivoCompartilhadoforconcluídoousetornar
+impossível,vocêpodedeclararimediatamenteumnovoObjetivoCompartilhadoparaacenasemlimparseuMomento
+restante.
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+•Audacioso
+•Exigente
+•Inspirador
+•Protetor
+•Imprudente
+•Obstinado
+Perguntas de Histórico
+•Qualsonhoimpossívelconvenceuosoutrosaseguiremvocê?
+•Quandosualiderançafalhoucomalguém,eoquevocêaprendeucomisso?
+•Qualorganizaçãopoderosaconsiderasuainﬂuênciaperigosa?
+Perguntas de Conexão
+•Qualmembrodatripulaçãodesaﬁasuasdecisõesquandoninguémmaisofaz?
+•Qualmembroconﬁouemseujulgamentoduranteoseumaiorfracasso?
+•Qualpromessacompartilhadafazvocêtercertezadequeestatripulaçãochegaráaoseudestino?
+Notas de Design
+Fantasia Pretendida
+OCapitãoliderapormeiodeumpropósitocompartilhado,emvezdeautoridadeobrigatória. Companheirismorepresenta
+conﬁança,moralecoordenação. Valorrepresentaresponsabilidade,proteçãoeadisposiçãoderesistiraperigosesmagadores.
+38 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 39 =====
+AcaracterísticaprincipalrecompensaoutrosPJsporavançaremvoluntariamenteemdireçãoaumobjetivoconcretonacena.
+Elanãoditasuasações,eoCapitãonãopodegerarMomentopormeiodeseusprópriossucessoscomuns. Assubclasses
+representamduasabordagens:
+•Vanguarda:CriaMomentoaoaceitaroperigoeoconverteempressãoeproteção.
+•Estrategista:ObtéminformaçõesegastaMomentoemposicionamentoeexecuçãoconﬁável.
+Comparações mais Próximas com o SRD
+• ObjetivoCompartilhadoocupaumespaçodesuportesemelhanteaosDadosdeReagrupamento(RallyDice)doBardoe
+aosDadosdeOração(PrayerDice)doSeraﬁm,masoMomentodeveseracumuladoduranteacenaeapenasmelhora
+jogadasqueavancemumobjetivodeclarado.
+• TodosaBordosegueocustopadrãode3deEsperançaeusaoPatamarparamanterumefeitodegrupopoderosodentro
+deumlimitede1-4alvos.
+• LiderardaFrenteassemelha-seàdurabilidadederisco-recompensadoGuardiãoegeraumaquantidadelimitadade
+Momentoumavezporcena.
+• FiqueAtrásdeMimassemelha-sea"DeixaComigo"(ShrugItOﬀ)dodomíniodeValor,masprotegeumaliadoecusta
+tantoFadigaquantoMomento.
+• LideraraCargaeXeque-MatesãorecompensasdeníveldeMaestriaqueexigemumatrilhadeMomentocheiaeum
+limitededescansolongo.
+Auditoria de Equilíbrio
+Pontos Fortes
+•Dáaogrupoumadireçãoclaracompartilhadasemexigirobediência.
+•Suportacombate,exploração,cenassociais,fugas,resgateseinvestigações.
+•CompanheirismoeValorreforçamnaturalmenteoestilodejogocolaborativoeprotetordaclasse.
+•OMomentocriaumprogressovisíveleescolhassigniﬁcativassemgerarEsperançadiretamente.
+Custos e Limites
+•OMomentoélimitadoa6eézeradoaoﬁmdacenaouobjetivo.
+•AgeraçãocomumdeMomentoexigequeoutroPJobtenhasucessocomEsperança.
+•TestesaprimoradosporMomentonãopodemgerarMomento.
+•EfeitospoderososdesubclasseexigemMomento,Fadiga,limitesdedescansoouumacombinaçãodeles.
+•AbaixaEvasãodoCapitãoéequilibradaporPontosdeVidaaltoseopçõesdeproteção.
+Riscos Principais
+• Objetivo Compartilhado:Objetivos formulados de forma muito ampla poderiam tornar quase qualquer jogada
+elegível. Exijaumobjetivoconcretoeespecíﬁcodacena.
+•Momento:GruposgrandesgeramMomentomaisrápidodoquegrupospequenos;testecomdois,quatroeseisPJs.
+• TodosaBordo:AgeraçãofrequentedeEsperançapodetransformarissoemumarecuperaçãoeﬁcientedeFadigapara
+39
+
+===== PAGE 40 =====
+ogrupoemPatamaresmaisaltos.
+• RomperaLinhaDeles:AaplicaçãorepetidadacondiçãoVulnerávelpodedominarasescolhasdegastodoVanguarda.
+•LideraraCarga:Múltiplosataquesimediatospodemcriarumagrandedistorçãonaeconomiadeações.
+• Xeque-Mate:Combinar vantagem com bônus de Companheirismo pode tornar quase automáticos vários testes
+importantes.
+• SempreHáOutroPlano:Certiﬁque-sedequeoobjetivosubstitutopermaneçaconcretoerelevanteparaacenaatual.
+Auditoria de Combinações
+•Companheirismo:AjudarumAliadoeoObjetivoCompartilhadopodemtornartestescruciaisdealiadosaltamente
+conﬁáveis,masajudarcustaEsperançaerolagensauxiliadasporMomentonãopodemgerarMomento.
+• Valor:CaracterísticasdeproteçãopodemtornaroCapitãoresistente,masFiqueAtrásdeMimaindacustaFadigaenão
+acumularesistência.
+• Haki:Benefícios de Haki não devem gerar Momento, a menos que o teste de ação associado avance diretamente o
+ObjetivoCompartilhado.
+• AkumanoMi:AçõescriativasdeAkumanoMipodemgerarMomentonormalmente,masefeitospassivosepermissões
+narrativasgratuitasnãopodem.
+• MúltiplosCapitães:CadaCapitãorastreiaseupróprioObjetivoCompartilhadoeMomento. Umaúnicarolagempode
+avançarmúltiplosobjetivos,masoMomentogastoporqualquerCapitãoimpedequeessarolagemgereMomentopara
+qualquerCapitão.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Comumatripulaçãodequatrojogadores,trêsoutrosPJspodemgerarMomentocomum. Emumacenatípicaondecada
+umfazumoudoistestesdeaçãoelegíveis,espera-sequeoCapitãoganhecercade2-3deMomentoantesdageraçãopor
+subclasse. Comumatripulaçãodeseisjogadores,cincooutrosPJspodemgerarMomentocomum. Emumacenatípica,
+espera-sequeoCapitãoganhecercade3-5deMomento,atingindoolimitemáximoprincipalmentedurantecenaslongas
+oucomsuporte
+desubclasse. Olimitede6deMomento,aexigênciadeumsucessocomEsperança,arestriçãodeobjetivoconcretoearegra
+queimpedetestesauxiliadosdegerarMomentomantêmorecursodentrodesuafaixadepoderpretendidaparatripulações
+dequatroaseispersonagens.
+40 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 41 =====
+Cozinheiro
+OsCozinheirosmantêmumatripulaçãoavançandopormaresimpos-
+síveis com comida, disciplina, hospitalidade feroz e a convicção de
+que ninguém deve enfrentar o perigo com fome. Eles transformam
+ingredientes estranhos em refeições inesquecíveis e defendem suas
+cozinhas,companheirosepadrõescomigualintensidade. AlgunsCo-
+zinheirossãoartistasculinárioselegantes. Outrossãosobreviventes
+viajantes,mestresdecozinhaintimidadoresoulutadoresimplacáveis
+cujosmovimentossãotãoprecisosquantoocortedesuasfacas.
+COZINHEIRO
+Espaço reservado para ilustração
+DOMÍNIOSFalange&Precisão
+EVASÃO INICIAL10⋄PONTOS DE VIDA INICIAIS6
+ItensdeClasse:Uma ferramenta de cozinha estimada ou uma coleção de especiarias raras de ilhas distantes
+CARACTERÍSTICA DE ESPERANÇA DO COZINHEIRO
+BanquetedosSonhos:Apósumdescansoouquandoatripulaçãocompartilharumarefeição,gaste3deEsperançae
+escolha a si mesmo e a um número de aliados voluntários até o seu Patamar. Cada personagem escolhido escolhe um
+benefício:
+•LimparumaFadiga.
+•Tervantagememseupróximotestedeaçãoantesdoseupróximodescanso.
+• Ganharumbônusde+2emseulimiardedanoGrave(Severe)atéoseupróximodescanso. Obônusnolimiardedano
+GravedoBanquetedosSonhosnãoseacumulacomaRefeiçãoSubstanciosa.
+CARACTERÍSTICA DE CLASSE
+MenudeAssinatura:Apósumdescansolongo,prepare3Porções. Apósumdescansocurto,prepare1Porçãogasta,até
+ummáximode3. QuandovocêprepararcadaPorção,escolhasuareceitadalistaabaixo. Porçõesnãoutilizadasestragam
+emseupróximodescansolongo. QuandovocêouumaliadovoluntárioconsumirumaPorção,eleganharáobenefícioda
+receita:
+•CombustíveldeCombate:Eleterávantagememseupróximotestedeaçãoantesdoseupróximodescanso.
+•RefeiçãoSubstanciosa:Eleganharáumbônusde+2emseulimiardedanoGraveatéoseupróximodescanso.
+• ComidaConfortante:Elelimpará2Fadigas. UmpersonagempodeconsumirapenasumaPorçãoentredescansos.
+AsPorçõespodemsercarregadaseconsumidassemapresençadoCozinheiroquandoanarrativapermitir.
+COZINHEIRO DE COMBATE
+JoguecomoCozinheirodeCombatesevocêquisercombinarprecisãoculináriacommovimentaçãoimplacávelecombate
+físico.
+41
+
+===== PAGE 42 =====
+Características Fundamentais
+JogodePernasdaCozinha:Aofazerumtestedeataquecomarmacorpoacorpo,vocêpodemarcarumaFadigaparase
+movercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximoantesoudepoisdoataque.
+SirvaQuente:Umavezporcena,apósobterumsucessocomEsperançaemumtestedeataquecomarmacorpoacorpo,
+prepare 1 Porção temporária, mesmo se estiver no seu limite máximo. Escolha a receita dela no momento em que a
+preparar. EstaPorçãoestragaquandoacenaterminar.
+Características de Especialização
+Amaciar:Umavezpordescanso,apósobtersucessoemumtestedeataquecomarmacorpoacorpo,forceoalvoamarcar
+umaFadigaeﬁcartemporariamenteVulnerável.
+SincroniaPerfeita:QuandoumaliadodentrodoalcancePróximoconsumirumadesuasPorçõesduranteumacenade
+ação,vocêpodesemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximoetervantagemnoseu
+próximotestedeataquecomarmacorpoacorpoantesdacenaterminar.
+Características de Maestria
+FinalFlambado:Umavezpordescansolongo,façaumTestedeAgilidadecontratodososadversáriosdentrodoalcance
+Próximo. Osalvoscontraosquaisvocêobtiversucessosofremd10+4dedanofísicousandosuaProﬁciênciaesãomovidos
+paraqualquerlugardentrodoalcanceMuitoPróximodesuasposiçõesatuais.
+JantareShow:QuandousaroBanquetedosSonhos,cadaaliadoescolhidopodesemovercomsegurançaparaqualquer
+lugardentrodoalcanceMuitoPróximo.
+DESPENSEIRO
+JoguecomoDespenseirosevocêquiserseprepararparalongasjornadas,adaptarrefeiçõesaperigosincomunsegarantir
+queatripulaçãosempretenhaexatamenteoqueprecisa.
+Características Fundamentais
+DietaBalanceada:QuandoumpersonagemconsumirumadesuasPorções,eleescolhesuareceita. Vocênãoprecisa
+escolherareceitaaoprepará-la.
+RaçõesdeEmergência:Umavezpordescanso,quandovocêouumaliadodentrodoalcancePróximoformarcaruma
+oumaisFadigas,vocêpodegastarumaPorçãoparareduziraquantidadedeFadigaqueelemarcariaemum. Issonãoconta
+comoseopersonagemtivesseconsumidoumaPorção.
+Características de Especialização
+DespensaCheia:Vocêpodecarregaraté4Porções. Apósumdescansolongo,prepare4Porçõesemvezde3. Apósum
+descansocurto,prepareaté2Porçõesgastasemvezde1.
+GostoAdquirido:AdicioneasseguintesreceitasaoseuMenudeAssinatura:
+• PratodeAntídoto:Neutralizaumvenenocomumoudoençaqueestejaafetandoopersonagematéoseupróximo
+descanso.
+• EspecialidadedaIlha:EscolhadanofísicooumágicoquandoaPorçãoforconsumida. Opersonagemtemresistência
+àpróximainstânciadaqueletipodedanoquesofrerantesdeseupróximodescanso.
+42 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 43 =====
+Características de Maestria
+IngredienteSecreto:Umavezpordescanso,quandoumpersonagemconsumirumadesuasPorções,elepodeescolher
+duasreceitasdiferentesemvezdeuma.
+Ninguém Fica com Fome:Quando usar o Banquete dos Sonhos, você pode escolher qualquer número de aliados
+voluntáriosdentrodoalcancePróximo,emvezdeumnúmerodealiadoslimitadopeloseuPatamar.
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+•Disciplinado
+•Generoso
+•Intenso
+•Criativo
+•Orgulhoso
+•Acolhedor
+Perguntas de Histórico
+•Qualingredienteoureceitalendáriavocêestádeterminadoaencontrar?
+•Quemlheensinouquealimentaralguémpodeserumatodedesaﬁo?
+•Qualdesastreforçouvocêaaprenderacozinharquasesemnada?
+Perguntas de Conexão
+•Qualmembrodatripulaçãoapreciasuacomidamaisdoquequalqueroutro?
+•Qualmembrodatripulaçãoviveentrandoemsuacozinhasempermissão?
+•Qualpratoespecialvocêcriousecretamenteparaoutromembrodatripulação?
+Notas de Design
+Fantasia Pretendida
+OCozinheirosustentaatripulaçãopormeiodeummenupequenoeﬂexívelsemsubstituirarecuperaçãomédicadiretado
+Médico. Falangedásuporteàdisciplina,movimentaçãoecombatefísico. Precisãodásuporteaocortelimpo,timingde
+cozinha,leituradeaberturaseexecuçãocuidadosa. OMenudeAssinaturafornecetrêsPorçõesapósumdescansolongoe
+serecuperaapenasparcialmenteapósumdescansocurto. AsreceitasnormalmentesãoescolhidasquandocadaPorçãoé
+preparada,earegradeumaPorçãoporpersonagementredescansosevitaoacúmuloconcentradoaomesmotempoque
+43
+
+===== PAGE 44 =====
+permiteaoCozinheirodecidirquemmaisprecisadesuporte. Assubclassesrepresentamduasabordagens:
+•CozinheirodeCombate:Criasuportepormeiodeaçãofísicaepressãoacurtoalcance.
+•Despenseiro:Expandeomenuepreparaatripulaçãoparadiversosperigos.
+NenhumadassubclassesexigeumAtributodeConjuraçãoporqueFalangeePrecisãofornecemtécnicasehabilidadesem
+vezdefeitiços.
+Comparações mais Próximas com o SRD
+• Menu de Assinatura ocupa um espaço de suporte limitado semelhante aos Dados de Oração do Seraﬁm e à Oﬁcina
+PortátildoInventor,masseusbenefíciossãopredeterminadosecadapersonagempodeconsumirapenasumaPorção
+entredescansos.
+•BanquetedosSonhossegueocustopadrãode3deEsperançaeescalacomoPatamaremvezdotamanhodogrupo.
+• JogodePernasdaCozinhaassemelha-seahabilidadesdodomíniodeFalangequeaprimoramamovimentação,mas
+exigeFadigaeumtestedeataquecomarmacorpoacorpo.
+• Amaciarassemelha-seacaracterísticaslimitadasqueaplicamacondiçãoVulnerável,masexigeumataquecorpoacorpo
+bem-sucedidoeumlimitededescanso.
+• Ninguém Fica com Fome permite um efeito de Maestria para toda a tripulação, mas ainda custa 3 de Esperança e
+concedeacadaaliadoapenasumbenefíciodoBanquetedosSonhos.
+Auditoria de Equilíbrio
+Pontos Fortes
+•Fornecepreparaçãoútilsemexigiringredientesespecializadosouumacozinha.
+•Dásuporteacombate,viagem,recuperaçãoecenassociais.
+•OferecemelhoriasﬂexíveisenquantopreservapapéisdistintosparaoMédico,CapitãoeDançarino.
+•OCozinheirodeCombatecontinuaeﬁcazmesmoapósasPorçõesacabarem.
+Custos e Limites
+•OCozinheironormalmentecarregaapenas3Porçõeserestauraapenas1apósumdescansocurto.
+•UmpersonagempodeconsumirapenasumaPorçãoentredescansos.
+•OMenudeAssinaturanãorestauradiretamentePontosdeVidaouEspaçosdeArmadura.
+•OBanquetedosSonhoscusta3deEsperançaenormalmenteescalacomoPatamar.
+•CaracterísticasdesubclassepoderosaspossuemlimitesdeFadiga,descansooudescansolongo.
+Riscos Principais
+•ComidaConfortante:Limpar2deFadigapodedominaroutrasreceitasemaventuraslongas.
+• RefeiçãoSubstanciosa:BônusdelimiarpodemseacumularcomCompanheirismoerecursosdefensivos,masnãose
+acumulamcomoBanquetedosSonhos.
+• SirvaQuente:CampanhasfocadasemcenasdeaçãopodemfornecermaisPorçõestemporáriasdoqueoesperado,
+emboraelasestraguemaoﬁmdacena.
+44 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 45 =====
+• DespensaCheia:Restaurar2Porçõesapóscadadescansocurtopodeproduzirrecuperaçãoexcessivaemcampanhas
+comdescansosfrequentes.
+• IngredienteSecreto:Doisbenefíciosdereceitaemumúnicopersonagempodemcriarcombinaçõesdefensivasfortes.
+• NinguémFicacomFome:Emtripulaçõesdeseisjogadores,oBanquetedosSonhossetornaumefeitodegrupomuito
+poderosononíveldeMaestria.
+Auditoria de Combinações
+• Falange:HabilidadesdemovimentaçãoecorpoacorpoaprimoramoCozinheirodeCombate,masnãocriamPorções
+adicionais.
+• Precisão:Cartas de timing, mira curta e leitura de pontos fracos combinam com facas, chutes exatos e preparo
+cuidadoso,masnãocriamPorçõesadicionais.
+• Médico:OCozinheirocuidadomoraledapreparaçãoenquantooMédicoretémarecuperaçãosuperiordePontosde
+Vidaedecondições.
+• Artista:HabilidadescomoAlegriaeaComidaConfortantepodemlimparmuitaFadiga,masambascontinuamlimitadas
+porgatilhosouPorções.
+•Capitão:BenefíciosdobanqueteajudamaavançarObjetivosCompartilhados,masrefeiçõesnãogeramMomento.
+• Haki:AtaquesaprimoradosporHakifuncionamnormalmentecomascaracterísticasdoCozinheirodeCombate,mas
+nãopodemrestaurarPorções.
+• AkumanoMi:Poderesincomunspodeminﬂuenciarosingredienteseaapresentação,masnãoignoramoslimitesde
+Porções.
+• MúltiplosCozinheiros:UmpersonagempodeconsumirapenasumaPorçãodoMenudeAssinaturaentredescansos,
+independentementedequantosCozinheirostenhampreparadoPorçõesparaele.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Emumatripulaçãodequatrojogadores,as3PorçõesnormaisdoCozinheiropodemapoiaramaiorpartedogrupoentre
+descansos, mas ainda exigem que um personagem ﬁque sem ou espere pela reposição de um descanso curto. Em uma
+tripulaçãodeseisjogadores,asmesmas3Porçõesexigempriorizaçãoclara. ADespensaCheiadoDespenseiroelevaisso
+para4,enquantoNinguémFicacomFomesóalcançatodaatripulaçãononíveldeMaestriaeaindacusta3deEsperança. O
+Cozinheirodemaiorrelevâncianosrecursosrepetíveisnãoaumentacomotamanhodogrupo,mantendoaclasseestável
+enquantotornatripulaçõesmaioresmaisdesaﬁadorasdealimentar.
+45
+
+===== PAGE 46 =====
+Médico
+Os Médicos mantêm tripulações impossíveis vivas por meio de me-
+dicina de campo de batalha, biologia estranha, ervas raras, cirurgias
+improvisadasearecusaabsolutadeperderumpaciente. Elesestudam
+cadaferidaefraquezacomamesmaintensidade,sejatratandoumcom-
+panheiroouconfrontandoummonstrodesconhecido. AlgunsMédicos
+carregaminstrumentospolidoseremédioscuidadosamenterotulados.
+Outrostrabalhamcomremédiosdeilhas,químicabizarraoutécnicas
+desenvolvidasparacorposquenenhumtextomédicojamaisdescreveu.
+MÉDICO
+Espaço reservado para ilustração
+DOMÍNIOSSabedoria&Companheirismo
+EVASÃO INICIAL10⋄PONTOS DE VIDA INICIAIS6
+ItensdeClasse:Uma maleta médica gasta ou uma coleção de remédios colhidos em ilhas impossíveis
+CARACTERÍSTICA DE ESPERANÇA DO MÉDICO
+TratamentoMilagroso:Gaste3deEsperançaeescolhaasimesmoouaumaliadodentrodoalcancePróximo. Você
+podesemovercomsegurançaparaoalcanceCorpoaCorpodoalvo. ElelimpaumPontodeVida,limpaaté2deFadigae
+removeumacondiçãofísicatemporáriaqueoestejaafetando.
+CIRURGIÃO DE CAMPO
+Jogue com o Cirurgião de Campo se você quiser realizar tratamentos ousados sob pressão e manter companheiros
+gravementeferidosnocombate.
+AtributodeConjuração:Conhecimento
+Características Fundamentais
+ProcedimentodeEmergência:Umavezpordescanso,quandoumaliadodentrodoalcancePróximoquepossamarcar
+FadigaformarcarseuúltimoPontodeVida,vocêpodegastarumSuprimentoemarcarumaFadigaparasemovercom
+segurançaparaoalcanceCorpoaCorpodele. ElemarcaumaFadigaemvezdemarcaroPontodeVida.
+MãosFirmes:QuandovocêgastarumSuprimentoemumalvoduranteumacenadeação,eleterávantagemnopróximo
+testedereaçãoqueﬁzerantesdacenaterminar.
+Características de Especialização
+TriagemdeCampo:Umavezpordescanso,quandovocêgastarumSuprimento,poderáaplicaromesmotratamentoa
+umsegundoaliadovoluntáriodentrodoalcanceCorpoaCorposemgastaroutroSuprimento.
+Sempre Alcance o Paciente:Antes ou depois de usar uma característica de Médico em um aliado dentro do alcance
+Próximo,vocêpodesemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo.
+46 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 47 =====
+Características de Maestria
+Recuso-meaPerderumPaciente:Umavezpordescansolongo,quandovocêouumaliadodentrodoalcancePróximo
+formarcarseuúltimoPontodeVida,elelimpaumPontodeVidaemvezdisso. Vocêpodesemovercomsegurançaparao
+alcanceCorpoaCorpodeleedescreveroprocedimentoimpossívelqueomantémvivo.
+Sala de Cirurgia:Uma vez por descanso longo, quando você usar uma ação de descanso para tratar das feridas da
+tripulação,escolhaasimesmoeaumnúmerodealiadosatéasuaProﬁciência. Cadapersonagemescolhidolimpaum
+PontodeVidaadicionaloulimpa2deFadiga.
+FARMACOLOGISTA
+Jogue com o Farmacologista se você quiser preparar medicamentos incomuns, estimulantes poderosos, antídotos e
+compostosperigosos.
+AtributodeConjuração:Conhecimento
+Características Fundamentais
+FórmulaPersonalizada:QuandovocêgastarumSuprimentoemsimesmoouemumaliado,poderátambémdaraoalvo
+umdosseguintesbenefícios:
+•Estimulante:Eleterávantagememseupróximotestedeaçãoantesdoﬁmdacena.
+• Fortiﬁcante:Eleganharáumbônusde+2emseulimiardedanoGrave(Severe)atéoﬁmdacena.Toxicologia:Uma
+vezpordescanso,apósobtersucessoemumDiagnósticocontraumadversário,vocêpodegastarumSuprimentopara
+deixá-lotemporariamenteVulnerável.
+Características de Especialização
+DosagemàDistância:VocêpodeusarSuprimentosMédicoseoTratamentoMilagrosoemalvosvoluntáriosdentrodo
+alcancePróximosemprecisarsemoverparaoalcanceCorpoaCorpo.
+FórmulaPotente:QuandovocêusaraFórmulaPersonalizada,oalvopodemarcarumaFadigaparaganharambosos
+benefíciosemvezdeapenasum.
+Características de Maestria
+Panaceia:Uma vez por descanso longo, gaste 2 Suprimentos e escolha a si mesmo ou a um aliado dentro do alcance
+Próximo. Oalvolimpa2PontosdeVida,limpatodaaFadigaeremovetodasascondiçõesfísicastemporárias,venenose
+doençasqueoestejamafetando.
+MedicinaMonstro:Umavezpordescansolongo,gaste2Suprimentoseescolhaasimesmoouaumaliadovoluntário
+dentrodoalcancePróximo. Atéoﬁmdacena,oalvoganhaumbônusde+1naProﬁciênciaetemvantagememTestesde
+Força. Quandooefeitoterminar,eledevemarcar2deFadiga.
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+47
+
+===== PAGE 48 =====
+•Compassivo
+•Curioso
+•Exigente
+•Excêntrico
+•Paciente
+•Destemido
+Perguntas de Histórico
+•Qualdoençaouferimentoimpossívelvocêestádeterminadoacurar?
+•Quemlheensinouquesalvarumavidapodeexigirdesaﬁartodasasregrasaceitas?
+•Qualcorpo,remédiooumistériomédicoincomumtransformousuacompreensãodamedicina?
+Perguntas de Conexão
+•Qualmembrodatripulaçãosegueseusconselhosmédicosmesmoquandoseutratamentopareceabsurdo?
+•Qualmembroconstantementeignorasuasinstruçõeseretornacomferimentosevitáveis?
+•Quepreocupaçãosecretasobreasaúdedeoutromembrodatripulaçãovocêaindanãocompartilhoucomele?
+Notas de Design
+Fantasia Pretendida
+O Médico protege a tripulação por meio de tratamento limitado, diagnóstico e preparação, em vez de cura irrestrita.
+Sabedoriadásuporteaoconhecimentosobrecorpos,criaturaseremédiosnaturais. Companheirismodásuporteaocuidado,
+moraleamanteroscompanheirosunidos. OsSuprimentosMédicoscriamescolhassigniﬁcativasentreoalívioimediato
+daFadiga,aremoçãodecondiçõesearecuperaçãoadicionalduranteosdescansos. ODiagnósticogarantequeoMédico
+continueútilquandoninguémprecisadetratamentoerecompensatodaatripulaçãoporagircombasenoconhecimento
+médico. Assubclassesrepresentamduasabordagens:
+•CirurgiãodeCampo:Alcançaaliadosemperigoeevitaferimentoscatastróﬁcos.
+•Farmacologista:Aprimoratratamentoseexplorafraquezasbiológicas.
+Comparações mais Próximas com o SRD
+• Suprimentos Médicos ocupa um espaço de suporte limitado semelhante aos Dados de Oração do Seraﬁm, mas usa
+tratamentosﬁxosesópoderestaurarPontosdeVidadurantedescansos.
+• Diagnósticoassemelha-seaoFocodoRastreadoreahabilidadesdeSabedoriabaseadasemconhecimento,masconcede
+vantagemapenasnaprimeiraaçãoqueagirdiretamentecombasenaresposta.
+• TratamentoMilagrososegueocustopadrãode3deEsperançaeforneceumarecuperaçãodeemergênciadirecionada,
+emvezdeumbenefícioparatodoogrupo.
+• ProcedimentodeEmergênciaeRecuso-meaPerderumPacienteassemelham-searecursosdeprevençãodoúltimo
+PontodeVida,masexigemSuprimento,Fadiga,alcanceoulimitesdedescansolongo.
+• MedicinaMonstrosegueaescaladeaprimoramentosofensivosdeníveldeMaestria,mastemcustosdeSuprimento,
+48 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 49 =====
+descansolongo,duraçãoeFadiga.
+Auditoria de Equilíbrio
+Pontos Fortes
+•Fornecerecuperaçãofocadaegerenciamentodecondições.
+•Continuaútilemcombates,investigações,viagensecenassociaispormeiodoDiagnóstico.
+•Suportacorposincomuns,venenos,doençasemistériosmédicosespecíﬁcosdeilhas.
+•Oferececaminhosdefensivoseofensivosdesubclassesemtornarnenhumdelesobrigatório.
+Custos e Limites
+•OMédicotemapenas4Suprimentosapósumdescansolongoerecuperaapenas1apósumdescansocurto.
+•ArecuperaçãorepetíveldePontosdeVidabaseadaemSuprimentossóocorredurantedescansos.
+•OTratamentoMilagrosocusta3deEsperançaeafetaapenasumalvo.
+•ODiagnósticosópodeconcedervantagemumavezporcenaeexigeumtestebem-sucedido.
+•Característicaspoderosasdesalvamentoeaprimoramentopossuemlimitesdedescansooudescansolongo.
+Riscos Principais
+• SuprimentosMédicos:DescansoscurtosfrequentespodemfornecermuitarecuperaçãodeFadiga;monitoreonúmero
+dedescansosentreosdescansoslongos. OtratamentodePontosdeVidaélimitadoaumavezporalvopordescanso.
+• TratamentoMilagroso:ConstruçõesricasemEsperançapodemrestaurarrepetidamentePontosdeVidadurante
+cenaslongas.
+• TriagemdeCampo:AplicarrecuperaçãodePontosdeVidaadicionalduranteumdescansoéeﬁciente,mascontinua
+limitadopelafrequênciadedescansoepelolimitedeumavezpordescanso.
+• SaladeCirurgia:EmconstruçõesdealtaProﬁciência,issopoderestaurarváriosPontosdeVidaduranteumúnico
+descanso.
+• Panaceia:Limparváriostiposderecursosdeumavezéintencionalmenteforteedevepermanecerlimitadoaumavez
+pordescansolongo.
+• MedicinaMonstro:OaumentodeProﬁciênciapodemelhorarsigniﬁcativamenteataquescontramúltiplosalvosoude
+reação.
+Auditoria de Combinações
+• Sabedoria:HabilidadesdeconhecimentoenaturezaaprimoramaidentidadeinvestigativadoMédico,masnãocriam
+Suprimentosadicionais.
+• Companheirismo:ArecuperaçãodeFadigaeaproteçãodoúltimoPontodeVidaseacumulamfortementecomos
+recursosdoMédico,mascadaefeitomantémcustoselimitesseparados.
+• Capitão:O suporte do Médico pode manter aliados avançando em direção a um Objetivo Compartilhado, mas o
+tratamentonãogeraMomento.
+• Inventor:Defesaspreventivasreduzemademandaportratamento,enquantonenhumadasclassesrestauraosrecursos
+49
+
+===== PAGE 50 =====
+limitadosdaoutra.
+• Haki:ODiagnósticopoderevelarumaaberturaexplorável,masoHakinãoignoracustosdeSuprimentooulimitesde
+tratamento.
+• AkumanoMi:Otratamentomédicopodeestabilizarefeitosincomunsquandonarrativamenteapropriado,masnão
+poderemoverousuprimiropoderdeumaAkumanoMisemumasoluçãonarrativaespecíﬁca.
+• MúltiplosMédicos:CadaMédicomantémSuprimentosseparados,masomesmoalvonãopodesebeneﬁciardemais
+deumaSaladeCirurgiaduranteomesmodescanso.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Emumatripulaçãodequatrojogadores,4Suprimentospermitemumtratamentoporpersonagemoucuidadosconcen-
+tradosparaaliadosgravementeferidos. OMédicopodeinﬂuenciartodaatripulação,masfazerissoesgotaseusrecursos
+rapidamente. Emumatripulaçãodeseisjogadores,osmesmos4Suprimentosforçamumapriorizaçãomaisdifícil. ASala
+de Cirurgia do Cirurgião de Campo escala com a Proﬁciência em vez do tamanho do grupo, enquanto os recursos do
+Farmacologistapermanecemparaalvosúnicos. OMédiconãoganhaSuprimentosadicionaisportermaisaliados,entãoa
+classesetornamaisseletivaemvezdemaispoderosaemtripulaçõesmaiores.
+50 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 51 =====
+Inventor
+Os Inventores são ferreiros e carpinteiros navais capazes de trans-
+formar sucata encontrada em uma ilha esquecida na próxima arma
+secretadesuatripulação. Suascriaçõesdesaﬁamqualquerdeﬁnição
+razoáveldeciência: motoresmovidosabebidas,Dialsreaproveitados,
+armas transformadoras e dispositivos cujos princípios de funciona-
+mentoapenasseuscriadorescompreendem. CadaInventortemum
+sonhoimpossível. Elespodemdesejarconstruirumnaviocapazdecru-
+zarqualquermar,reconstruirumatecnologiaperdidaouprovarque
+suamaiorinvençãopoderivalizarcomqualquerpodersobrenatural
+singular.
+INVENTOR
+Espaço reservado para ilustração
+DOMÍNIOSFalange&Engenhosidade
+EVASÃO INICIAL10⋄PONTOS DE VIDA INICIAIS6
+ItensdeClasse:Uma planta inacabada para sua maior invenção ou uma ferramenta marcada com o emblema de um antigo
+estaleiro
+CARACTERÍSTICA DE ESPERANÇA DO INVENTOR
+AvançoImpossível:Gaste3deEsperançapararestaurarambasasInvençõesgastasdesuacaracterística"OﬁcinaPortátil".
+Descrevaamodiﬁcaçãoabsurdaquepermitequeelasfuncionemnovamente.
+CARPINTEIRO NAVAL
+Jogue com o Carpinteiro Naval se você quiser proteger sua tripulação e construir uma embarcação capaz de alcançar
+qualquermar.
+Características Fundamentais
+Orgulho da Tripulação:Após um descanso, escolha a si mesmo, a um aliado ou ao navio da tripulação para ser sua
+Obra-Prima. QuandosuaObra-PrimasofrerdanoenquantoestiverdentrodoalcancePróximo,vocêpodemarcaruma
+Fadiga para rolar um número de d4s igual à sua Proﬁciência e reduzir o dano pelo total rolado. Características que
+mencionamPontosdeVida,EspaçosdeArmaduraouFadigasóafetamumveículoseelepossuirorecursomencionado.
+Mestre Construtor:Você tem vantagem em testes de ação para construir, reparar ou modiﬁcar navios, veículos e
+estruturas.
+Características de Especialização
+ReparosdeEmergência:Umavezpordescanso,quandosuaObra-PrimaformarcarseuúltimoPontodeVidaouEspaço
+deArmadura,elapodemarcarumaFadigaemvezdisso.
+FeitoparaResistir:QuandoescolherumacriaturacomosuaObra-Prima,elaganhaumbônusde+1emsuaDefesade
+Armadura(ArmorScore)enquantocontinuarsendosuaObra-Prima.
+51
+
+===== PAGE 52 =====
+Características de Maestria
+NadaPodeAfundarNossoSonho:Umavezpordescansolongo,quandosuaObra-PrimaformarcarseuúltimoPonto
+deVida,elalimpaumPontodeVidaemvezdisso. Descrevaaconstrução,reparooupromessaqueamantémdepé.
+EmbarcaçãoMagníﬁca:AoescolherumanovaObra-Primaapósumdescanso,escolhaduascriaturas,doisveículosou
+umacriaturaeumveículo. AmbossãoconsideradossuaObra-Prima.
+FERREIRO
+JoguecomoFerreirosevocêquiserconstruirarmasextravaganteserevelaraferramentaperfeitaparacadabatalha.
+Características Fundamentais
+ArmaPersonalizada:Escolhaumadesuasarmasedescrevaasmodiﬁcaçõesquefeznela. VocêpodeusarConhecimento
+emvezdoatributodaarmaparasuasrolagensdeataque.
+FunçãoOculta:Apóscadadescanso,escolhaumamodiﬁcaçãoparasuaArmaPersonalizada:
+• Rajada:Umavezpordescanso,apósobtersucessoemumataque,forceoalvoamarcarumPontodeVidaadicional.
+•Capturar:Umavezpordescanso,apósobtersucessoemumataque,deixeoalvotemporariamenteRestringido.
+• Dispersar:Umavezpordescanso,apósobtersucessoemumataque,useamesmarolagemdeataquecontraoutro
+adversáriodentrodoalcanceMuitoPróximodoalvo.
+Características de Especialização
+DesignModular:Apóscadadescanso,escolhaduasmodiﬁcaçõesdiferentesparaa"FunçãoOculta". Cadaumapodeser
+usadaumavezantesdoseupróximodescanso.
+GolpeSobrecarregado:AoobtersucessoemumataquecomsuaArmaPersonalizada,vocêpodemarcarumaFadigapara
+rolarumdadodedanoadicionaledescartaroresultadomaisbaixo.
+Características de Maestria
+ArmaAperfeiçoada:Ganheumbônuspermanentede+1nostestesdeataquefeitoscomsuaArmaPersonalizada.
+FunçãoFinal:Umavezpordescansolongo,antesdefazerumataquecomsuaArmaPersonalizada,anunciesuafunção
+secretadeﬁnitiva. Emcasodesucesso,oataquecausadanoGraveindependentementedarolagemdedano. Emcasode
+falha,aarmasequebraenãopodeserusadaatéquevocêarepareduranteumdescanso.
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+•CientistaExcêntrico
+•MestreArtesão
+•Perfeccionista
+•InventorImprudente
+52 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 53 =====
+•ChefedeEstaleiro
+•Visionário
+Perguntas de Histórico
+•Qualnavio,armaouinvençãolendáriavocêsonhaemconstruir?
+•Qualcriaçãosuafoiroubadaporumaorganizaçãopoderosa,eoqueelesﬁzeramcomela?
+•Qualilha,oﬁcinaoutripulaçãolheensinouqueumainvençãodevecarregarosonhodeseucriador?
+Perguntas de Conexão
+•Qualmembrodatripulaçãoconﬁouemumadesuasinvençõesquandoninguémmaisofaria?
+•Qualmembroaindaserecusaaperdoarumamodiﬁcaçãoquevocêfezsempermissão?
+•Quemelhoriasecretavocêestápreparandoparaonavioouparaoequipamentodeoutromembrodatripulação?
+Notas de Design
+Fantasia Pretendida
+OInventoratuacomoocriador,armeiroecarpinteironavaldatripulação. Falangerepresentaprecisãofísica,movimentação
+eengenhariaprática. Engenhosidaderepresentaciênciaextraordinária,plantas,Dialsetecnologiaperdida. Aclassebásica
+forneceumaseleçãolimitadadeferramentasﬂexíveis. Suassubclassesrepresentamduasespecializaçõesproﬁssionais:
+•CarpinteiroNaval:Protegeatripulaçãoepreservaosonhorepresentadopeloseunavio.
+• Ferreiro:Constróiarmasextravagantescomfunçõessecretasparadiferentessituações. Modiﬁcaçõesciborguesdevem
+ser representadas por meio de equipamentos, melhorias e características de Inventor. A ciência climática se adapta
+melhoràclassedoNavegador.
+Comparações mais Próximas com o SRD
+• OﬁcinaPortátilocupaumespaçodesuporteﬂexívelsemelhanteaosDadosdeOraçãodoSeraﬁm,masforneceapenas
+doisefeitospredeterminadospordescanso.
+•AvançoImpossívelsegueocustopadrãode3deEsperançaerestaurausosdorecursoprincipaldaclasse.
+• DialdeImpactoforneceresistênciacontraumainstânciadedano,tornandoaInvençãodeusolimitadosigniﬁcativaem
+todosospatamares.
+•OrgulhodaTripulaçãofornecereduçãodedanoescalávellimitadaporFadigaeProﬁciência.
+• ArmaPersonalizadapermiteaoFerreiroatacarcomConhecimento,reforçandoaespecializaçãotécnicadasubclasse
+semexigirumAtributodeConjuração.
+•FunçãoOcultasegueomodeloderecursospoderososlimitadospordescanso.
+53
+
+===== PAGE 54 =====
+Auditoria de Equilíbrio
+Pontos Fortes
+•Forteidentidadenarrativaeumpapelclarodentrodeumatripulaçãopirata.
+•Utilidaderelevantedentroeforadocombate.
+•OCarpinteiroNavalforneceproteçãofocadaesuportenarrativoparaonaviodatripulação.
+•OFerreiroforneceataquesconsistenteseferramentassituacionais.
+Custos e Limites
+•ApenasduasInvençõespodemserpreparadasapóscadadescanso.
+•RestaurarInvençõescusta3deEsperança.
+•Osrecursosofensivosmaisfortesdesubclassesãolimitadospordescansooudescansolongo.
+Riscos Principais
+• Kit de Reparo Milagroso:Pode tornar os Espaços de Armadura muito fáceis de recuperar em campanhas com
+descansosfrequentes.
+• MinadeDialdeFlash:RemovaamarcaçãodeFadigaseacondiçãoVulnerávelﬁzercomqueestaopçãodominetodas
+asseleções.
+• DialdeImpacto:Aresistênciapodedeslocarodanoabaixodemúltiploslimiaresdeumasóvez;teste-acontraataques
+dealtodanoemtodosospatamares.
+• OrgulhodaTripulação:AreduçãodedanorepetidapodeconsumirFadigamuitorapidamentecombaixaProﬁciência
+ouprotegeraliadoscommuitaeﬁciênciaemaltaProﬁciência;monitoreambososextremos.
+• FeitoparaResistir:EstacaracterísticanãodeveseacumularquandomúltiplosCarpinteirosNavaisescolhemamesma
+Obra-Prima.
+• ArmaPersonalizada:Testearmascomdiferentesalcanceseônusparagarantirquenenhumaescolhasejaclaramente
+superior.
+• FunçãoFinal:DanoGravegarantidoemcasodesucessoépoderoso;preserveoriscorealdaarmasequebraremcaso
+defalha.
+54 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 55 =====
+Navegador
+OsNavegadoresguiamosoutrospormaresimpossíveis,ruínasdesmo-
+ronando,cidadeshostis,camposdebatalhacaóticosequalqueroutro
+lugarondeocaminhoóbviolevaaodesastre. Elesleemmudançassutis
+antesquequalqueroutrapessoaasnoteetransformamoperigoem
+umarotaaseguir. AlgunsNavegadoresdependemdeinstintosaﬁados
+por inúmeras viagens. Outros usam instrumentos climáticos, Dials,
+mapas,controlesdeveículosouteoriascientíﬁcasqueninguémmais
+entende.
+NAVEGADOR
+Espaço reservado para ilustração
+DOMÍNIOSEngenhosidade&Viagem
+EVASÃO INICIAL11⋄PONTOS DE VIDA INICIAIS5
+ItensdeClasse:Um instrumento de navegação estimado ou um mapa inacabado que leva a algum lugar impossível
+CARACTERÍSTICA DE ESPERANÇA DO NAVEGADOR
+RotaImpossível:Gaste3deEsperançaeescolhaumnúmerodealiadosvoluntáriosdentrodoalcancePróximoatéo
+seuPatamar. CadaaliadoescolhidopodesemovercomsegurançaparaqualquerlugardentrodoalcancePróximoetem
+vantagememseupróximotestedeaçãooutestedereaçãoantesdoﬁmdacena.
+CARACTERÍSTICA DE CLASSE
+LeroFluxo:Noiníciodecadacena,façaaoMestreumadasseguintesperguntas:
+•Ondeﬁcaaposiçãoourotamaissegura?
+•Qualperigooumudançaestáprestesachegar?
+• Qualcaminho,aberturaoudetalheambientalestamosdeixandopassar? OMestredescreveumaverdadeútilevocê
+coloca um Dado de Rota em sua ﬁcha de personagem. Seu Dado de Rota é um d6. No nível 5, ele se torna um d8.
+QuandovocêouumaliadodentrodoalcancePróximoﬁzerumtestedeaçãooutestedereaçãoqueajadiretamente
+combasenaresposta,vocêpoderágastaroDadodeRotaapósarolagem. Role-oeadicioneoresultadoàrolagem,ou
+permitaqueopersonagemsemovacomsegurançaparaqualquerlugardentrodoalcancePróximoapósaresolução
+doteste. LimpeoDadodeRotaquandoeleforgastoouquandoacenaterminar.
+CIENTISTA CLIMÁTICO
+Jogue com o Cientista Climático se você quiser prever e manipular condições perigosas usando instrumentos, Dials,
+experimentoseciêncianaturalextravagante.
+Características Fundamentais
+InstrumentoClimático:AousarLeroFluxo,vocêpodefazerumaperguntaadicionalespeciﬁcamentesobreoclimaao
+redor,atmosfera,terrenooucondiçõesambientais.
+55
+
+===== PAGE 56 =====
+DesviodePressão:QuandoumadversáriodentrodoalcanceLongeﬁzerumataquedeforadoalcanceCorpoaCorpo,
+vocêpodegastarseuDadodeRotaesubtrairseuresultadodotestedeataque.
+Características de Especialização
+Condições Favoráveis:Uma vez por descanso, após gastar seu Dado de Rota, escolha um aliado dentro do alcance
+Próximo. ElepodelimparumaFadigaousemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo.
+AlertadeTempestade:QuandooMestregastarMedoparaativarumrecursodeambiente,vocêpodemarcarumaFadiga
+parausarLeroFluxonovamenteimediatamenteeganharumnovoDadodeRota. Vocêpodeusarestacaracterísticauma
+vezporcena.
+Características de Maestria
+PrevisãoPerfeita:AorolarseuDadodeRota,role-oduasvezeseusequalquerumdosresultados.
+ComandaroClima:Umavezpordescansolongo,descrevacomousaseusinstrumentosouconhecimentoambiental
+paraproduzirumamudançadrásticanascondiçõesaoredor. Escolhaumefeitoatéacenaterminar:
+•AliadosdentrodoalcanceLongetêmvantagememtestesdereaçãocontrarecursosdoambiente.
+•AtaquesfeitosdeforadoalcanceCorpoaCorpocontraaliadosdentrodoalcanceLongetêmdesvantagem.
+• QuandoumaliadodentrodoalcanceLongeobtiversucessoemumtestedeação,elepoderásemovercomsegurança
+paraqualquerlugardentrodoalcanceMuitoPróximo. OMestrepodegastar2deMedoparaencerraresteefeito.
+TIMONEIRO
+JoguecomoTimoneirosevocêquiserrealizarmanobrasimpossíveis,carregaroutrospeloperigoegarantirqueninguém
+sobseuscuidadossejadeixadoparatrás.
+Características Fundamentais
+PassageiroConﬁável:Apósumdescanso,escolhaumaliadoparaserseuPassageiroatéoseupróximodescanso. Uma
+vezportestedeaçãooucaracterística,quandovocêouseuPassageirosemovercomsegurançaenquantoestiverdentrodo
+alcancePróximodooutro,ooutropoderásemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo.
+Quandooperarumveículo,todasascriaturasvoluntáriasabordosãoconsideradasseusPassageiros. Amovimentação
+concedidaporPassageiroConﬁávelnãopodeativarnenhumacaracterísticaquesejaativadapormovimentoseguro.
+ManobraEvasiva:QuandovocêouumPassageirodentrodoalcancePróximosofrerdano,vocêpodegastarseuDadode
+Rotaparaconcederresistênciaàqueledanoaoalvo.
+Características de Especialização
+Segurem-se:Quando você ou um Passageiro dentro do alcance Próximo for ser movido contra a vontade ou ﬁcar
+Restringido,vocêpodemarcarumaFadigaparaevitaromovimentoouacondição.
+ViradaBrusca:Umavezpordescanso,apósvocêouumPassageirodentrodoalcancePróximosemovercomsegurança,
+façaumTestedeFinessecontraumadversáriodentrodoalcanceMuitoPróximodesuanovaposição. Emcasodesucesso,
+movaaqueleadversárioparaqualquerlugardentrodoalcanceMuitoPróximodesuaposiçãoatual.
+Características de Maestria
+NinguémFicaparaTrás:QuandousaraRotaImpossível,vocêpodeescolherqualquernúmerodealiadosvoluntários
+dentrodoalcancePróximo,emvezdeumnúmerodealiadoslimitadopeloseuPatamar.
+56 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 57 =====
+Manobra Lendária:Uma vez por descanso longo, gaste seu Dado de Rota sem rolá-lo e escolha a si mesmo ou a um
+PassageirodentrodoalcancePróximo. Opersonagemescolhidosemovecomsegurançaparaqualquerlugardentrodo
+alcanceLonge,entãoescolhaum:
+•Fazcomqueumataquequeobtevesucessocontraelefalhe.
+•Concedevantagememseupróximotestedeaçãoeadicionad12aoseupróximotestededanoantesdoﬁmdacena.
+•MovaquaisqueraliadosvoluntáriosdentrodoalcanceMuitoPróximodesuanovaposiçãoparaaquelaposição.
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+•Aventureiro
+•Cuidadoso
+•Lider
+•Curioso
+•Inquieto
+•Imperturbável
+Perguntas de Histórico
+•Quallugarimpossívelvocêestádeterminadoaalcançar?
+•Qualjornadadesastrosalheensinouanuncaconﬁarnarotaóbvia?
+•QuemétodoouinstrumentoincomumfazoutrosNavegadoresduvidaremdesuacompetência?
+Perguntas de Conexão
+•Qualmembrodatripulaçãosempreconﬁaemsuasdireções,mesmoquandoparecemabsurdas?
+•Qualmembroaindalembravocêdaúltimarotaquequasematoutodomundo?
+•Qualdestinoconectadoaoutromembrodatripulaçãovocêinvestigousecretamente?
+Notas de Design
+Fantasia Pretendida
+ONavegadortornaoperigocompreensívelecriacaminhosatravésdele. Engenhosidaderepresentainstrumentos,plane-
+jamento e análise. Viagem representa movimento, condições em mudança e exploração. O recurso básico fornece uma
+intervençãoﬂexívelporcena,masexigequeoNavegadorouumaliadoajadiretamentecombasenasinformaçõesfornecidas
+pelo Mestre. Isso mantém Ler o Fluxo útil em combate, viagens, cenas sociais, investigações e desaﬁos ambientais sem
+57
+
+===== PAGE 58 =====
+resolveressascenasautomaticamente. Assubclassesrepresentamduasabordagens:
+•CientistaClimático:Prevêemanipulacondiçõesexternas.
+•Timoneiro:Protegeereposicionaaspessoasconﬁadasaosseuscuidados.
+Comparações mais Próximas com o SRD
+• LeroFluxoassemelha-seaoDadodeReagrupamentodoBardoeaoRastreadorTalentosodeSabedoria,masfornece
+apenasumdadoporcenaeexigequeospersonagenshajamcombaseemumaverdadeespecíﬁca.
+• RotaImpossívelsegueocustopadrãode3deEsperançaeusaoPatamarparaescalarumfortebenefíciodemovimento
+degrupo.
+• DesviodePressãoassemelha-sea"EuPreviIsso"(ISeeItComing)dodomíniodeFalange,masgastaoúnicoDadode
+RotadoNavegadorparaacena.
+•ManobraEvasivaassemelha-searecursosqueconcedemresistência,masgastaoúnicoDadodeRotadoNavegador.
+•ComandaroClimasegueaescalaeaválvuladeescapedeMedodashabilidadesdecontroleambientaldealtonível.
+Auditoria de Equilíbrio
+Pontos Fortes
+•Útilemcombates,viagens,cenassociais,investigaçõesedesaﬁosambientais.
+•Fornecefortesuportedemovimentoereaçãosemdependerdeumnavio.
+•Incentivaosjogadoresaagircombaseeminformaçõeseinteragircomoambiente.
+•AmbasassubclassesusamoDadodeRotadeformadiferentesemtornarorecursobásicodesnecessário.
+Custos e Limites
+•LeroFluxonormalmenteforneceapenasumDadodeRotaporcena.
+•OusodoDadodeRotaexigequeumpersonagemajadiretamentecombasenarespostadoMestre.
+•DesviodePressãoeManobraEvasivagastamomesmoDadodeRotausadoparasuportederolagem.
+•OmovimentodegrupoescalacomoPatamaremvezdotamanhodogrupo.
+•CaracterísticaspoderosasdesubclassepossuemcustosdeFadiga,descansos,descansoslongosouMedo.
+•PontosdeVidabaixosequilibramaaltaEvasãodoNavegadoresuasferramentaspreventivas.
+Riscos Principais
+•LeroFluxo:RespostasmuitoamplaspoderiamtornarquasequalquerrolagemelegívelparaoDadodeRota.
+•RotaImpossível:Omovimentodegrupoeavantagemjuntospodemmudarfortementeoiníciodeumacena.
+• AlertadeTempestade:CenasfocadasnoambientepodemfornecerumsegundoDadodeRotaacadacena;conﬁrme
+seissocontinuaadequado.
+• PassageiroConﬁável:Combinaçõesdemovimentoseguropodemreposicionardoispersonagenscommuitafrequência.
+• ViradaBrusca:Movimentoforçadopertodeterrenoperigosopodeserdecisivo,masexigeumtestebem-sucedidoeé
+limitadoaumavezpordescanso.
+58 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 59 =====
+• NinguémFicaparaTrás:Emtripulaçõesdeseisjogadores,RotaImpossívelsetornaumefeitopoderosoparatodoo
+grupo.
+• ManobraLendária:FazercomqueumataquefalheapóssemoveraoalcanceLongeéumefeitodefensivomuitoforte.
+Auditoria de Combinações
+• Engenhosidade:PlanoMestreeDadodeRotapodemmelhorarmuitoumarolagemcrucial,masambossãorecursos
+limitadosenormalmenteexigemEsperança.
+• Viagem:Recursos de movimento seguro se combinam naturalmente com Passageiro Conﬁável, mas o movimento
+concedidoporPassageiroConﬁávelnãopodeativaroutrareaçãodemovimentoseguro.
+• Capitão:ObjetivoCompartilhadoeLeroFluxopodemfocaratripulaçãonamesmarota,masMomentoeDadosde
+Rotacontinuamsendorecursoslimitadosseparados.
+• Haki:RolagensaprimoradasporHakisópodemusaroDadodeRotaaoagirdiretamentecombasenarespostadeLer
+oFluxo.
+• Akuma no Mi:Poderes de movimento ou ambientais podem agir sobre Ler o Fluxo normalmente, mas benefícios
+passivosdeAkumanoMinãopodemgastaroDadodeRotaporsimesmos.
+• MúltiplosNavegadores:CadaNavegadorrecebesuaprópriarespostaeDadodeRota. OMestrepodedarrespostas
+sobrepostasquandoapropriado,mascadadadoégastoseparadamente.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Emumatripulaçãodequatrojogadores,RotaImpossívelafetaumaliadonoPatamar1e,eventualmente,todoogrupono
+Patamar
+1.LeroFluxoforneceumaintervençãofortesemdominarcadarolagem.
+Emumatripulaçãodeseisjogadores,RotaImpossívelnormalmenteafetaapenaspartedogrupo. ONinguémFicaparaTrás
+doTimoneiropodeafetartodaatripulaçãonaMaestria,masaindacusta3deEsperançaeexigequetodoscomecemdentro
+doalcancePróximo. AclassenãoganhaDadosdeRotaadicionaisportermaisaliados,mantendoseupoderbásicoestável
+emtripulaçõesdequatroaseispersonagens.
+59
+
+===== PAGE 60 =====
+Artista
+Os Artistas transformam emoção em impulso. Por meio de música,
+dança,comédia,contaçãodehistórias,espetáculooumerapresença,
+elesrelembramatripulaçãopeloqueestãolutandoefazemcomque
+cadavitóriapareçaoiníciodealgomaior. AlgunsArtistascomandam
+palcosenormesemultidõesbarulhentas. Outrosseapresentamsilen-
+ciosamenteparaumpunhadodecompanheiros,usandogestossutis,
+ritmospraticadosouhistóriascompartilhadassobestrelasimpossíveis.
+ARTISTA
+Espaço reservado para ilustração
+DOMÍNIOSGraça&Companheirismo
+EVASÃO INICIAL11⋄PONTOS DE VIDA INICIAIS5
+ItensdeClasse:Um instrumento amado ou uma coleção de ﬁgurinos e adereços de apresentação
+CARACTERÍSTICA DE ESPERANÇA DO ARTISTA
+ShowdaVida:Gaste3deEsperança. Atéoﬁmdacena,semprequeDeﬁniroClimaforativado,apliqueobenefíciodo
+seuclimaatualeoutrobenefíciodeclimadiferenteàsuaescolha.
+CARACTERÍSTICA DE CLASSE
+Deﬁnir o Clima:Noiníciodecadacena, escolhaumclimadalistaabaixo. Umavezporrodada, quandovocêouum
+aliadodentrodoalcancePróximoobtiversucessocomEsperançaemumtestedeação,apliqueobenefíciodoclimaatual
+àquelepersonagem:
+•Coragem:Eleterávantagememseupróximotestedeaçãoantesdoﬁmdacena.
+•Alegria:ElelimpaumaFadiga.
+• Suspense:ElepodesemovercomsegurançaparaqualquerlugardentrodoalcanceMuitoPróximo. Umavezpor
+cena,vocêpodemarcarumaFadigaparamudarseuclimaatual. Suaapresentaçãopodeusarsom,movimento,palavras,
+expressõesouqualqueroutrométodoapropriadoparaacena.
+MÚSICO
+Jogue com o Músico se você quiser sustentar a tripulação por meio de canções memoráveis, ritmos compartilhados e
+apresentaçõesquealcançamtodosqueprecisamdelas.
+AtributodeConjuração:Presença
+Características Fundamentais
+Ressonância:AliadosdentrodoalcanceLongepodemativaresebeneﬁciardeDeﬁniroClimacontantoqueconsigam
+percebersuaapresentação.
+PegaroRitmo:Umavezporcena,quandoumaliadodentrodoalcanceobtiversucessocomMedo,vocêpodemarcar
+60 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 61 =====
+umaFadigaparaativarDeﬁniroClimacomoseeletivesseobtidosucessocomEsperança. Issonãopodefazercomquea
+rolagemgereEsperança.
+Características de Especialização
+Improvisação:QuandoDeﬁniroClimaforativado,vocêpodemudarseuclimaatualapósaplicarseubenefício.
+Dueto:Umavezpordescanso,quandoDeﬁniroClimaforativado,escolhaumsegundoaliadodentrodoalcance. Aplique
+omesmobenefíciodeclimaaele.
+Características de Maestria
+RitmoIninterrupto:DeﬁniroClimapodeserativadoduasvezesporrodada,masnãopodeserativadomaisdeumavez
+apartirdomesmotestedeação.
+Canção do Novo Amanhecer:Uma vez por descanso longo, quando você usar o Show da Vida, escolha um número
+dealiadosvoluntáriosdentrodoalcanceLongequepossampercebersuaapresentaçãoatéoseuPatamar. Cadaaliado
+escolhidolimpaumaFadigaeganhaumaEsperança.
+ESTRELA DO SHOW
+Jogue com o Estrela do Show se você quiser comandar as atenções, humilhar oponentes perigosos e transformar cada
+confrontoemseupalcopróprio.
+AtributodeConjuração:Presença
+Características Fundamentais
+CentrodasAtenções:Umavezporcena,façaumTestedePresençacontraumadversáriodentrodoalcancePróximo.
+Emcasodesucesso,elesetornaseuHolofoteatéoﬁmdacena. QuandoseuHolofoteﬁzerumataquecontraumalvoque
+nãosejavocê,vocêpodemarcarumaFadigaparaaplicardesvantagemaotestedeataque.
+InteraçãocomaPlateia:UmavezporrodadaquandoDeﬁniroClimaforativado,vocêpoderenunciaraoseubenefício
+paraforçaroseuHolofotedentrodoalcancePróximoamarcarumaFadiga.
+Características de Especialização
+SaídaDramática:Quandoumataquecontravocêfalhar,vocêpodesemovercomsegurançaparaqualquerlugardentro
+doalcancePróximo. Vocêpodeusarestacaracterísticaumavezporrodada.
+O Fecho da Piada:Uma vez por descanso, quando seu Holofote marcar uma Fadiga pela Interação com a Plateia, ele
+tambémﬁcatemporariamenteVulnerável.
+Características de Maestria
+TodosEstãoAssistindo:VocêpodeteratédoisHolofotesaomesmotempo. AoobtersucessonoCentrodasAtenções,
+vocêpodeescolherumsegundoadversáriodentrodoalcancePróximocomooutroHolofote.
+GrandeFinal:Umavezpordescansolongo,façaumTestedePresençacontratodososadversáriosdentrodoalcance
+Próximo. OsalvoscontraosquaisvocêobtiversucessodevemmarcarumaFadigaeﬁcamtemporariamenteVulneráveis.
+VocêetodososaliadosvoluntáriosdentrodoalcancePróximopodemsemovercomsegurançaparaqualquerlugardentro
+doalcanceMuitoPróximo.
+61
+
+===== PAGE 62 =====
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+•Ousado
+•Expressivo
+•Travesso
+•Apaixonado
+•Reﬂexivo
+•Teatral
+Perguntas de Histórico
+•Queapresentaçãomudousuavidaelheensinouopoderdeumaplateia?
+•Quepessoaouorganizaçãopoderosatentousilenciá-lo?
+•Quemúsica,históriaourotinavocêestádeterminadoacompartilharcomomundointeiro?
+Perguntas de Conexão
+•Qualmembrodatripulaçãosempreentendeoquesuasapresentaçõesestãorealmentedizendo?
+•Qualmembrodatripulaçãosetornoupartedoseushow,apesardeinsistirqueodeiaseapresentar?
+•Queapresentaçãoinacabadaoutromembrodatripulaçãoinspirou?
+Notas de Design
+Fantasia Pretendida
+OArtistamoldaoritmoemocionaldeumacenasemreproduzirosDadosdeReagrupamentodoBardo. Graçadásuporteao
+espetáculo,controlesocialeaçõeselegantes. Companheirismodásuporteaomoral,cooperaçãoevitóriascompartilhadas.
+DeﬁniroClimarecompensaumsucessocomEsperançaporrodada,independentementedotamanhodatripulação. Cada
+clima produz um tipo diferente de suporte, enquanto o custo de Fadiga uma vez por cena para mudar de clima torna a
+escolhainicialsigniﬁcativasemimpediraadaptação. Assubclassesrepresentamduasabordagens:
+•Músico:Expandeoalcancedaapresentaçãoemantémseuritmo.
+• Estrela do Show:Redireciona a atenção e converte a apresentação em pressão contra os adversários. Ambas as
+subclassesusamPresençacomoseuAtributodeConjuração. Issorepresentatécnicasextraordináriasdeapresentação,
+inﬂuênciaemocionalouespetáculo,emvezdemagiagenérica.
+Comparações mais Próximas com o SRD
+• DeﬁniroClimaocupaumespaçodesuportesemelhanteàcaracterísticadeReagrupamentodoBardo,masnãoconcede
+dadosesóéativadoumavezporrodadaapósumsucessocomEsperança.
+62 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 63 =====
+• Coragem,AlegriaeSuspenseassemelham-seaefeitoscomunsdevantagem,recuperaçãodeFadigaemovimentoseguro,
+mascompartilhamomesmolimitedeativação.
+• ShowdaVidasegueocustopadrãode3deEsperançaemelhoraorecursodaclassesemaumentarsuafrequênciade
+ativação.
+• CentrodasAtençõesassemelha-seaefeitosdedesvantagemprotetores,masexigeumtestebem-sucedido,aplica-sea
+umadversárioecustaFadigaacadavez.
+• Grande Final segue a escala do controle de área de nível de Maestria, exigindo uma rolagem contra cada alvo e um
+limitededescansolongo.
+Auditoria de Equilíbrio
+Pontos Fortes
+•Dásuporteacombates,viagens,cenassociais,investigaçõesecelebrações.
+•Continuafuncionalpormeiodeapresentaçõessilenciosasousutis.
+•Ofereceescolhasdesuportesigniﬁcativassemdistribuiroumonitorardadosdebônus.
+•Fornecesuporteamploparaatripulaçãoouinterrupçãofocadaemadversários.
+Custos e Limites
+•DeﬁniroClimaéativadoapenasumavezporrodadaeexigeumsucessocomEsperança.
+•MudardeclimamanualmentecustaFadigaeélimitadoaumavezporcena.
+•OArtistatemPontosdeVidabaixos,apesardaaltaEvasão.
+• EfeitosdesubclassepoderososexigemFadiga,testesbem-sucedidos,limitesdedescansooulimitesdedescansolongo.
+•ShowdaVidamelhoracadaativação,masnãoaumentaonúmerodeativações.
+Riscos Principais
+• Coragem:AvantagemrepetidapodeajudaracriarnovossucessoscomEsperança,emboraaativaçãoumavezpor
+rodadaimpeçacadeiasimediatas.
+•Alegria:ArecuperaçãoconﬁáveldeFadigapodesermaisfortequeosoutrosclimasemlongascenasdeação.
+• Pegar o Ritmo:Permite que um segundo tipo de resultado de rolagem ative Deﬁnir o Clima, mas custa Fadiga e
+continualimitadoaumavezporcena.
+•RitmoIninterrupto:Doisbenefíciosporrodadapodemserpoderososemtripulaçõesdeseisjogadores.
+• CançãodoNovoAmanhecer:ArecuperaçãodeEsperançaeFadigaéintencionalmenteforte,masélimitadapelo
+Patamar,ShowdaVidaeumlimitededescansolongo.
+• Centro das Atenções:Construções ricas em Fadiga podem impor repetidamente desvantagem aos ataques de um
+adversário.
+• MonitoramentodeRodadas:Mesasqueutilizamciclosﬂexíveisdeholofotedevemsinalizarclaramentequandocada
+rodadaterminaparaqueDeﬁniroClimacontinuefácildemonitorar.
+63
+
+===== PAGE 64 =====
+Auditoria de Combinações
+• Graça:HabilidadessociaiseevasivasreforçamoestilodoArtista,masnãoaumentamolimitedeativaçãodeDeﬁniro
+Clima.
+• Companheirismo:RecuperaçõesadicionaisdeFadigapodemsustentaroscustosdeapresentação,masDeﬁniroClima
+aindaéativadoapenasumavezporrodada.
+• Capitão:ObjetivoCompartilhadoeDeﬁniroClimarecompensamacooperaçãobem-sucedida,masgerambenefícios
+separadosenenhumativadiretamenteooutro.
+•Médico:OsuportemédicopodelimparaFadigadoArtista,masnãopodeaumentarasativaçõesdeclima.
+• Haki:RolagensaprimoradasporHakipodemativarDeﬁniroClimanormalmente,masnãoganhamnenhumbenefício
+alémdoclimaescolhido.
+• AkumanoMi:Poderespodemservircomopartedeumaapresentação,masefeitospassivosnãopodemativarDeﬁnir
+oClimasemumtestedeação.
+• MúltiplosArtistas:CadaArtistapodeativarDeﬁniroClimaseparadamente. Umpersonagemnãopodesebeneﬁciar
+domesmoclimamaisdeumavezapartirdeumúnicotestedeação.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Emumatripulaçãodequatrojogadores,DeﬁniroClimapodeapoiarumdosquatropersonagensacadarodada. OArtista
+inﬂuenciaatripulaçãodeformaconsistentesemsubstituirashabilidadesprópriasdecadapersonagem. Emumatripulação
+deseisjogadores,maistestesdeaçãoaumentamachancedealguémobtersucessocomEsperança,masaativaçãodeuma
+vezporrodadamantémobenefíciototalinalterado. ORitmoIninterruptodoMúsicoelevaissoparadoisbenefíciospor
+rodadaapenasnoníveldeMaestria. EfeitosdoEstreladoShowfocamemumoudoisadversáriosemvezdeescalarcomo
+númerodealiados,enquantooefeitodetripulaçãomaisfortedoMúsicoélimitadopeloPatamareaumavezpordescanso
+longo.
+64 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 65 =====
+Acadêmico
+OsAcadêmicosrevelamhistóriasproibidas,deciframsistemasocultos,
+reconstroemeventosimpossíveisesobrevivemaorganizaçõesdeter-
+minadas a silenciá-los. Eles entendem que o conhecimento nunca é
+neutro: cadaregistroperdido,nomeapagadoeconexãoocultapode
+mudar quem detém o poder. Alguns Acadêmicos exploram ruínas e
+recuperamverdadesenterradassobilhasquedesapareceram. Outros
+investigamcrimes,conspiraçõeseinstituiçõescujashistóriasoﬁciais
+nãoresistemaumexamecuidadoso.
+ACADÊMICO
+Espaço reservado para ilustração
+DOMÍNIOSMeia-Noite&Engenhosidade
+EVASÃO INICIAL11⋄PONTOS DE VIDA INICIAIS5
+Itens de Classe:Uma coleção protegida de notas proibidas ou um registro inacabado de um mistério em que ninguém mais
+acredita
+CARACTERÍSTICA DE ESPERANÇA DO ACADÊMICO
+RevelaçãoProibida:Gaste3deEsperançaenomeieumacriatura,lugar,organização,objetooumistérioquevocêtenha
+estudadoouobservadosigniﬁcativamente. FaçaaoMestreumadasseguintesperguntas:
+•Qualverdadeimportanteestásendoocultada?
+•Qualconexãooupadrãonósdeixamospassar?
+• Qualaçãomaisameaçariaoutransformariaesteassunto? OMestreforneceumaverdadeútilapoiadapelasevidências
+disponíveis. EscolhaumnúmerodepersonagensvoluntáriosatéoseuPatamar,incluindoasimesmosedesejar. Cada
+personagemescolhidotemvantagememseupróximotestedeaçãoqueajadiretamentecombasenarespostaantesdo
+ﬁmdacena.
+CARACTERÍSTICA DE CLASSE
+SeguirasPistas:Vocêpodeacumularaté3Pistas. Umavezporcena,aoobtersucessoemumtestedeaçãoparainvestigar,
+observar,decifrar,recordarconhecimentorelevanteouconectarevidênciasedescobrirnovasinformaçõesúteis,ganhe1
+Pista. VocêpodegastarumaPistadeumadasseguintesmaneiras:
+• PergunteaoMestrequaldetalheútil,perigoouconexãovocêpercebesobrealgodentrodacena. OMestrefornece
+umarespostahonestaeútilcombasenasevidênciasdisponíveis.
+• ApósvocêouumaliadodentrodoalcancePróximofazerumtestedeaçãoqueajadiretamentecombasenasinformações
+que você descobriu, role um d6 e adicione o resultado ao teste. Limpe todas as Pistas não gastas quando ﬁzer um
+descanso longo. Pistas revelam informações úteis e implicações, mas não forçam o Mestre a revelar segredos sem
+suporteouaresolverummistérioautomaticamente.
+65
+
+===== PAGE 66 =====
+ARQUEÓLOGO
+JoguecomoArqueólogosevocêquiserdescobrirahistóriaperdida,interpretarlocaisantigosesobreviveraosperigosque
+protegemverdadesesquecidas.
+AtributodeConjuração:Conhecimento
+Características Fundamentais
+HistóriaViva:Aoexaminarumaruína,artefato,inscrição,tradiçãoouregistrohistórico,vocêpodefazerumapergunta
+adicionalapósgastarumaPistaparaperguntarsobreisso.
+LerasRuínas:Vocêtemvantagememtestesdeaçãoparacompreender,navegarcomsegurançaouidentiﬁcarperigosem
+ruínas,tumbas,estruturasantigaselocaisdeimportânciahistórica.
+Características de Especialização
+Ecos do Passado:Uma vez por descanso, gaste uma Pista para descrever uma breve reconstrução de um evento que
+ocorreuemsualocalizaçãoatual. PergunteaoMestrequalaçãoimportanteaconteceuaquiouquaisevidênciasdelarestam.
+Arespostadeveserútil,maspodeserincompleta.
+PreservaraVerdade:QuandovocêouumaliadodentrodoalcancePróximoforperder,destruirouserseparadodeuma
+evidênciaimportante,umartefatoouumregistrohistórico,vocêpodemarcarumaFadigaparaevitarissoquandofor
+narrativamentepossível.
+Características de Maestria
+TécnicaEsquecida:Umavezpordescansolongo,apósvocêouumaliadodentrodoalcancePróximousarumacaracte-
+rísticacomlimitedeumavezpordescanso,gasteumaPistapararevelarumprecedenteoumétodoesquecido. Aqueleuso
+nãocontaparaolimitedacaracterística. Vocênãopodeusarestacaracterísticaemumrecursocomlimitedeumavezpor
+descansolongoouumavezporsessão. Umacaracterísticasópodesebeneﬁciardeumefeitoqueimpeçaqueousoconte
+entredescansos.
+OMundoseLembra:Umavezpordescansolongo,gastetodasassuasPistas,mínimode1,ereveleumaverdadedo
+passadoquemudaasituaçãoatual. TrabalhecomoMestreparaescolherumefeito:
+•Revelaumarotaseguraatravésouparaforadacena.
+•Expõeumafraquezaocultaemumaestrutura,veículo,ambienteouadversário.
+• Forneceevidênciasinegáveisquemudamaformacomoumgrupopresentecompreendeumeventoimportante. A
+revelaçãocriaumaoportunidadedecisiva,masnãoresolveoconﬂitocentralautomaticamente.
+INVESTIGADOR
+JoguecomoInvestigadorsevocêquiserexpormentiras,reconstruirconspiraçõeseseanteciparapessoasqueacreditam
+queseusplanossãoinvisíveis.
+AtributodeConjuração:Conhecimento
+Características Fundamentais
+Ler o Ambiente:Ao entrar em uma cena social importante, pergunte ao Mestre quem parece mais assustado, mais
+inﬂuenteoumaisforadelugar. Arespostareﬂeteoquevocêpodeobservarepodenãorevelaraverdadecompleta.
+ConstruirumCaso:Umavezporcena,quandoumadversárioouPNJcontradisserevidênciasconhecidas,revelarum
+motivoocultoouagirdeacordocomumpadrãoquevocêidentiﬁcou,ganhe1Pista. Vocênãopodeganharmaisdeuma
+66 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 67 =====
+Pistaporcenacomestacaracterística.
+Características de Especialização
+AnteciparaJogada:Umavezpordescanso,quandooMestregastarMedoparaativarumacaracterísticadeadversário
+oudeambienteconectadaàsuainvestigação,gasteumaPistaparadarasimesmoeaosaliadosdentrodoalcancePróximo
+vantagemnostestesdereaçãocontraaquelacaracterística.
+EncurraladopelaVerdade:Umavezpordescanso,apósobtersucessoemumtestedeaçãocontraumadversárioouPNJ
+enquantoapresentaevidênciasdesuasações,gasteumaPistaparadeixá-lotemporariamenteVulnerável.
+Características de Maestria
+NadaEscapaàAtenção:Noiníciodecadacena,sevocênãotiverPistas,ganhe1Pista. Alémdisso,seudadodebônusde
+SeguirasPistassetornaumd8.
+Expor a Conspiração:Uma vez por descanso longo, gaste todas as suas Pistas, mínimo de 1, e nomeie um plano
+coordenado,mentiraouorganizaçãoquevocêtenhainvestigado. Atéoﬁmdacena,vocêetodososaliadosvoluntários
+dentrodoalcanceLongetêmvantagememtestesdeaçãofeitosparaexpor,perturbar,escaparouseopordiretamente
+a isso. Esta característica cria uma vantagem contra a conspiração, mas não revela segredos sem suporte ou a derrota
+automaticamente.
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+•Cauteloso
+•Curioso
+•Desaﬁador
+•Meticuloso
+•Perceptivo
+•Implacável
+Perguntas de Histórico
+•Qualverdadeproibidavocêestádeterminadoarevelaraomundo?
+•Qualinstituiçãoouﬁgurapoderosadesejaquesuapesquisasejadestruída?
+•Quedescobertaforçouvocêaquestionartudooquelhefoiensinado?
+Perguntas de Conexão
+•Qualmembrodatripulaçãoacreditouprimeiroemsuateoriaperigosa?
+•Qualmembrodatripulaçãotemequesuacuriosidadecoloquetodosemperigo?
+•Quemistérionãoresolvidoconectasuapesquisaaoutromembrodatripulação?
+67
+
+===== PAGE 68 =====
+Notas de Design
+Fantasia Pretendida
+OAcadêmicotransformainvestigaçõesemvantagenspráticassemresolvermistériosautomaticamente. Meia-Noitedá
+suporte ao segredo, inﬁltração e conhecimento proibido. Engenhosidade dá suporte à análise, preparação e aplicação
+de informações. O Seguir as Pistas armazena apenas três marcadores, ganha no máximo uma Pista por cena a partir
+de seu gatilho básico e exige investigação signiﬁcativa ou identiﬁcação de padrões. Pistas fornecem perguntas úteis ou
+melhoramrolagensconectadasainformaçõesdescobertas,tornandoaclassefuncionalemcombates,viagens,cenassociais
+einvestigaçõesformais. Assubclassesrepresentamduasabordagens:
+•Arqueólogo:Recuperaahistóriaperdidaeinteragecomruínas,artefatoseevidênciashistóricas.
+• Investigador:Expõedecepçõesativaseantecipaconspirações. AmbasassubclassesusamConhecimentocomoseuAtri-
+butodeConjuração. Issorepresentatécnicas,estudosproibidos,ferramentasespecializadasouinsightsextraordinários,
+emvezdemagiagenérica.
+Comparações mais Próximas com o SRD
+• SeguirasPistasassemelha-seahabilidadesbaseadaseminvestigaçãodeSabedoriaeaoLeroFluxodoNavegador,mas
+armazenaatétrêsrecursoslimitadoseexigeinvestigaçãobem-sucedidaparagerá-los.
+• RevelaçãoProibidasegueocustopadrãode3deEsperançaeconcedeumaoportunidadeescaladapeloPatamar,emvez
+deinformaçõescompletas.
+• HistóriaVivaeEcosdoPassadoassemelham-seahabilidadesdecoletadeinformações,masasrespostaspermanecem
+limitadaspelasevidênciasenãoresolvemomistériocentral.
+• TécnicaEsquecidaassemelha-seaoAlémdasEspeciﬁcações(BeyondSpeciﬁcations)deEngenhosidade,masexigeuma
+Pistaeretémumlimitededescansolongo.
+• ExporaConspiraçãosegueaescaladosbenefíciosdecenadeníveldeMaestria,aplicando-seapenasaumplano,mentira
+ouorganizaçãoespeciﬁcamenteinvestigada.
+Auditoria de Equilíbrio
+Pontos Fortes
+•Útilemcombates,explorações,cenassociais,viagenseinvestigações.
+•Transformainformaçõesdescobertasembenefíciosparatodaatripulação.
+•Dásuporteahistóriasdehistóriaproibidaeconspiraçõesnativasdeummundopirataaventureiro.
+•ForneceforteutilidadesemexigirqueoMestrerevelesoluçõescompletas.
+Custos e Limites
+•OAcadêmicopodeacumularapenas3Pistas.
+•SeguirasPistasnormalmentegeraapenasumaPistaporcena.
+•AsPistassãolimpasemumdescansolongo.
+68 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 69 =====
+•Osbônusderolagemexigemaçõesqueusemdiretamenteinformaçõesdescobertas.
+•RecursospoderososdesubclassepossuemlimitesdeFadiga,Pistas,descansosoudescansoslongos.
+•OAcadêmicotemPontosdeVidabaixos,apesardaaltaEvasão.
+Riscos Principais
+• SeguirasPistas:InterpretaçõesmuitoamplasdeinvestigaçãopodemgerarumaPistaemquasequalquercenacom
+poucoesforço.
+• PerguntasdePista:PerguntasrepetidaspodemaumentaracargadetrabalhodoMestreourevelarmuitoseoslimites
+dasevidênciasnãoforemclaros.
+• RevelaçãoProibida:AvantagemescaladapeloPatamarpodemudarfortementeumacenaquandoarespostaseaplica
+deformaampla.
+• ConstruirumCaso:CenassociaiscommuitascontradiçõespodemcriarPistasfáceis,amenosqueolimitedeuma
+vezporcenasejaaplicado.
+•TécnicaEsquecida:Algunsrecursosdeumavezpordescansotornam-semuitomaisfortesquandorepetidos.
+• ExporaConspiração:Conspiraçõesamplamentedeﬁnidaspodemconcedervantagemnamaioriadasrolagensde
+umacena.
+Auditoria de Combinações
+• Meia-Noite:Segredos e inﬁltração criam oportunidades para coletar evidências, mas não geram Pistas adicionais
+automaticamente.
+• Engenhosidade:HabilidadesdeanálisecombinamfortementecombônusdePista,mascadaumamantémcustosde
+Esperança,Fadigaouusoseparados.
+• AlémdasEspeciﬁcações:TécnicaEsquecidaeAlémdasEspeciﬁcaçõesnãopodemambaspreservarusosdomesmo
+recursoentredescansos,impedindoqueumaúnicacaracterísticadeumavezpordescansosejaativadatrêsvezes.
+• Capitão:UmObjetivoCompartilhadobaseadoeminformaçõesinvestigadaspodesebeneﬁciardePistas,masrolagens
+assistidasporPistasaindaseguemasrestriçõesdeMomentodoCapitão.
+• Navegador:Dados de Rota e Pistas podem melhorar uma rolagem importante, mas ambos são recursos limitados
+vinculadosainformaçõesespecíﬁcas.
+• Médico:Diagnóstico e Seguir as Pistas podem descobrir verdades complementares sem gerar os recursos da outra
+classe.
+• Haki:Hakifocadoempercepçãopodefornecerevidênciasoujustiﬁcarumainvestigação,masnãopoderevelarsegredos
+semsuporteoucriarPistasautomaticamente.
+• AkumanoMi:Poderespodemcoletarevidências,masbenefíciospassivosnãopodemgastarougerarPistassemuma
+açãoourecursoapropriado.
+• MúltiplosAcadêmicos:CadaAcadêmicomantémPistasseparadas,masoMestrepodefornecerinformaçõessobre-
+postasquandoelesinvestigamomesmoassunto.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Em uma tripulação de quatro jogadores, três Pistas podem apoiar várias ações cruciais antes que o Acadêmico precise
+investigar novamente. Isso é suﬁciente para fazer a diferença sem inﬂuenciar cada rolagem. Em uma tripulação de seis
+jogadores,maisaliadospodemagirsobreasinformaçõesdescobertas,masoAcadêmicoaindamantémapenas3Pistase
+normalmenteganhaapenasumaporcena. ARevelaçãoProibidaescalapeloPatamaremvezdotamanhodogrupo. Aclasse
+69
+
+===== PAGE 70 =====
+nãoganhaPistasadicionaisportermaisaliados, mantendosuainﬂuênciabásicaestávelemtripulaçõesdequatroaseis
+personagens.
+70 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 71 =====
+Atirador
+OsAtiradoresdominamarmasdeataqueàdistância,trajetóriasimpos-
+síveis,posicionamentonocampodebatalhaeapaciêncianecessária
+para dar um tiro decisivo. Eles podem empunhar riﬂes, estilingues,
+arcos,lançadores,armasdearremessooudispositivosbizarroscons-
+truídoscomumúnicopropósito: atingirexatamenteondepretendem.
+AlgunsAtiradoresdesaparecememposiçõesdistanteseesperampela
+aberturaperfeita. Outroscomandamocampodebatalhacomarmas
+estrondosas,ricochetesefogodesupressãoimplacável.
+ATIRADOR
+Espaço reservado para ilustração
+DOMÍNIOSPrecisão&Viagem
+EVASÃO INICIAL11⋄PONTOS DE VIDA INICIAIS5
+ItensdeClasse:Uma arma de ataque à distância cuidadosamente mantida ou um estojo com munição incomum
+CARACTERÍSTICA DE ESPERANÇA DO ATIRADOR
+TiroImpossível:Gaste3deEsperançaparafazerumtestedeataquecomarmadeataqueàdistânciacontraumalvoque
+consigaperceberdentrodoalcanceMuitoLonge. Ignorecoberturacomumelimitaçõesdealcanceparaesteataque,maso
+tironãopodepassarporumabarreiraquebloqueieavisãocompletamente. Emcasodesucesso,causeodanodesuaarma
+eescolhaum:
+•ForçaroalvoamarcarumaFadigaeﬁcartemporariamenteVulnerável.
+•MoveroalvoparaqualquerlugardentrodoalcanceMuitoPróximodesuaposiçãoatual.
+•Causard12dedanoadicional.
+CARACTERÍSTICA DE CLASSE
+Mirar:FaçaumTestedeInstintoparaestabelecerumaposiçãodetiroeidentiﬁcarumalvooupontoqueconsigaperceber.
+Emcasodesucesso,ganheFoco. Vocêpodemanterapenas1Foco. Apósobtersucessoemumtestedeataquecomarmade
+ataqueàdistânciacontraoseualvoidentiﬁcadoouumalvodentrodoalcanceMuitoPróximodoseupontoidentiﬁcado,
+gasteFocoparaescolherum:
+•Adicionarumd8aotestededano.
+•ForçaroalvoamarcarumaFadiga.
+• Mover-se com segurança para qualquer lugar dentro do alcance Muito Próximo após a resolução do ataque. Você
+perdeoFocoquandosemovervoluntariamenteantesdegastá-lo,sofrerdano,mudarseualvoouáreaidentiﬁcada,ou
+acenaterminar.
+ATIRADOR DE ELITE
+JoguecomoAtiradordeElitesevocêquisercontrolarlinhasdevisão,manter-sedifícildealcançaretransformarumtiro
+cuidadosamentepreparadoemummomentodecisivo.
+71
+
+===== PAGE 72 =====
+Características Fundamentais
+PosiçãoOculta:QuandovocêganharFocoenquantoestiverescondidoouatrásdecoberturasubstancial,vocêpermanece
+escondido até após seu próximo teste de ataque com arma de ataque à distância, a menos que a narrativa torne isso
+impossível.
+TiroPaciente:QuandovocêgastarFocoparaadicionarumd8aoseutestededano,roledoisd8seuseoresultadomais
+alto.
+Características de Especialização
+Reposicionar:Umavezporcena,quandoumataquecontravocêfalhar,vocêpodesemovercomsegurançaparaqualquer
+lugardentrodoalcancePróximosemperderoFoco.
+ExporoPontoFraco:Umavezpordescanso,aogastarFocoapósumtestedeataquebem-sucedidocomarmadeataque
+àdistância,oalvotambémdevemarcarumaFadigaeﬁcatemporariamenteVulnerável.
+Características de Maestria
+Linha de Visão Perfeita:Ao usar Mirar, você pode identiﬁcar até dois alvos, dois pontos ou um de cada. Você pode
+gastaromesmoFocoemumataquecontraqualquerumdosalvosoucontraumalvodentrodoalcanceMuitoPróximode
+qualquerumdospontos.
+Um Tiro Perfeito:Uma vez por descanso longo, antes de fazer um teste de ataque com arma de ataque à distância
+enquantotiverFoco,anuncieseutirodecisivo. Emcasodesucesso,gasteFocoparacausardanoGraveindependentemente
+darolagemdedano. Emcasodefalha,vocêretémoFoco.
+ARTILHEIRO
+JoguecomoArtilheirosevocêquiserusararmaspesadas,muniçãoexplosivaefogodesupressãoparacontrolargruposde
+adversários.
+Características Fundamentais
+FogodeSupressão:AogastarFocoapósumtestedeataquebem-sucedidocomarmadeataqueàdistância,escolhaoutro
+adversáriodentrodoalcanceMuitoPróximodoalvo. EledevemarcarumaFadiga.
+PrepararparaoRecuo:AoganharFoco,chooseum:
+•Ganharumbônusde+2emseulimiardedanoGrave(Severe)atéperderoFoco.
+•VocênãopodesermovidocontraasuavontadeatéperderoFoco.
+Características de Especialização
+Saraivada:Umavezpordescanso,quandoobtiversucessoemumtestedeataquecomarmadeataqueàdistânciaenquanto
+tiverFoco,useamesmarolagemdeataquecontratodososoutrosadversáriosdentrodoalcanceMuitoPróximodoalvo.
+Emcasodesucesso,causeodanodesuaarmausandometadedesuaProﬁciênciasemaplicarosbenefíciosdeFoco.
+PlataformaMóvel:Quandoformovidoporumaliadovoluntário,veículoourecursoqueconcedamovimentoseguro,
+vocênãoperdeoFoco.
+Características de Maestria
+ArtilhariaPesada:AogastarFocoparaadicionarumd8aumarolagemdedano,adicioneumd12emseulugar.
+Limpar o Convés:Uma vez por descanso longo, faça uma rolagem de ataque contra todos os adversários dentro do
+72 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 73 =====
+alcancePróximousandoumaarmadeataqueàdistância. Osalvoscontraosquaisobtiversucessosofremodanodesua
+armausandometadedesuaProﬁciênciaesãomovidosparaqualquerlugardentrodoalcanceMuitoPróximodesuas
+posiçõesatuais. EsteataquenãopodesebeneﬁciardeFoco.
+Guia de Personagem
+Personalidade
+Escolhaumapersonalidadeoucrieasuaprópria:
+•Cuidadoso
+•Competitivo
+•Focado
+•Criativo
+•Paciente
+•Imprudente
+Perguntas de Histórico
+•Quealvoimpossívelvocêestádeterminadoaatingiralgumdia?
+•Quemlheensinouqueaprecisãoexigemaisdoquemãosﬁrmes?
+•Quetiroperdidodesastrosoaindamoldacadadecisãoquevocêtoma?
+Perguntas de Conexão
+•Qualmembrodatripulaçãosempreconﬁaemvocêparacobri-lodelonge?
+•Qualmembrodatripulaçãoserecusaaﬁcarforadesualinhadevisão?
+•Quesinalsecretovocêdesenvolveucomoutromembrodatripulação?
+Notas de Design
+Fantasia Pretendida
+OAtiradortransformaposicionamentoepaciênciaempoderososefeitosàdistânciasemacumularbônusderolagemde
+ataque. Precisãodásuporteàmira,timing,leituradepontosfracosetirosdecisivos. Viagemdásuporteàmovimentação,
+posicionamentoecontrolededistância. MirarconcedeapenasumFocoenuncamelhoraarolagemdeataquediretamente.
+O Atirador deve gastar uma rolagem de ação para estabelecer um alvo ou ponto, permanecer na posição e, em seguida,
+obtersucessoemumataqueantesdeobterobenefício. OmovimentoMuitoPróximocontinuaútilemespaçosfechados,
+enquanto os alcances Longe e Muito Longe recompensam campos de batalha abertos. As subclasses representam duas
+abordagens:
+73
+
+===== PAGE 74 =====
+•AtiradordeElite:ProtegeoFocoemelhoraaprecisãocontraalvosúnicos.
+•Artilheiro:UsaoFocoparapressionargruposeresistiraperturbaçõesnocampodebatalha.
+NenhumadassubclassesexigeumAtributodeConjuraçãoporquePrecisãoeViagemfornecemtécnicasehabilidadesem
+vezdefeitiços.
+Comparações mais Próximas com o SRD
+• MirarocupaumespaçotáticosemelhanteaoFocodoRastreador,masmelhoraumataqueàdistânciabem-sucedidoem
+vezdeconcederbenefíciospersistentescontraumacriatura.
+• Tiro Impossível segue o custo padrão de 3 de Esperança e fornece um ataque à distância poderoso sem garantir o
+sucesso.
+•TiroPacienteeArtilhariaPesadamelhoramumaopçãodedanodeFocosemaumentaraprecisãodoataque.
+• Saraivadaassemelha-searecursosdearmascommúltiplosalvos,maspossuiumlimitededescanso,causametadedo
+danoenãopodeaplicarbenefíciosdeFocoaalvossecundários.
+• UmTiroPerfeitoassemelha-searecursosdedanoGravedeníveldeMaestria,masexigeFoco,umtestedeataquecom
+armadeataqueàdistânciaeumlimitededescansolongo.
+Auditoria de Equilíbrio
+Pontos Fortes
+•Oferecefortecontroleàdistânciaedanosemdependerdeumaarmaespecíﬁca.
+•Recompensaapreparação,oposicionamentoeotrabalhoemequipe.
+•Permanecefuncionalacurtasdistânciaseemambientesfechados.
+•Oferecesubclassesdistintasparacontroledealvoúnicoecontroledegrupo.
+Custos e Limites
+•OAtiradorpodemanterapenas1Foco.
+•OFocoexigepreparaçãoeéperdidoatravésdemovimento,dano,mudançasdealvooumudançasdecena.
+•OFoconuncaadicionabônusaumarolagemdeataque.
+•Recursospoderososdesubclassepossuemlimitesdecena,descansooudescansolongo.
+•OAtiradortemPontosdeVidabaixos,apesardaaltaEvasão.
+Riscos Principais
+• Mirar:SeestabelecerumaposiçãodetiroforconsistentementeatribuídocomDiﬁculdademuitobaixa,oFocopodese
+tornarmuitoconﬁável.
+• Falha ao Mirar:Exigir um Teste de Instinto pode fazer com que a classe pareça lenta quando tentativas repetidas
+falham.
+• TiroImpossível:Ignorarcoberturaealcancepodecontornarobstáculosimportantesdeencontros,emboraoataque
+aindapossafalhar.
+•TiroPaciente:AotimizaçãododanopodesermaisfortedoqueasopçõesdeFocoparaFadigaoumovimento.
+74 CAPÍTULO 4. CLASSES DE PERSONAGEM
+
+===== PAGE 75 =====
+• PlataformaMóvel:OmovimentodeViagemedoNavegadorpodepermitirqueoArtilheiropreserveoFococom
+muitafrequência.
+•Saraivada:GrandesgruposagrupadosdentrodoalcanceMuitoPróximopodemreceberdanostotaissubstanciais.
+•UmTiroPerfeito:DanoGravegarantidonosucessopodeafetarfortementeadversárioscomlimitesaltos.
+Auditoria de Combinações
+•Precisão:Odanodearma,aleituradeaberturaseosefeitosdeataqueexatosebeneﬁciamdosefeitosdeFoco,maso
+Foconuncamelhorasuasrolagensdeataque.
+• Viagem:Movimento seguro e posicionamento combinam fortemente com a classe, mas o movimento voluntário
+comumaindaremoveoFoco,amenosqueaPlataformaMóvelseaplique.
+• Navegador:PlataformaMóvelpermiteoreposicionamentoplanejadosemperderoFoco,masoArtilheiroaindadeve
+obtersucessoemumataqueparagastá-lo.
+• Capitão:OMomentopodemelhorararolagemdeataquedeumAtirador,masaclasseemsinãofornecebônusde
+precisãoadicional.
+• Inventor:ArmasdeataqueàdistânciapersonalizadascombinamnaturalmentecomoAtirador,masasmodiﬁcaçõesde
+armaeoFocomantêmcustoselimitesseparados.
+•Haki:OHakipodeaprimorarosataquesnormalmente,masnãopodecriaroupreservaroFoco.
+• AkumanoMi:Poderespodemcriartrajetóriasouposiçõesdetiroincomuns,masnãocontornamaperdadeFoco,a
+menosqueumrecursoconcedaespeciﬁcamentemovimentoseguroaumArtilheiro.
+•MúltiplosAtiradores:CadaAtiradormantémFocoseparadoeidentiﬁcaalvosdeformaindependente.
+Simulação de Tripulação de Quatro a Seis Jogadores
+Em uma tripulação de quatro jogadores, os aliados podem proteger ou reposicionar o Atirador, mas fazer isso exige
+coordenação e pode deixar outras funções expostas. Em uma tripulação de seis jogadores, mais aliados podem criar
+aberturasemelhorarasrolagensdeataque, masoAtiradoraindamantémapenas1Focoeogastaemumúnicoataque
+bem-sucedido. O Artilheiro pode afetar adversários agrupados, não aliados adicionais. A classe não ganha Foco ou
+ataquesadicionaisapartirdotamanhodogrupo,mantendoseurendimentobásicoestávelemtripulaçõesdequatroaseis
+personagens.
+75
+
+===== PAGE 76 =====
+CAPÍTULO 5
+Domínios e Cartas
+DOMAINS AND ABILITIES ILLUSTRATION
+Espaço reservado para ilustração
+76
+
+===== PAGE 77 =====
+Domínio Companheirismo
+OCompanheirismoéodomíniodoslaços,domoral,dacooperaçãoedossonhoscompartilhados. Seuspraticantestornamo
+grupomaiordoqueasomadeseusmembrosatravésdaconﬁança,celebração,sacrifícioetrabalhoemequipeperfeitamente
+cronometrado. AsCartasdeDomíniodeCompanheirismosãoHabilidades. Seusefeitospodemrepresentarcomandos,
+apresentações,refeições,promessas,trabalhoemequipepraticadooualealdadeinabaláveldeumatripulação.
+FELLOWSHIP DOMAIN ILLUSTRATION
+Espaço reservado para ilustração
+Nível 1
+Preparar a JogadaHabilidade de Companheirismo de Nível 1 Custo de Recuperação: 0
+Quandovocêobtiversucessoemumataque,podegastarumaEsperançaparadeixaroalvotemporariamenteVulnerável
+aopróximoataquefeitocontraeleantesdacenaterminar.
+Elevar o AstralHabilidade de Companheirismo de Nível 1 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêdedicaralgunsminutosparacompartilharcomida,celebrar,oferecerincentivoou
+ouvirumaliado,vocêsdoislimpamumaFadiga. Sequalquerumdevocêsestivercom0deFadiga,podeganharuma
+Esperançaemseulugar.
+Estou ContigoHabilidade de Companheirismo de Nível 1 Custo de Recuperação: 0
+Umavezpordescanso,quandoumaliadodentrodoalcancePróximofalharemumtestedeação,vocêpodegastar
+umaEsperançaparapermitirqueelerolenovamenteoDadodeEsperança.
+5.1. DOMÍNIO COMPANHEIRISMO 77
+
+===== PAGE 78 =====
+Nível 2
+Compartilhar o FardoHabilidade de Companheirismo de Nível 2 Custo de Recuperação: 0
+Umavezpordescanso,quandoumaliadodentrodoalcancePróximoformarcarumaFadiga,vocêpodegastaruma
+EsperançaparamarcaressaFadigaemseulugar.
+Comemorar a VitóriaHabilidade de Companheirismo de Nível 2 Custo de Recuperação: 0
+Uma vez por descanso, quando um aliado dentro do alcance Próximo obtiver sucesso com Esperança, você e esse
+aliadoganham,cadaum,umaEsperança.
+Nível 3
+Ataque CoordenadoHabilidade de Companheirismo de Nível 3 Custo de Recuperação: 0
+QuandoumaliadodentrodoalcancePróximoobtiversucessoemumataquecontraumalvodentrodoalcancedesua
+arma,vocêpodegastarumaEsperançaparafazerumataquecontraomesmoalvo. Emcasodesucesso,causeodano
+desuaarmausandometadedesuaProﬁciência.
+Ritmo FamiliarHabilidade de Companheirismo de Nível 3 Custo de Recuperação: 0
+QuandovocêﬁzerumaRolagememDupla,podegastarumaEsperançapararolarumd20comoseuDadodeEsperança.
+Adicionalmente,umavezpordescanso,quandovocêAjudarumAliadoeeleobtiversucesso,vocêpodelimparuma
+Fadiga. SevocêdepoisobtiversucessocomEsperançaemumtestedeaçãoquesebaseienosucessodaquelealiado,
+ganheumaEsperança.
+Nível 4
+Ninguém Fica para TrásHabilidade de Companheirismo de Nível 4 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêforsermovidocontraasuavontadeouﬁcarRestringido,vocêpodemarcaruma
+FadigaparaevitaromovimentoouacondiçãoesemovercomsegurançaparaqualquerlugardentrodoalcanceMuito
+Próximo.
+SevocêterminarestemovimentodentrodoalcanceCorpoaCorpodeumadversário,ganheumbônusde+2nasua
+próximarolagemdeataquecontraeleantesdacenaterminar.
+78 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 79 =====
+Passar o HolofoteHabilidade de Companheirismo de Nível 4 Custo de Recuperação: 0
+Umavezpordescanso,apósobtersucessocomEsperançaemumtestedeação,escolhaasimesmoouaumaliado
+dentrodoalcancePróximoedescrevacomooseusucessocriaumaaberturaparaele. Opersonagemescolhidoganha
+umaEsperançaetemvantagemnopróximotestedeaçãoqueﬁzerquedecorradiretamentedessaaberturaantesda
+cenaterminar.
+SeessepróximotesteforumafalhacomMedo,vocêmarcaumaFadigaàmedidaqueaaberturasetornaperigosa.
+Nível 5
+Reunir a TripulaçãoHabilidade de Companheirismo de Nível 5 Custo de Recuperação: 0
+Umavezpordescanso,gasteumaEsperançaefaçaumTestedePresença. Emcasodesucesso,limpeumaFadigae
+escolhaum:
+•ForceumadversárioqueconsigaouvirouvervocêdentrodoalcancePróximoamarcarumaFadiga.
+• EscolhaumnúmerodealiadosqueconsigamouvirvocêatéoseuPatamar. Cadaaliadoescolhidopodelimpar
+umaFadiga.
+EmcasodesucessocomEsperança,vocêtambémganhaumaEsperança.
+Fardo CompartilhadoHabilidade de Companheirismo de Nível 5 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêouumaliadodentrodoalcancePróximoformarcar2oumaisPontosdeVida,
+você pode gastar uma Esperança e marcar uma Fadiga para reduzir a severidade em um limiar. Se usar isso em si
+mesmo,adicioned8àsuapróximarolagemdedanoantesdacenaterminar.
+Nível 6
+Extrair o Melhor DelesHabilidade de Companheirismo de Nível 6 Custo de Recuperação: 0
+Umavezporrodada,quandovocêobtiversucessocomEsperançaemumataqueoutestedeaçãoqueavancediretamente
+umobjetivocompartilhado,vocêpodemarcarumaFadigaparaescolherum:
+•AdicioneumadesuasExperiênciasàsuarolagemdedano.
+• PermitaqueumaliadodentrodoalcancePróximoadicioneumadasExperiênciasdeleaoseupróximotestede
+açãoantesdacenaterminar.
+Manter a UniãoHabilidade de Companheirismo de Nível 6 Custo de Recuperação: 0
+Uma vez por descanso longo, quando você ou um aliado dentro do alcance Próximo for marcar seu último Ponto
+deVida,atédoisaliadosvoluntáriosdentrodoalcancePróximopodemmarcarumaFadigaparaevitarisso. Seduas
+5.1. DOMÍNIO COMPANHEIRISMO 79
+
+===== PAGE 80 =====
+Fadigasforemmarcadasdestaforma(sejapordoisaliadosmarcando1Fadigacada,ouumúnicoaliadomarcando2
+Fadigas),oalvonãomarcaaquelePontodeVidae,emvezdisso,limpa1PontodeVidaapósodanodesencadeadorser
+resolvido.
+Nível 7
+Tocado pelo CompanheirismoHabilidade de Companheirismo de Nível 7 Custo de Recuperação: 0
+Quando4oumaisCartasdeDomínioemsuapreparaçãoforemdodomíniodeCompanheirismo,ganheosseguintes
+benefícios:
+•Bônusde+1emPresença.
+• Umavezpordescanso,quandoobtiversucessocomEsperançaemumTestedePresençaouaoAjudarumAliado,
+limpeumaFadigaouganheumaEsperança.
+Trabalho em Equipe PerfeitoHabilidade de Companheirismo de Nível 7 Custo de Recuperação: 0
+Uma vez por descanso, quando você ou um aliado dentro do alcance Próximo obtiver sucesso com Esperança em
+umtestedeação,vocêpodegastar2deEsperançaparafazerumtestedeaçãoquesebaseieimediatamentenaquele
+sucesso. Emcasodesucesso,escolhaum:
+• Adicioned10àsuarolagemdedanoouàrolagemdedanodopróximoaliadocontraomesmoalvoantesdacena
+terminar.
+•ForceumadversárioafetadopelasuarolagemamarcarumaFadiga.
+•PermitaqueumaliadodentrodoalcancePróximolimpeumaFadiga.
+EmcasodefalhacomMedo,vocêmarca2Fadigas.
+Nível 8
+Todos Juntos AgoraHabilidade de Companheirismo de Nível 8 Custo de Recuperação: 0
+Umavezpordescansolongo,gaste2deEsperançaeescolhaqualquernúmerodealiadosvoluntáriosdentrodoalcance
+Próximo. AtéqueumdosaliadosescolhidosroleumafalhacomMedoouacenatermine,cadaaliadoescolhidoganha
+umbônusde+1emtestesdeaçãoparacadaoutroaliadoescolhidodentrodoalcanceMuitoPróximodele,atéum
+máximode+3.
+Vínculo InquebrávelHabilidade de Companheirismo de Nível 8 Custo de Recuperação: 0
+Após um descanso, escolha um ideal, promessa ou aliado para ser seu vínculo até o próximo descanso. Enquanto
+estiveragindodiretamenteparaprotegerouperseguiressevínculo,ganheumbônusde+1emEvasão.
+Umavezpordescanso,quandovocêouoaliadovinculadosofrerdanoenquantoestiveremdentrodoalcancePróximo
+80 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 81 =====
+umdooutro,vocêpodemarcarumaFadigaparaconcederresistênciaàqueledanoaoalvo.
+Nível 9
+Desafiar o DesesperoHabilidade de Companheirismo de Nível 9 Custo de Recuperação: 0
+Umavezpordescansolongo,quandovocêouumaliadodentrodoalcancePróximofalharemumtestedeaçãocom
+Medo,vocêpodegastar2deEsperançaparatransformaressafalhaemumsucessocomMedoemseulugar. Descreva
+alembrança,promessaouincentivoquetornaessesucessopossível.
+Carregar o SonhoHabilidade de Companheirismo de Nível 10 Custo de Recuperação: 0
+Umavezpordescansolongo,quandovocêouumaliadodentrodoalcancePróximousarumacaracterísticacomlimite
+deumavezpordescansolongo,vocêpodemarcar2Fadigasegastar2deEsperança. Seacaracterísticaexigirumteste
+deação,eleterávantagem. SeelacausardanoourestaurarPontosdeVidaouFadiga,roleduasvezeseuseoresultado
+maisalto.
+Nível 10
+Uma Tripulação, Um SonhoHabilidade de Companheirismo de Nível 10 Custo de Recuperação: 0
+Umavezpordescansolongo,gaste3deEsperançaparaunirtodososaliadosvoluntáriosdentrodoalcanceLongeaté
+queacenatermine. Enquantoestiveremunidos:
+Coloqueumd6sobreestacartacomovalor6voltadoparacima. Quandoumdosseguintesbenefíciosforutilizado,
+reduzaovalordodadoemum:
+•QuandoumaliadounidoganharumaEsperança,outroaliadounidopodeganharessaEsperançaemseulugar.
+•QuandoumaliadounidolimparumaoumaisFadigas,outroaliadounidopodelimparumaFadiga.
+• Quandoumataqueobtiversucessocontraumaliadounido,outroaliadounidodentrodoalcancePróximopode
+marcarumaFadigaparafazercomqueoataquefalheemseulugar.
+Osbenefíciosconcedidosporestacartanãopodemativarseusefeitosnovamente. Quandoovalordodadoforreduzido
+abaixode1,esteefeitotermina.
+Contra Todas as ExpectativasHabilidade de Companheirismo de Nível 10 Custo de Recuperação: 0
+Umavezporsessão,quandoogrupoenfrentarumaoposiçãoesmagadoraouaperdadeumsonhocompartilhado,
+cadaaliadovoluntáriopodedescreverporqueserecusaadesistir. CadaaliadoparticipantelimpaumPontodeVidae
+até3deFadiga,entãoganhaumaEsperança.
+5.1. DOMÍNIO COMPANHEIRISMO 81
+
+===== PAGE 82 =====
+Promessa do Domínio
+OCompanheirismorecompensaosjogadoresporprestarematençãounsnosoutros. Elefortaleceacoordenaçãoedistribui
+oscustossemsubstituirasespecialidadesindividuais.
+ODomíniopossuitrêsﬁosmecânicosprincipais:
+• AutocontroladoePressão:ElevaroAstral,AtaqueCoordenado,NinguémFicaparaTrás,ReuniraTripulação,Extrair
+oMelhorDeles,TocadopeloCompanheirismo,QuebraroRitmoDeles,VínculoInquebrável,DesaﬁaroDesespero,
+ViraraMaréJuntoseCarregaroSonho.
+• Suporte aos Aliados:Preparar a Jogada, Estou Contigo, Comemorar a Vitória, Ritmo Familiar, Passar o Holofote,
+TrabalhoemEquipePerfeito,UmaTripulação,UmSonho.
+• RiscoCompartilhado:CompartilharoFardo,FardoCompartilhado,ManteraUnião,VínculoInquebráveleUma
+Tripulação,UmSonho.
+Limites Deliberados
+•OCompanheirismonãorepresentaHakinemforçaaobediência.
+•Eleapoiaarecuperação,masémenoseﬁcienteemcuradiretadoqueodomíniodeEsplendor(Splendor).
+• Cercademetadedascartasfuncionambemquandoousuárioestáagindosozinho,enquantoorestanterecompensaos
+aliadosporpermanecerempróximos,cooperaremouaceitaremumcusto.
+•AgeraçãodeEsperançaélimitadapordescansosousucessoscríticos.
+82 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 83 =====
+Mapa de Comparação Oficial
+CartadeCompanheirismo ComparaçõesOﬁciaisPrincipais
+PrepararaJogada EmpurrãoForçado(Valor);Furacão(Lâmina)
+ElevaroAstral ToqueCurativo(Esplendor);Apoie-seemMim(Valor)
+EstouContigo Reassegurar(Esplendor);TanquedeSuporte(Valor)
+CompartilharoFardo UniãoTranscendente(Códice);EuSouSeuEscudo(Valor)
+ComemoraraVitória InspiraçãoCrítica(Valor);SangueeGlória(Lâmina)
+AtaqueCoordenado Impulso(Falange);EsmagadordeCorpos(Valor)
+RitmoFamiliar Estrategista(Falange);InspiraçãoCrítica(Valor)
+NinguémFicaparaTrás Corrida(Lâmina);EuSouSeuEscudo(Valor)
+PassaroHolofote Reassegurar(Esplendor);TanquedeSuporte(Valor)
+ReuniraTripulação GritodeGuerra(Lâmina);Apoie-seemMim(Valor)
+FardoCompartilhado EuSouSeuEscudo(Valor);UniãoTranscendente(Códice)
+ExtrairoMelhorDeles Estrategista(Falange);AssistênciaRemota(Engenhosidade)
+ManteraUnião ProtetordaVida(Esplendor);CalejadodeBatalha(Lâmina)
+TocadopeloCompanheirismo TocadopeloEsplendor;TocadopelaGraça
+TrabalhoemEquipePerfeito Corrida da Morte (Lâmina); Manobra de Assinatura (Fa-
+lange)
+QuebraroRitmoDeles GritodeGuerra(Lâmina);SurtoTotal(Valor)
+VínculoInquebrável Aura de Escudo (Esplendor); Armadura Fortiﬁcada (Lâ-
+mina)
+DesaﬁaroDesespero Premonição(Arcano);Inevitável(Valor)
+ViraraMaréJuntos Furacão(Lâmina);SurtoTotal(Valor)
+CarregaroSonho Vigor(Esplendor);FiodoCampeão(Lâmina)
+UmaTripulação,UmSonho UniãoTranscendente(Códice);Vigor(Esplendor)
+Riscos Principais
+• ComemoraraVitória:ConstruçõesfocadasemacertoscríticospodemgerarEsperançadeformamuitoconﬁávelse
+osdescansosforemfrequentes.
+• ExtrairoMelhorDeles:Experiênciasdescritasdeformamuitoamplapodemadicionardanosigniﬁcativo;monitore
+bônusaltosegeraçãorepetidadeEsperança.
+• TrabalhoemEquipePerfeito:Testesdeaçãoimediatosquesebaseiamemoutrospodemalteraroﬂuxodospotlight;
+ocustode2deEsperança,CustodeRecuperação3eafalhacomMedodevemevitarquesetorneasequênciapadrão.
+•QuebraroRitmoDeles:Funcionaparapressãoindividualeaçãoemgrupo;olimitededescansoeorevésdeMedo
+devemevitarquedominetodasascenasdeação.
+• Uma Tripulação, Um Sonho:Seis benefícios compartilhados podem mudar drasticamente o rumo de uma cena;
+conﬁrmeseocustode3deEsperançaeasrestriçõesdealcancemantêmorecursoequilibrado.
+• ContraTodasasExpectativas:EsteefeitoagoraéumaregradacasaemvezdeumaCartadeDomínio,porquesua
+recuperaçãoumavezporsessãoafetatodoogrupo,nãosendoumaopçãoindividualselecionável.
+5.1. DOMÍNIO COMPANHEIRISMO 83
+
+===== PAGE 84 =====
+Domínio Engenhosidade
+AEngenhosidadeéodomíniodapreparação,invenção,análiseeresoluçãopráticadeproblemas. Seuspraticantessobrevivem
+asituaçõesimpossíveisaocompreendercomoascoisasfuncionam,carregandoexatamenteoqueénecessárioetransfor-
+mandooambienteaoredoremumavantagem. AsCartasdeDomíniodeEngenhosidadesãoHabilidades. Suascriações
+podem ser invenções, suprimentos médicos, armadilhas, receitas, instrumentos de navegação, munições especializadas,
+produtosquímicosouferramentasimprovisadas.
+INGENUITY DOMAIN ILLUSTRATION
+Espaço reservado para ilustração
+Nível 1
+Kit de CampoHabilidade de Engenhosidade de Nível 1 Custo de Recuperação: 0
+Vocêtemvantagememtestesdeaçãoparaidentiﬁcar,reparar,desativarouoperarcomsegurançaummecanismo,
+dispositivo,veículoouestrutura.
+Solução de BolsoHabilidade de Engenhosidade de Nível 1 Custo de Recuperação: 0
+Quandovocêproduzirumitemmundanosimplesquepossacaberrazoavelmenteemseusbolsosoumochila,descreva
+porquevocêopreparouanteriormente. Umavezpordescanso,vocêpodegastarumaEsperançaparaproduzirum
+itemincomumouferramentaespecializadaemseulugar.
+Oitemnãopodeserumaarma,armadura,consumívelouobjetovalioso,eduraatéoseupróximodescanso.
+Explorar AberturaHabilidade de Engenhosidade de Nível 1 Custo de Recuperação: 0
+Quandoobtiversucessoemumtestedeaçãoparaexaminar,distrair,enganarouinterferircomumadversário,você
+podegastarumaEsperançaparadeixá-lotemporariamenteVulnerável. SeotesteobtiversucessocomMedo,você
+podemarcarumaFadigaemvezdegastarEsperança.
+84 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 85 =====
+Nível 2
+Remendo de EmergênciaHabilidade de Engenhosidade de Nível 2 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêouumaliadodentrodoalcanceCorpoaCorpomarcarumEspaçodeArmadura,
+vocêpodegastarumaEsperançaemarcarumaFadigaparalimparimediatamenteaqueleEspaçodeArmadura.
+Assistência PlanejadaHabilidade de Engenhosidade de Nível 2 Custo de Recuperação: 0
+AoAjudarumAliado,vocêpodedescrevercomosepreparouparaestasituaçãoegastarumaEsperançapararolarum
+d8comoseudadodevantagem. Seoaliadoobtiversucesso,vocêpodelimparumaFadiga.
+Nível 3
+Armar ArmadilhaHabilidade de Engenhosidade de Nível 3 Custo de Recuperação: 0
+Umavezpordescanso,quandoumadversáriosemoverparadentrodoalcancePróximo,gasteumaEsperança,descreva
+umaarmadilhaquepreparouefaçaumTestedeFinesseoudeConhecimentocontraele. Emcasodesucesso,cause
+d8 de dano físico usando sua Proﬁciência e deixe-o temporariamente Restringido. Em caso de falha com Medo, a
+armadilhacriaumacomplicaçãoouperigoqueoMestredescreve.
+Aprender com o FracassoHabilidade de Engenhosidade de Nível 3 Custo de Recuperação: 0
+Uma vez por descanso, após falhar em um teste de ação, você pode perguntar ao Mestre o que deixou passar ou
+entendeuerrado. SearolagemfalhoucomEsperança,ganheumaEsperança. Opróximoaliadoqueagircombasena
+respostaterávantagememseutestedeação.
+Nível 4
+Demolição ControladaHabilidade de Engenhosidade de Nível 4 Custo de Recuperação: 0
+GasteumaEsperançaefaçaumTestedeConhecimentocontratodososadversáriosdentrodoalcanceMuitoPróximo
+deumpontodentrodoalcancePróximo. Osalvoscontraosquaisobtiversucessosofremd8+3dedanofísicousando
+sua Proﬁciência. Objetos e estruturas dentro desta área sofrem o máximo de dano possível. Se qualquer rolagem
+obtiversucessocomMedo,marqueumaFadigaoucriedanoscolateraisqueoMestredescreve.
+5.2. DOMÍNIO ENGENHOSIDADE 85
+
+===== PAGE 86 =====
+Ferramenta PerfeitaHabilidade de Engenhosidade de Nível 4 Custo de Recuperação: 0
+Umavezpordescanso,gasteumaEsperançaparaproduziroumontarrapidamenteumdispositivoouferramenta
+mundanaquepossasercarregadarazoavelmenteporumapessoa. Elerealizaumafunçãoespecíﬁcadescritaporvocêe
+concedevantagememtestesdeaçãoqueoutilizemdiretamente.
+Aferramentanãopodecausardanodiretamentenemrestaurarrecursos,edeixadefuncionarnoseupróximodescanso.
+Nível 5
+Ler o Ponto FracoHabilidade de Engenhosidade de Nível 5 Custo de Recuperação: 0
+Aoobservarumacriatura,objetoouestrutura,façaumTestedeConhecimentocontraoalvo. Emcasodesucesso,
+pergunteaoMestreumdosseguintesdetalhes:
+•ADiﬁculdadeeoslimiaresdedanodoalvo.
+•Orecursooucapacidademaisperigosadele.
+•Umafraqueza,vulnerabilidadeoumétodoparadesativá-lo.
+•Oqueelefoiprojetadooupretendefazeraseguir.
+Adicionalmente,emcasodesucesso,vocêpodegastarumaEsperançaparaconcederumbônusde+2aotestedeação
+dopróximoaliadoqueagircombasenestainformação.
+Reconfiguração RápidaHabilidade de Engenhosidade de Nível 5 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêouumaliadodentrodoalcanceCorpoaCorpoﬁzerumataquecomumaarma,
+vocêpodegastarumaEsperança,descreverumamodiﬁcaçãorápidaeescolherumbenefício:
+•Mudarotipodedanodaarma.
+•Mudaroalcancedaarmaemumafaixaparaesteataque.
+•Adicionarumd8àrolagemdedano.
+Nível 6
+Assistência RemotaHabilidade de Engenhosidade de Nível 6 Custo de Recuperação: 0
+VocêpodeAjudarumAliadodentrodoalcanceLongequandoconseguirsecomunicarcomeleouafetarseusarredores
+deformarazoável.
+Aofazerisso,vocêpodemarcarumaFadigaparatambémpermitirqueeleadicioneumadesuasExperiênciasaoteste
+deaçãodele. SeotestefalharcomMedo,ambosmarcamumaFadiga.
+86 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 87 =====
+À Prova de FalhasHabilidade de Engenhosidade de Nível 6 Custo de Recuperação: 0
+Umavezpordescansolongo,quandovocêouumaliadodentrodoalcancePróximoformarcarseuúltimoPontode
+VidaouúltimoEspaçodeArmadura,descrevaacontingênciaquevocêpreparou. GasteumaEsperança;elemarca2
+Fadigasemseulugar.
+Nível 7
+Tocado pela EngenhosidadeHabilidade de Engenhosidade de Nível 7 Custo de Recuperação: 0
+Quando4oumaisCartasdeDomínioemsuapreparaçãoforemdodomíniodeEngenhosidade,ganheosseguintes
+benefícios:
+•Bônusde+1emConhecimento.
+• Umavezpordescanso,apósvocêouumaliadodentrodoalcancePróximofalharemumtestedeação,descreva
+umacontingênciaepermitaqueelerolenovamenteoDadodeEsperançaouoDadodeMedo.
+Reação em CadeiaHabilidade de Engenhosidade de Nível 7 Custo de Recuperação: 0
+Umavezpordescanso,aocausardanoaumadversário,vocêpodegastarumaEsperançaemarcarumaFadigapara
+desencadearumareaçãoemcadeiapreparada. FaçaumTestedeConhecimentocontratodososoutrosadversários
+dentrodoalcanceMuitoPróximodoalvo. Osalvoscontraosquaisobtiversucessosofremmetadedodanooriginal.
+Nível 8
+Plano MestreHabilidade de Engenhosidade de Nível 8 Custo de Recuperação: 0
+Umavezpordescansolongo,descrevaumplanoquepreparoucomseusaliadosecoloqueumd6sobreestacartacom
+ovalor6voltadoparacima. Apósumaliadoqueseguiroplanoﬁzerumtestedeação,elepodeadicionarovaloratual
+dodadoaoresultado. Emseguida,reduzaovalordodadoemum.
+CadausoapósoprimeiroexigequevocêouoaliadogasteumaEsperança. Seumarolagemmodiﬁcadaporestacarta
+falharcomMedo,reduzaovalordodadoemumníveladicional. Quandoovalordodadoforreduzidoabaixode1,
+esteefeitotermina.
+Proteção AdaptativaHabilidade de Engenhosidade de Nível 8 Custo de Recuperação: 0
+Apósumdescanso,escolhadanofísicooumágicoedescrevaaproteçãoquepreparou. Umavezpordescanso,quando
+vocêouumaliadodentrodoalcancePróximosofrerdanodotipoescolhido,vocêpodegastarumaEsperançapara
+conceder-lheresistênciaàqueledano.
+5.2. DOMÍNIO ENGENHOSIDADE 87
+
+===== PAGE 88 =====
+Nível 9
+Protótipo ImpossívelHabilidade de Engenhosidade de Nível 9 Custo de Recuperação: 0
+Umavezpordescansolongo,gaste2deEsperançaemarqueumaFadigapararevelarumprotótipoimpossível. Escolha
+umadasseguintesfunçõesaoativá-lo:
+• VocêetodososaliadosvoluntáriosdentrodoalcancePróximopodemvoaratéqueumdevocêsroleumafalha
+comMedoouacenatermine.
+• VocêcriaumabarreiradentrodoalcancePróximograndeosuﬁcienteparabloquearumapassagemoudividir
+umaáreadentrodoalcanceMuitoPróximo. AtaqueseefeitosnãopodempassarporelaatéqueoMestregaste2
+deMedoparadestruí-laouacenatermine.
+• VocêetodososaliadosvoluntáriosdentrodoalcancePróximomovem-secomsegurançaparaqualquerpontoque
+consigaverdentrodoalcanceMuitoLonge.
+Descrevaafalhaoulimitaçãovisíveldoprotótipo.
+Virar o JogoHabilidade de Engenhosidade de Nível 9 Custo de Recuperação: 0
+Umavezpordescanso,quandooMestregastarMedoparaativarumacaracterísticadeadversáriooudeambiente,
+vocêpodegastar2deEsperança,marcarumaFadigaedescrevercomoseantecipouaisso. Vocêeseusaliadostêm
+vantagememtestesdereaçãocontraacaracterísticaereduzemàmetadequalquerdanocausadoporela.
+Nível 10
+Grande ProjetoHabilidade de Engenhosidade de Nível 10 Custo de Recuperação: 0
+Uma vez por sessão, revele um grande projeto que esteve desenvolvendo e descreva como ele pode transformar a
+situaçãoatual. TrabalhecomoMestreparaescolherumefeitoapropriadoparaoprojeto:
+•Neutralizaumaameaçaouobstáculoambiental.
+•Criaumarotadecisivaparaentrarousairdacena.
+• Desativaumacaracterísticadeumveículo,estruturaouadversárioatéqueoMestregaste2deMedopararestaurá-
+la.
+•Concedeatodososaliadosvantagememseupróximotestedeaçãoetestedereação.
+Oprojetoédestruído,esgotadooudeixadoparatrásapósouso.
+Além das EspecificaçõesHabilidade de Engenhosidade de Nível 10 Custo de Recuperação: 0
+Umavezpordescansolongo,quandovocêouumaliadodentrodoalcancePróximousarumacaracterísticacomlimite
+deumavezpordescanso,vocêpodegastar3deEsperançaemarcarumaFadigaparaevitarqueesseusoconteparao
+limitedacaracterística.
+Vocênãopodeusarestahabilidadeemumacaracterísticacomlimitedeumavezpordescansolongoouumavezpor
+88 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 89 =====
+sessão.
+Umacaracterísticasópodesebeneﬁciardeumefeitoqueimpeçaqueousoconteentredescansos.
+Promessa do Domínio
+AEngenhosidadepermitequeumpersonagemsesintapreparadosemexigirqueojogadorprevejatodososproblemas
+futuros. Suashabilidadesrecompensamainvestigação,otrabalhoemequipe,ainteraçãoambientaleassoluçõestemporárias,
+emvezdeatualizaçõespermanentesdeequipamentos.
+ODomíniopossuitrêsﬁosmecânicosprincipais:
+•Análise:ExplorarAbertura,AprendercomoFracasso,LeroPontoFracoeViraroJogo.
+•Preparação:SoluçãodeBolso,AssistênciaPlanejada,ÀProvadeFalhas,PlanoMestreeGrandeProjeto.
+• Dispositivos:RemendodeEmergência,ArmarArmadilha,DemoliçãoControlada,ReconﬁguraçãoRápida,Proteção
+AdaptativaeProtótipoImpossível.
+Limites Deliberados
+•AEngenhosidadenãocontémFeitiços(Spells)ouGrimóriosenãoexigeumAtributodeConjuração.
+• Suas ferramentas e dispositivos são temporários e não podem substituir armas padrão, armaduras, consumíveis ou
+tesouros.
+•Elaapoiaaresoluçãocriativadeproblemas,masnãoconcedeHakioupoderesdeAkumanoMi.
+• Seusefeitosmaisfortespossuemlimitesdedescanso,custosdeEsperança,custosdeFadigaouválvulasdeescapede
+MedodoMestre.
+5.2. DOMÍNIO ENGENHOSIDADE 89
+
+===== PAGE 90 =====
+Mapa de Comparação Oficial
+CartadeEngenhosidade ComparaçõesOﬁciaisPrincipais
+KitdeCampo Escolher e Puxar (Meia-Noite); Palavras Inspiradoras
+(Graça)
+SoluçãodeBolso Moldar Material (Esplendor); Escolher e Puxar (Meia-
+Noite)
+ExplorarAbertura EmpurrãoForçado(Valor);FaroldeVaras(Esplendor)
+RemendodeEmergência Erguer-se(Lâmina);ToqueCurativo(Esplendor)
+AssistênciaPlanejada Estrategista(Falange);Imprudente(Lâmina)
+ArmarArmadilha Estrangulamento(Meia-Noite);ManobrasÁgeis(Falange)
+AprendercomoFracasso Inevitável(Valor);Reassegurar(Esplendor)
+DemoliçãoControlada AbraçodeCinzas(Arcano);ChuvadeLâminas(Meia-Noite)
+FerramentaPerfeita MoldarMaterial(Esplendor);LivrodeIlliat(Códice)
+LeroPontoFraco ConheçaSeuInimigo(Falange);NãoDigaMentiras(Graça)
+ReconﬁguraçãoRápida LutadorVersátil(Lâmina);Impulso(Falange)
+AssistênciaRemota Estrategista(Falange);PalavrasInspiradoras(Graça)
+ÀProvadeFalhas ProtetordaVida(Esplendor);CalejadodeBatalha(Lâmina)
+TocadopelaEngenhosidade TocadopeloCódice;TocadopelaFalange
+ReaçãoemCadeia Furacão(Lâmina);GolpeEstilhaçante(Falange)
+PlanoMestre GritodeGuerra(Lâmina);ZonadeProteção(Esplendor)
+ProteçãoAdaptativa BarreiradeRejuvenescimento(Sabedoria);ReﬂexãoArcana
+(Arcano)
+ProtótipoImpossível AndarilhodaFenda(Arcano);SeguraraLinha(Valor)
+ViraroJogo Premonição(Arcano);AuradeEscudo(Esplendor)
+GrandeProjeto AjustarRealidade(Arcano);DomíniodasPlantas(Sabedo-
+ria)
+AlémdasEspeciﬁcações Vigor(Esplendor);TocadopeloCódice
+Riscos Principais
+• SoluçãodeBolsoeFerramentaPerfeita:Aﬂexibilidadenarrativadessesrecursospodecontornardesaﬁosmuito
+facilmente. OMestredeveexigirtestesdeaçãosemprequehouverincertezaouperigo.
+•AssistênciaRemota:ExperiênciascomredaçãomuitoamplapodemsetornarconﬁáveisdemaisnoalcanceLonge.
+• Plano Mestre:Adicionar um bônus numérico alto e ﬁxo após uma rolagem pode transformar falhas em sucessos
+conﬁáveis;conﬁrmeseolimitedeumavezpordescansolongoésuﬁciente.
+• ProtótipoImpossível:AopçãodebarreirapodetrivializarencontrosseoMestrenãotiverMedoouseseuposiciona-
+mentoforinterpretadodeformamuitoampla.
+• Grande Projeto:Exige julgamento colaborativo e deve transformar uma cena sem resolver automaticamente seu
+conﬂitocentral.
+• AlémdasEspeciﬁcações:Devesertestadocontratodososrecursosdeclassecustomizadosquepossuamumlimitede
+umavezpordescanso.
+90 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 91 =====
+Domínio Viagem
+AViageméodomíniodaexploração,navegação,movimento,climaeadaptação. Seuspraticantesentendemquecadacampo
+debatalhaéumterrenoaseratravessado,cadatempestadetemumcaminhoatravésdelaecadadestinoimpossívelpode
+seralcançado. AsCartasdeDomíniodeViagemsãoHabilidades. Seusefeitospodemrepresentarnavegação,cordas,velas,
+veículos,ciênciaclimática,movimentopraticado,conhecimentoambientalouimprovisaçãoousada.
+VOYAGE DOMAIN ILLUSTRATION
+Espaço reservado para ilustração
+Nível 1
+Encontrar o CaminhoHabilidade de Viagem de Nível 1 Custo de Recuperação: 0
+Quandovocêtentarnavegar,identiﬁcarumarotaseguraoudeterminarsuaposição,vocêpodegastarumaEsperança
+parafazeraoMestreumadasseguintesperguntas:
+•Qualéarotamaisseguraaseguir?
+•Queperigoouobstáculojazàfrente?
+•Qualéarotamaisrápidaparaodestino?
+•Qualpontodereferência,trilhaousinaldevemosseguir?
+Passo FirmeHabilidade de Viagem de Nível 1 Custo de Recuperação: 0
+Vocêtemvantagememtestesdeaçãoparamanteroequilíbrio,atravessarterrenosperigosos,escalarouoperarum
+veículoemmovimento.
+Cabo de ArpéuHabilidade de Viagem de Nível 1 Custo de Recuperação: 0
+FaçaumTestedeFinesseparalançarumcaboemdireçãoaumpontooualvodentrodoalcancePróximo. Emcasode
+sucesso,puxeasimesmoparaaqueleponto,puxeumalvovoluntárioparavocêoupuxeumobjetodetamanhoigual
+oumenorqueoseuparavocê.
+5.3. DOMÍNIO VIAGEM 91
+
+===== PAGE 92 =====
+Nível 2
+Manter-se em MovimentoHabilidade de Viagem de Nível 2 Custo de Recuperação: 0
+QuandovocêsemoverpelomenosaoalcanceMuitoPróximoantesdefazerumTestedeAgilidadeouFinesse,você
+podemarcarumaFadigaparaobtervantagemnarolagem.
+Ler as CondiçõesHabilidade de Viagem de Nível 2 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêdedicarummomentoparaestudaroambienteaoredor,façaumTestedeInstinto
+oudeConhecimento. Emcasodesucesso,pergunteaoMestrequalalteraçãoambientalouperigoestáprestesaocorrer
+eganheumaEsperança.
+Nível 3
+Passagem SeguraHabilidade de Viagem de Nível 3 Custo de Recuperação: 0
+Umavezpordescanso,gasteumaEsperançaeescolhaumnúmerodealiadosvoluntáriosdentrodoalcancePróximo
+atéoseuPatamar. Vocêeosaliadosescolhidospodemsemovercomsegurançaparaoutropontodentrodoalcance
+Próximosemfazertestesdeaçãooudesencadearreaçõescausadaspormovimento.
+Posição FavorávelHabilidade de Viagem de Nível 3 Custo de Recuperação: 0
+Umavezpordescanso,apósvocêouumaliadodentrodoalcancePróximoﬁzerumtestedeação,vocêpodegastar
+umaEsperança,descrevercomoaposiçãodeleoajudaeadicionarumd6àrolagem.
+Nível 4
+Aproveitar o ImpulsoHabilidade de Viagem de Nível 4 Custo de Recuperação: 0
+Umavezporrodada,quandoumataquefeitocontravocêfalhar,vocêpodemarcarumaFadigaparasemovercom
+segurançaparaqualquerlugardentrodoalcancePróximo. Sevocêterminarestemovimentodentrodoalcancedasua
+armaemrelaçãoaumadversário,ganheumbônusde+2noseupróximotestedeataquecontraeleantesdoﬁmda
+cena.
+92 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 93 =====
+Terreno PerigosoHabilidade de Viagem de Nível 4 Custo de Recuperação: 0
+Gaste uma Esperança e faça um Teste de Conhecimento contra todos os adversários dentro do alcance Próximo,
+entãodescrevacomovocêexploraoterrenoouascondições. Emcasodesucesso,caused8dedanofísicousandosua
+Proﬁciênciaaosalvoscontraosquaisobtiversucessoedeixe-ostemporariamenteVulneráveis,movendocadaumpara
+qualquerlugardentrodoalcanceMuitoPróximodesuaposiçãoatual.
+Nível 5
+Traçar o CursoHabilidade de Viagem de Nível 5 Custo de Recuperação: 0
+Apósumdescansolongo,descrevaumarotaouobjetivoquevocêtraçouecoloqueumnúmerodemarcadoresnesta
+cartaigualaoseuPatamar+1. Quandovocêouumaliadoﬁzerumtestedeaçãoqueavancediretamentearotaou
+objetivo,poderágastarummarcadorparaadicionarumd8aoteste.
+Quandoﬁzerumdescansolongo,limpetodososmarcadoresnãogastos.
+A Toda VelaHabilidade de Viagem de Nível 5 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêouumaliadodentrodoalcancePróximosemover,vocêpodegastarumaEsperança
+paraaumentaressemovimentoemumafaixadealcanceepermitirqueelecarregueumaliadovoluntárioconsigo.
+Nível 6
+Resistir à TempestadeHabilidade de Viagem de Nível 6 Custo de Recuperação: 0
+Umavezpordescanso,quandovocêequaisqueraliadosdentrodoalcancePróximoforemsofrerdanodeumrecurso
+deambienteoudeumataqueemárea,vocêpodegastarumaEsperançaemarcarumaFadigaparaconcederatodosos
+aliadosafetadosresistênciaàqueledano.
+Rota InexploradaHabilidade de Viagem de Nível 6 Custo de Recuperação: 0
+Umavezpordescanso,quandoocaminhoàfrenteestiverbloqueado,descrevaumarotainesperadaefaçaumTeste
+deInstinto. Emcasodesucesso,vocêetodososaliadosvoluntáriosdentrodoalcancePróximopodemcontornaro
+obstáculocomsegurança. OMestrepodegastar1deMedoparaintroduzirumacomplicaçãoaolongodarota.
+Estarotanãopodecontornarumadversárionemresolveroobjetivocentraldacena.
+5.3. DOMÍNIO VIAGEM 93
+
+===== PAGE 94 =====
+Nível 7
+Tocado pela ViagemHabilidade de Viagem de Nível 7 Custo de Recuperação: 0
+Quando4oumaisCartasdeDomínioemsuapreparaçãoforemdodomíniodeViagem,ganheosseguintesbenefícios:
+•Bônusde+1emInstinto.
+• Uma vez por descanso, quando você ou um aliado dentro do alcance Próximo ﬁzer um Teste de Agilidade ou
+Instinto,vocêpodegastarumaEsperançaparaconceder-lheumbônusde+3noteste.
+Mudança de CenárioHabilidade de Viagem de Nível 7 Custo de Recuperação: 0
+Umavezpordescanso,gasteumaEsperançaefaçaumTestedeInstintocontratodososadversáriosdentrodoalcance
+Próximo. MovacadaalvocontraoqualobtiversucessoparaqualquerlugardentrodoalcancePróximodesuaposição
+atual. Emseguida,vocêetodososaliadosvoluntáriosdentrodoalcancePróximopodemsemovercomsegurança
+paraqualquerlugardentrodoalcancePróximo.
+Nível 8
+Olho da TempestadeHabilidade de Viagem de Nível 8 Custo de Recuperação: 0
+Umavezpordescansolongo,escolhaumpontodentrodoalcancePróximoecrieumazonadecalmariadentrodo
+alcanceMuitoPróximodaquelepontoatéqueacenatermine. Criaturasdentrodazonatêmresistênciaadanosvindos
+deforadelaevantagememtestesdereaçãocontrarecursosdoambiente.
+VocêpodemoverazonaparaoutropontodentrodoalcancePróximoaomarcarumaFadiga.
+Perseguição ImplacávelHabilidade de Viagem de Nível 8 Custo de Recuperação: 0
+Quandoumacriaturaquevocêconsegueversemover,vocêpodemarcarumaFadigaparasemovercomsegurança
+amesmadistâncianadireçãodela. Sevocêterminardentrodoalcancedesuaarmaemrelaçãoaessacriatura,seu
+próximoataquebem-sucedidocontraelaantesdacenaterminarcausarád12dedanoadicional.
+Vocênãopodeusarestahabilidadenovamenteatécausarestedanoadicionalouacenaterminar.
+94 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 95 =====
+Nível 9
+Mestre das CondiçõesHabilidade de Viagem de Nível 9 Custo de Recuperação: 0
+Umavezpordescansolongo,descrevacomousaoterrenoaoredor,oclimaouomovimentodacenaeescolhaum
+efeito:
+• Todos os adversários dentro do alcance Longe têm desvantagem em ataques feitos de fora do alcance Corpo a
+Corpo.
+• TodososaliadosdentrodoalcanceLongepodemsemovercomsegurançaparaqualquerlugardentrodoalcance
+Próximosemprequeobtiveremsucessoemumtestedeação.
+•TodososaliadosdentrodoalcanceLongetêmresistênciaadanoscausadosporrecursosdeambiente.
+OefeitoduraatéqueoMestregaste2deMedoparaencerrá-lo.
+Sem Horizonte Longe DemaisHabilidade de Viagem de Nível 9 Custo de Recuperação: 0
+Uma vez por descanso, gaste 2 de Esperança e marque uma Fadiga para liderar a si mesmo e a quaisquer aliados
+voluntáriosquepossamsegui-loparaqualquerlocaldentrodoalcanceMuitoLongequeconsigaverouidentiﬁcar
+claramente. Vocêschegamcomsegurança,apesardosobstáculosaolongodarota.
+Estemovimentonãopodecontornarumadversárionemresolveroobjetivocentraldacena.
+Nível 10
+Jornada ImpossívelHabilidade de Viagem de Nível 10 Custo de Recuperação: 0
+Umavezporsessão,declareumdestinoimpossívelquepretendealcançar. Atéquevocêchegue,abandoneajornada
+ouasessãotermine,vocêeseusaliadosnãopodemseperder,sempredescobremumcaminhoaseguiretêmvantagem
+emtestesdeaçãofeitosparasuperarobstáculosqueimpeçamdiretamenteseuprogresso.
+Aoalcançarodestino,cadaaliadoparticipanteganhaumaEsperançaelimpaumaFadiga.
+Girar o MundoHabilidade de Viagem de Nível 10 Custo de Recuperação: 0
+Umavezpordescansolongo,gaste2deEsperançaefaçaumTestedeInstintocontratodososadversáriosdentrodo
+alcanceLonge,entãodescrevaumamudançadramáticanoterreno,clima,correnteouimpulso. Movaosalvoscontra
+osquaisobtiversucessoparaqualquerlugardentrodoalcanceLongedesuasposiçõesatuaisecaused12+8dedano
+físicousandosuaProﬁciência.
+Depois,remodeleoureposicioneumrecursoambientalimportantedentrodoalcanceLonge.
+5.3. DOMÍNIO VIAGEM 95
+
+===== PAGE 96 =====
+Promessa do Domínio
+AViagemtornaamovimentação,asrotaseascondiçõesambientaisfundamentaisparaojogo. Elaajudaogrupoaalcançar
+locaisimpossíveiseacontrolaroposicionamentosemdependerdeteletransportegenéricooumagiaelemental.
+ODomíniopossuitrêsﬁosmecânicosprincipais:
+•Navegação:EncontraroCaminho,LerasCondições,TraçaroCurso,RotaInexploradaeJornadaImpossível.
+•Movimento:CabodeArpéu,PassagemSegura,AproveitaroImpulso,ATodaVelaeSemHorizonteLongeDemais.
+•Condições:TerrenoPerigoso,ResistiràTempestade,OlhodaTempestade,MestredasCondiçõeseGiraroMundo.
+Limites Deliberados
+•AViagemfuncionaemnavios,terraﬁrme,ilhas,estruturasecamposdebatalha.
+•Elacontrolaasrotaseascondições,enquantoodomíniodeSabedoriacontrolaascriaturaseanaturezaviva.
+•ElanãoconcedepoderesdeAkumanoMiouteletransporteirrestrito.
+• Omovimentodegrupoprincipaleocontroleambientalexigemlimitesdedescanso,Esperança,Fadiga,rolagensou
+válvulasdeescapedeMedo.
+96 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 97 =====
+Mapa de Comparação Oficial
+CartadeViagem ComparaçõesOﬁciaisPrincipais
+EncontraroCaminho Rastreador Talentoso (Sabedoria); Conheça Seu Inimigo
+(Falange)
+PassoFirme EscolherePuxar(Meia-Noite);TrapaceiroÁgil(Graça)
+CabodeArpéu EmpurrãoForçado(Valor);ManobrasÁgeis(Falange)
+Manter-seemMovimento Imprudente(Lâmina);ManobrasÁgeis(Falange)
+LerasCondições RastreadorTalentoso(Sabedoria);AprendercomoFracasso
+(Engenhosidade)
+PassagemSegura ManobrasÁgeis(Falange);AndarilhodaFenda(Arcano)
+PosiçãoFavorável Reassegurar(Esplendor);TanquedeSuporte(Valor)
+AproveitaroImpulso Corrida(Lâmina);Redirecionar(Falange)
+TerrenoPerigoso Briga(Falange);Provocação(Valor)
+TraçaroCurso AbordagemEstratégica(Falange);TemplodosErmos(Sa-
+bedoria)
+ATodaVela Impulso(Falange);AssistênciaRemota(Engenhosidade)
+ResistiràTempestade BarreiradeRejuvenescimento(Sabedoria);ProteçãoAdap-
+tativa(Engenhosidade)
+RotaInexplorada AndarilhodaFenda(Arcano);LivrodeHomet(Códice)
+TocadopelaViagem TocadopelaSabedoria;TocadopelaFalange
+MudançadeCenário Briga(Falange);ImpactonoChão(Valor)
+OlhodaTempestade BarreiradeRejuvenescimento(Sabedoria);ZonadeProte-
+ção(Esplendor)
+PerseguiçãoImplacável RespostaRápida(Falange);GolpedeRaspão(Lâmina)
+MestredasCondições Tempestade(Sabedoria);SeguraraLinha(Valor)
+SemHorizonteLongeDemais AndarilhodaFenda(Arcano);LivrodeHomet(Códice)
+JornadaImpossível Domínio das Plantas (Sabedoria); Projeção Sensorial (Ar-
+cano)
+GiraroMundo Tempestade(Sabedoria);Terremoto(Arcano)
+Riscos Principais
+• Manter-seemMovimento:Movimentaçãofácilpoderiafornecervantagemcommuitafrequência; aFadigadeve
+continuarsendoumcustosigniﬁcativo.
+• PosiçãoFavorável:Adicionarumd6apósumarolagempodeconverterfalhasdeformamuitoconﬁável,emboraseja
+limitadopordescanso.
+• RotaInexploradaeSemHorizonteLongeDemais:Devemcontornarobstáculos,nãoresolverautomaticamenteo
+conﬂitocentralnodestino.
+•OlhodaTempestade:Aresistênciamóvelpodereduzirsubstancialmentedanosambientaisedeataqueàdistância.
+•GiraroMundo:MovimentoforçadopeloalcanceLongepodedominarencontroscomterrenosperigosos.
+5.3. DOMÍNIO VIAGEM 97
+
+===== PAGE 98 =====
+Domínio Precisão
+APrecisãoéodomíniodotempoexato,datécnicalimpa,daleituradepontosfracosedamiraimpossível. SuasCartasde
+DomíniosãoHabilidadesepodemrepresentarpontaria,trabalhodefaca,timingmarcial,preparocuidadoso,truquesde
+disparooupaciênciadecampodebatalha.
+Nível 1
+Mão FirmeHabilidade de Precisão de Nível 1 Custo de Recuperação: 1
+Vocêtemvantagememtestesdeaçãopararealizartrabalhodelicado,mirarsobpressão,manejarferramentasaﬁadas
+oufazerumajustecuidadosoenquantooperigoestápróximo.
+Medir a AberturaHabilidade de Precisão de Nível 1 Custo de Recuperação: 1
+QuandovocêdedicarummomentoparaestudarumalvodentrodoalcanceLonge,gasteumaEsperançaepergunteao
+Mestreumadasseguintesperguntas:
+•Qualéaformamaissegurademeaproximarouatingirestealvo?
+•Quefraquezavisívelpossoexplorar?
+•Oquetornariaminhapróximaaçãoprecisaperigosa?
+Napróximavezqueagircombasenarespostaantesdoﬁmdacena,adicioneumd6aoseutestedeação.
+Golpe LimpoHabilidade de Precisão de Nível 1 Custo de Recuperação: 1
+Quandovocêobtiversucessoemumataque,podegastarumaEsperançaparaadicionarumd6àrolagemdedano. Seo
+ataqueobtiversucessocomMedo,vocêpodemarcarumaFadigaemvezdegastarEsperança.
+Nível 2
+Passos ExatosHabilidade de Precisão de Nível 2 Custo de Recuperação: 1
+Umavezporrodada,quandoumataquefeitocontravocêfalhar,vocêpodemarcarumaFadigaparasemovercom
+segurançaparaqualquerpontodentrodoalcanceMuitoPróximo.
+98 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 99 =====
+Marcar a AberturaHabilidade de Precisão de Nível 2 Custo de Recuperação: 1
+Umavezpordescanso,depoisdeobtersucessocomEsperançaemumtestedeaçãoparaestudar,distrair,pressionar
+ouseposicionarcontraumalvo,vocêpodetorná-lotemporariamenteVulnerável.
+Nível 3
+Ataque DeclaradoHabilidade de Precisão de Nível 3 Custo de Recuperação: 1
+Antesdefazerumataque,gasteumaEsperançaenomeieumaabertura,membro,arma,ferramentaoupontofraco
+especíﬁcoqueestámirando. Emcasodesucesso,causeodanonormaldoataqueeescolhaum:
+•OalvodevemarcarumaFadiga.
+•Oalvoderrubaouperdeousodeumobjetoseguradoatérecuperá-lo.
+•VocêmoveoalvocomsegurançaparaqualquerpontodentrodoalcanceMuitoPróximodaposiçãoatualdele.
+EmumafalhacomMedo,marqueumaFadiga.
+Passar pela AgulhaHabilidade de Precisão de Nível 3 Custo de Recuperação: 1
+QuandoﬁzerumataquecontraumalvodentrodoalcanceLonge,vocêpodemarcarumaFadigaparaignorarcobertura
+comum,posicionamentolotadoouumobstáculonãomágicoquenãobloqueiecompletamenteoalvo.
+Nível 4
+Explorar o ÂnguloHabilidade de Precisão de Nível 4 Custo de Recuperação: 1
+QuandocausardanoaumalvoVulnerável,vocêpodegastarumaEsperançaparaadicionarumd8àrolagemdedano.
+Timing CirúrgicoHabilidade de Precisão de Nível 4 Custo de Recuperação: 1
+Umavezpordescanso,depoisqueumaliadodentrodoalcancePróximoobtiversucessoemumataque,vocêpode
+descreveraaberturaqueelecrioueadicionarumd8àrolagemdedanodele. SeoataqueobtevesucessocomMedo,
+vocêtambémmarcaumaFadiga.
+5.4. DOMÍNIO PRECISÃO 99
+
+===== PAGE 100 =====
+Nível 5
+Desativar MecanismoHabilidade de Precisão de Nível 5 Custo de Recuperação: 1
+FaçaumTestedeFinesseouKnowledgecontraumdispositivo,objeto,veículo,estruturaoucaracterísticadeadversário
+dentrodoalcancePróximoquevocêpossaalcançarﬁsicamenteoumirarcomprecisão. Emcasodesucesso,suprima
+umafunçãoespecíﬁcaatéoMestregastarumMedopararestaurá-laouatéacenaterminar. Istonãopodesuprimiro
+movimentobásico,ataquepadrãoouidentidadecentraldeumacriatura.
+Guarda PerfeitaHabilidade de Precisão de Nível 5 Custo de Recuperação: 1
+Umavezpordescanso,quandovocêsofreriadanodeumataquequeconsegueperceber,gasteumaEsperançapara
+reduziraseveridadeemumlimiar. SeoataqueobtevesucessocomMedo,marqueumaFadiga.
+Nível 6
+Ponto de PressãoHabilidade de Precisão de Nível 6 Custo de Recuperação: 1
+FaçaumTestedeFinesseouKnowledgecontraumalvodentrodoalcancedasuaarma. Emcasodesucesso,gaste
+umaEsperançaparacausard8dedanofísicousandosuaProﬁciênciaetornaroalvotemporariamenteVulnerávelou
+temporariamenteRestringido.
+ContinuaçãoHabilidade de Precisão de Nível 6 Custo de Recuperação: 1
+Umavezporrodada,quandovocêobtiversucessocomEsperançaemumataque,podegastarumaEsperançaparase
+movercomsegurançaparaqualquerpontodentrodoalcanceMuitoPróximoeforçaroalvoamarcarumaFadiga.
+Nível 7
+Tocado pela PrecisãoHabilidade de Precisão de Nível 7 Custo de Recuperação: 1
+Quando4oumaisCartasdeDomínioemsuapreparaçãoforemdodomíniodePrecisão,ganheosseguintesbenefícios:
+•Bônusde+1emFinesse.
+• Umavezpordescanso,depoisderolardanoemumataquebem-sucedido,vocêpodetransformarumdadode
+danoemseuvalormáximo.
+100 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 101 =====
+Fração de SegundoHabilidade de Precisão de Nível 7 Custo de Recuperação: 1
+Umavezpordescanso,depoisquevocêouumaliadodentrodoalcancePróximoﬁzerumtestedeação,gasteuma
+Esperançaparaadicionarumd6aoresultado. SeotesteaindafalhareforumafalhacomMedo,vocêeessealiado
+marcamumaFadigacada.
+Nível 8
+Quebrar a Linha CentralHabilidade de Precisão de Nível 8 Custo de Recuperação: 1
+Umavezpordescanso,quandovocêobtiversucessoemumataque,gasteumaEsperançaparaadicionarumd12à
+rolagemdedanoetornaroalvotemporariamenteVulnerável. SeoataqueobtevesucessocomMedo,marqueuma
+Fadiga.
+Sequência ImpecávelHabilidade de Precisão de Nível 8 Custo de Recuperação: 1
+Umavezpordescansolongo,gaste2Esperanças. AtévocêrolarumafalhacomMedoouacenaterminar,umavezpor
+rodadaquandoobtiversucessoemumataqueoutestedeaçãopreciso,escolhaum:
+•Adicioneumd6àrolagemdedano.
+•Mova-secomsegurançaparaqualquerpontodentrodoalcanceMuitoPróximo.
+•LimpeumaFadiga.
+Nível 9
+Leitura PerfeitaHabilidade de Precisão de Nível 9 Custo de Recuperação: 1
+Umavezpordescansolongo,escolhaumalvoquepossaobservardentrodoalcanceLonge. Atéacenaterminarouo
+alvoserderrotado,vocêtemvantagemnoprimeirotestedeaçãoqueﬁzercontraeleacadarodada. Quandocausar
+danoSeveroaelepelaprimeiravezduranteesteefeito,eledevemarcar2Fadigas.
+Milagre de Um CentímetroHabilidade de Precisão de Nível 9 Custo de Recuperação: 1
+Umavezpordescanso,depoisdefalharemumataqueoutestedeaçãoprecisopor3oumenos,gaste2Esperanças
+paratransformararolagememumsucessocomMedo.
+5.4. DOMÍNIO PRECISÃO 101
+
+===== PAGE 102 =====
+Nível 10
+Momento DecisivoHabilidade de Precisão de Nível 10 Custo de Recuperação: 1
+Uma vez por descanso longo, gaste 3 Esperanças antes de fazer um ataque e descreva o ponto exato que pretende
+atingir. Emcasodesucesso,adicioneumnúmeroded12àrolagemdedanoigualàsuaProﬁciência. Seesteataque
+causardanoSevero,oalvotambémdevemarcar2Fadigas. Emcasodefalha,marque2Fadigas.
+Precisão ImpossívelHabilidade de Precisão de Nível 10 Custo de Recuperação: 1
+Umavezporsessão,declareumaaçãoimpossivelmenteprecisacontraumalvo,objeto,dispositivo,rotaoucaracterística
+ambientaldentrodoalcanceLonge. FaçaumTestedeFinesseouKnowledge. Emcasodesucesso,vocêrealizaoefeito
+limitadoexatoquedescreveu,comocortarumsuporte,atravessarocaoscomumdisparo,desativarummecanismo,
+prepararumcorteimpecávelouabrirumarotaestreitadefuga. Istonãopodederrotarinstantaneamenteumadversário
+importante,contornaroobjetivocentraldacenaoucriarumefeitomágicoamplo.
+Promessa do Domínio
+APrecisãotornaotempoealocalizaçãodosataquesextremamentesigniﬁcativos,recompensandoaantecipaçãoeapaciência
+emvezdeataquesrápidosrepetidos.
+ODomíniopossuitrêsﬁosmecânicosprincipais:
+•Timing:PassoFirme,PassosExatos,SurgicalTiming,ContinuaçãoeFraçãodeSegundo.
+•Mira:MediraAbertura,MarcaraAbertura,PassarpelaAgulha,PontodePressãoeLeituraPerfeita.
+• EfeitosPrecisos:GolpeLimpo,AtaqueDeclarado,ExploraroÂngulo,DesativarMecanismo,GuardaPerfeita,Quebrar
+aLinhaCentral,SequênciaImpecável,MilagredeUmCentímetro,MomentoDecisivoePrecisãoImpossível.
+Limites Deliberados
+• APrecisãofuncionamelhorcomarmasdelongoalcance,emborahabilidadesdecorpoacorpocomotrabalhodefacase
+beneﬁciem.
+• Elafocanamiraeefeitosemalvosúnicos,sendomenoseﬁcienteemataquesdeáreaampladoqueodomíniodeLâmina
+(Blade).
+•Suashabilidadesexigemrolagenslimpaserestriçõesdeposicionamentoemvezdeconjuraçãodefeitiços.
+•Osefeitosmaisfortessãolimitadospordescanso,FadigaouEsperança.
+102 CAPÍTULO 5. DOMÍNIOS E CARTAS
+
+===== PAGE 103 =====
+Mapa de Comparação Oficial
+CartadePrecisão ComparaçõesOﬁciaisPrincipais
+MãoFirme Escolher e Puxar (Meia-Noite); Palavras Inspiradoras
+(Graça)
+MediraAbertura ConheçaSeuInimigo(Falange);NãoDigaMentiras(Graça)
+GolpeLimpo Furacão(Lâmina);EsmagadordeCorpos(Valor)
+PassosExatos Corrida(Lâmina);Redirecionar(Falange)
+MarcaraAbertura Reassegurar(Esplendor);TanquedeSuporte(Valor)
+AtaqueDeclarado GolpeEstilhaçante(Falange);EsmagadordeCorpos(Valor)
+PassarpelaAgulha AndarilhodaFenda(Arcano);Furacão(Lâmina)
+ExploraroÂngulo EmpurrãoForçado(Valor);FaroldeVaras(Esplendor)
+TimingCirúrgico Estrategista(Falange);Reassegurar(Esplendor)
+DesativarMecanismo AjustarRealidade(Arcano);MoldarMaterial(Esplendor)
+GuardaPerfeita ProtetordaVida(Esplendor);CalejadodeBatalha(Lâmina)
+PontodePressão Briga(Falange);AndarilhodaFenda(Arcano)
+Continuação Corrida da Morte (Lâmina); Manobra de Assinatura (Fa-
+lange)
+TocadopelaPrecisão TocadopelaFalange;TocadopelaGraça
+FraçãodeSegundo Reassegurar(Esplendor);TanquedeSuporte(Valor)
+QuebraraLinhaCentral GolpeEstilhaçante(Falange);Furacão(Lâmina)
+SequênciaImpecável GritodeGuerra(Lâmina);SurtoTotal(Valor)
+LeituraPerfeita ConheçaSeuInimigo(Falange);NãoDigaMentiras(Graça)
+MilagredeUmCentímetro Premonição(Arcano);Inevitável(Valor)
+MomentoDecisivo EsmagadordeCorpos(Valor);GolpeEstilhaçante(Falange)
+PrecisãoImpossível AjustarRealidade(Arcano);ProjeçãoSensorial(Arcano)
+Riscos Principais
+•MãoFirme:Avantagememtarefasdelicadaspodefacilitarmuitotestesdedesarmararmadilhaseabrirfechaduras.
+•GolpeLimpo:Od6dedanoextraemataquesnormaispodeseacumulareﬁcientementecomProﬁciênciaalta.
+• AtaqueDeclarado:Moveroalvocomsucessooudesarmá-lopodetrivializarocontroledeterrenoemlutaspequenas.
+• SequênciaImpecável:LimparFadigaeganharvantagemrepetidamenteemrodadaslongasexigemonitoramento
+rigoroso.
+• PrecisãoImpossível:Efeitosdetiroimpossíveldevemserfocadosnoambienteouemdesarmes,enuncaderrotarum
+adversáriochefeinstantaneamente.
+5.4. DOMÍNIO PRECISÃO 103
